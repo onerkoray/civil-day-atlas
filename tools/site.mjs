@@ -6,7 +6,7 @@ const zenodo = 'https://doi.org/'+doi;
 const source = 'https://github.com/'+project.repo;
 const {brand,foot} = regions({...project, brand_href:'/', tagline:project.line, lang:'en',
   title:project.name, description:project.detail,
-  note:`<a href="${zenodo}">Cite 1.2.0</a> · <a href="${orcid}">ORCID</a> · <a href="https://research.korayoner.dev/">Research</a> · <a href="/Resources.html#rights">Rights and credits</a>`});
+  note:`<a href="${zenodo}">Cite 1.2.0</a> · <a href="${orcid}">ORCID</a> · <a href="https://research.korayoner.dev/#zenodo-${doi.split('.').at(-1)}">Research record</a> · <a href="https://oss.korayoner.dev/#${project.id}">OSS profile</a> · <a href="/Resources.html#rights">Rights and credits</a>`});
 const barLinks = `<a href="https://oss.korayoner.dev/">All projects</a><a href="${source}">GitHub</a>`;
 const meta = `<meta name="author" content="Koray Öner">`;
 const style = `<style>
