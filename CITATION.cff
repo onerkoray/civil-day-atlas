@@ -7,6 +7,10 @@ date-released: "2026-12-15"
 authors:
   - family-names: "Öner"
     given-names: "Koray"
+    orcid: "https://orcid.org/0009-0005-8730-3577"
+doi: "10.5281/zenodo.25235365"
+repository-code: "https://github.com/onerkoray/civil-day-atlas"
+url: "https://civilday.korayoner.dev/"
 license:
   - CC0-1.0
   - CC-BY-4.0

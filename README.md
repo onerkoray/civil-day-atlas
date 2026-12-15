@@ -1,5 +1,7 @@
 # Civil Day Atlas
 
+[Zenodo · 1.2.0](https://doi.org/10.5281/zenodo.25235365) · [ORCID](https://orcid.org/0009-0005-8730-3577) · [Open source directory](https://oss.korayoner.dev/#civilday) · [Research](https://research.korayoner.dev/)
+
 **A daily statistic depends on which hours belong to the date, and the time zone database decides that. When the database changes, the hours can change while the count of readings does not.**
 
 Between IANA editions 2020a and 2026f, 22,841 zone-dates in 1970–2019, across 307 identifiers, changed which UTC hours they contain. Only 231 of them changed length. An hourly series keeps 24 readings on such a date, so nothing in the count shows that different readings were used. On real temperatures at 10 stations, 1,553 of 1,957 complete daily means changed; the average absolute change was 0.075 °C. In a designed sample of ERA5 precipitation, 1.2% of eligible dates (95% design interval 0.9–1.5%) changed whether they count as wet.
