@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Civil Day Atlas · Historical archive</title>
+<style>:root{color-scheme:light;--ink:#15223b;--muted:#53637b;--sub:#68748a;--line:#d9e0eb;--base:#f7f9fc;--paper:#fff;--wash:#f1f5fb;--accent:#2858bd;--fill:#557bdd;--pale:#dbe6ff;--warm:#ae510b;--sky:#e5ecfd;--mono:ui-monospace,Consolas,"Liberation Mono",monospace}
+[data-theme=dark]{color-scheme:dark;--ink:#edf1fc;--muted:#b3c1d9;--sub:#98a8c4;--line:#2c374b;--base:#0e131d;--paper:#151e2d;--wash:#192437;--accent:#9eb8ff;--fill:#7095f0;--pale:#283d68;--warm:#ffb86e;--sky:#263557}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{background:var(--paper);border-bottom:1px solid var(--line)}
+.wrap{width:min(1100px,92%);margin:auto}
+.top,.logo,nav,.step,.lead,.presets,#examples,.sectionTitle,.pager,footer,.metrics,.pair{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.top,.lead,.sectionTitle,.pager,footer,.pair{justify-content:space-between}.top{min-height:65px}.logo{gap:10px;color:var(--ink);font-size:18px;letter-spacing:-.6px;font-weight:690}
+a{color:var(--accent);text-decoration:none}a:hover,.link:hover{text-decoration:underline}
+nav{gap:22px}nav a{font-size:14px;color:var(--muted)}
+button,input,select{border:1px solid var(--line);color:var(--ink);background:var(--paper);border-radius:7px;font-weight:500;font-family:inherit;font-size:14px;min-width:0;height:40px;padding:0 12px}
+button,select{cursor:pointer}button:hover{border-color:var(--accent)}button:disabled{opacity:.45;cursor:default}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#theme{height:32px;font-size:18px;padding:0 9px}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:640;line-height:1.18;letter-spacing:-.035em}h1{font-size:clamp(30px,4vw,44px);margin:10px 0 9px}h2{font-size:27px;margin-top:6px}h3{font-size:17px}
+p{color:var(--muted);font-size:15px}.lead{padding:40px 0 25px}.stamp,.kicker,.tag,.presets>span{font:12px/1.45 var(--mono);color:var(--sub)}.stamp{border:1px solid var(--line);padding:6px 10px;border-radius:20px}
+.kicker,.tag,.presets>span{text-transform:uppercase;letter-spacing:1.25px;font-size:11px;font-weight:600}.kicker{color:var(--accent)}
+#inspect,#browse{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 4px 14px #17254304}
+#controls,.filters{display:grid;gap:14px;align-items:end;grid-template-columns:minmax(230px,1fr) minmax(178px,.66fr) auto auto;padding:19px 26px;border-bottom:1px solid var(--line);background:var(--wash)}
+label{display:flex;flex-direction:column;gap:5px;min-width:0;color:var(--muted);font-size:13px}
+.step{gap:5px}#controls .step button{font-size:19px;width:42px;padding:0}
+#save{color:white;background:#2857ba;border-color:#2857ba;padding-inline:18px;white-space:nowrap}
+#day{display:grid;grid-template-columns:1.9fr 1fr;min-width:0}
+.view,aside{padding:26px;min-width:0}aside{border-left:1px solid var(--line);background:linear-gradient(var(--paper),var(--wash))}
+.amount{font-size:clamp(38px,4.7vw,54px);font-weight:610;letter-spacing:-.055em;line-height:1.12;margin:10px 0 7px}
+.badge{color:var(--warm);font-size:13px;font-weight:600}
+.pair{gap:8px}.pair span{font-size:13px;color:var(--muted)}
+.scale{position:relative;height:49px;display:flex;gap:2px;margin:22px 0 7px}
+.cell{flex:1;border-radius:3px;background:var(--fill);min-width:0;position:relative;overflow:hidden}
+.anomaly{position:absolute;inset-block:0;background:repeating-linear-gradient(-45deg,#f9ae56 0 4px,#ffdda8 4px 7px);min-width:2px}
+.repeat{background:repeating-linear-gradient(-45deg,#009285 0 4px,#64cfc3 4px 7px)}
+.ticks{display:flex;justify-content:space-between;font:11px var(--mono);color:var(--muted)}
+.clockNote,aside p,.intervals,.source,.notes p{font-size:13px;line-height:1.55;color:var(--muted)}.clockNote{margin:13px 0 19px}.clockNote b{color:var(--warm)}
+.intervals{padding-top:14px;border-top:1px solid var(--line)}
+.intervals code{display:block;padding-top:5px;overflow-wrap:anywhere;color:var(--ink);font:12px/1.5 var(--mono)}
+aside h3{margin:10px 0 15px;font-size:19px}
+aside .pair{padding:11px 0;border-top:1px solid var(--line);align-items:baseline}aside strong{font:600 17px var(--mono)}
+aside p{margin-top:9px}
+.presets{border-top:1px solid var(--line);padding:14px 26px}.presets>span{margin-right:4px}
+#examples{gap:6px}#examples button{height:31px;font-size:13px;border-radius:18px}
+#examples [aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:var(--sky)}
+#browse,#methods{margin:24px 0;scroll-margin-top:10px}.sectionTitle{padding:23px 26px}
+#stats{display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:22px}
+#stats div{padding:0 26px;border-right:1px solid var(--line)}
+#stats div:last-child{border:0}
+#stats strong{display:block;font-size:26px;font-weight:600;letter-spacing:-1px}
+#stats span,.pager span,footer{color:var(--muted);font-size:13px}
+.filters{grid-template-columns:1fr .75fr 1.5fr;border-top:1px solid var(--line);padding-block:16px}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font:13px var(--mono);white-space:nowrap;text-align:right}
+td,th{padding:13px 20px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left;padding-left:26px}
+th{font:500 13px Arial,sans-serif;color:var(--muted)}.link{border:none;height:auto;font:inherit;color:var(--accent);padding:0;background:none}
+.pager{padding:14px 26px}.pager button{font-size:13px;height:33px}
+#methods{padding:18px 0}.notes{display:grid;grid-template-columns:1fr 1fr;gap:22px 36px;margin:23px 0}.notes h3{margin-bottom:7px}
+footer{border-top:1px solid var(--line);padding:19px 0 36px}
+@media(max-width:810px){#day{grid-template-columns:1fr}aside{border:0;border-top:1px solid var(--line)}#controls{grid-template-columns:1fr 1fr}.lead{padding:24px 0 20px}.stamp{display:none}.view,aside,#controls,.sectionTitle,.filters,.presets,.pager{padding:18px}#stats div{padding:0 16px}}
+@media(max-width:590px){.wrap{width:94%}.top{min-height:55px}.logo{font-size:16px;gap:6px}.logo svg{width:28px}nav{gap:10px}nav a:first-child{display:none}#controls{grid-template-columns:minmax(0,1fr) 92px;gap:10px}#controls label:first-child{grid-column:1/-1}#save{grid-column:1/-1;height:34px}.filters{grid-template-columns:1fr 1fr}.filters label:last-child{grid-column:1/-1}
+#stats{grid-template-columns:1fr 1fr;gap:12px 0}#stats div:nth-child(2){border:0}#stats strong{font-size:22px}.notes{grid-template-columns:1fr}.lead p{font-size:14px}.scale{height:40px}.ticks{font-size:10px}.intervals code{font-size:11px}.sectionTitle h2{font-size:22px}#examples button{font-size:12px;padding:0 9px}input,select{width:100%}#controls .step button{width:40px}.view .pair{gap:2px}.presets>span{display:none}}
+
+
+.sim{background:var(--wash);border-radius:9px;padding:12px 16px;margin-top:18px}
+.sim label{flex-direction:row;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-weight:600;color:var(--ink)}
+.sim input{padding:0;width:100%;height:20px;margin:8px 0;accent-color:var(--accent)}
+.sim output{font:12px var(--mono);color:var(--accent)}
+.sim p{font-size:12px}
+#effect{border-left:2px solid var(--accent);padding-left:10px;margin-top:15px}
+@media(max-width:590px){.methodLink{display:none}}
+@media(max-width:510px){.top{padding:9px 0;gap:6px}nav{gap:12px}}
+:root{--teal:#1f8a5c}[data-theme=dark]{--teal:#3fa27a}
+#tabs,#controls5,#numbers{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#tabs{margin:0 0 16px}#tabs button{border-radius:30px;font-size:14px;height:36px}
+#tabs [aria-pressed=true]{background:var(--ink);color:var(--paper)}
+#controls5{background:var(--wash);border-bottom:1px solid var(--line);padding:20px 26px;justify-content:space-between}
+#controls5 h2{font-size:22px}#controls5 label{width:260px}
+#body5{display:grid;grid-template-columns:1.85fr 1fr}
+#numbers{gap:16px;margin:0 0 22px}#numbers div{flex:1;color:var(--muted);font-size:13px}
+#numbers strong{color:var(--ink);display:block;font-size:30px;font-weight:600;letter-spacing:-1px}
+#chart{display:grid;gap:11px}#chart .line{display:grid;grid-template-columns:145px 1fr 75px;gap:10px;align-items:center;font-size:14px}
+#chart i{height:15px;background:var(--wash);border-radius:3px;overflow:hidden}#chart b{height:100%;display:block;background:var(--fill);border-radius:3px}
+#chart .chosen b{background:var(--teal)}#chart .chosen{font-weight:650;color:var(--teal)}#chart code{text-align:right;font:13px var(--mono)}
+#caption,#limit,.legend5{font-size:13px;line-height:1.6;color:var(--muted)}
+#caption{border-top:1px solid var(--line);margin-top:20px;padding-top:14px}
+#callout .pair{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+#callout b{font:600 14px var(--mono)}#limit{margin-top:16px}
+.legend5{padding:16px 24px}
+#filter[hidden]{display:none}#rows td:first-child{font:14px system-ui}#rows td{padding-block:10px}
+@media(max-width:850px){#body5{grid-template-columns:1fr}aside{border-left:0;border-top:1px solid var(--line)}#controls5{padding:16px}}
+@media(max-width:530px){#controls5 label{width:100%}#tabs button{font-size:12px;padding:0 9px}#tabs{gap:6px}#chart .line{grid-template-columns:104px 1fr 52px;gap:6px;font-size:12px}#chart code{font-size:11px}#numbers strong{font-size:22px}#numbers{gap:8px}#numbers div{font-size:11px}#chart i{height:11px}#controls5 h2{font-size:20px}.legend5{padding:14px}}
+#chart .line{grid-template-columns:165px 1fr 76px}
+#chart .line span{overflow-wrap:anywhere}
+#rows a{color:var(--teal)}
+#rows tr.flag td:last-child{color:var(--teal);font-weight:700}
+#mode{max-width:100%}
+@media(max-width:530px){#chart .line{grid-template-columns:122px 1fr 55px}#controls5 label{min-width:0}#tabs{gap:5px}#tabs button{font-size:12px;padding:0 9px}}
+#chart button.line{width:100%;border:0;text-align:left;background:transparent;padding:5px 4px;min-height:0;height:auto;font-weight:inherit;line-height:1.35}
+#chart button.line:hover,#chart button.line.chosen{background:var(--wash);color:var(--teal)}
+#chart button.line:focus-visible{outline:2px solid var(--teal)}
+#chart:has(button){gap:3px}
+.sr,.skip:not(:focus){width:1px;height:1px;position:absolute;overflow:hidden;clip-path:inset(50%)}
+.skip:focus{position:absolute;top:6px;background:var(--paper);padding:6px;z-index:100}
+header .top{min-height:70px;flex-wrap:nowrap;gap:6px}header nav{gap:23px;flex-wrap:nowrap}
+header .logo{white-space:nowrap}header nav a{font-weight:550}
+header nav a[aria-current=page]{color:var(--accent)}
+#switcher{position:relative}#switcher summary{font-size:14px;font-weight:600;list-style:none;cursor:pointer;white-space:nowrap}
+#switcher summary::-webkit-details-marker{display:none}
+#switcher>div{position:absolute;z-index:80;top:36px;right:-36px;background:var(--paper);padding:10px;width:min(304px,91vw);border:1px solid var(--line);border-radius:13px;box-shadow:0 16px 50px #091d4130;max-height:75vh;overflow:auto}
+#switcher>div a{display:block;padding:8px 10px;border-radius:7px}
+#switcher>div a:hover,#switcher>div a[aria-current]{background:var(--wash);text-decoration:none}
+#switcher small{color:var(--sub);font:12px var(--mono);margin-right:12px}
+header #theme{width:34px;height:34px;padding:0;font-size:19px;display:grid;place-items:center}
+header summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:860px){header nav>a.secondary{display:none}}
+@media(max-width:620px){header nav>a{display:none}header nav{gap:13px}header .logo{font-size:15px;gap:6px}header .logo svg{width:27px}#switcher summary{font-size:13px}header .top{min-height:58px}header #theme{height:30px;width:30px}}
+@media print{header nav,button,.filters,.library input,.skip{display:none!important}body{background:white;color:black}.wrap{width:100%}.scroll{overflow:visible}table{font-size:10px}.studygrid article{break-inside:avoid}}
+/* korayoner.dev family layer: Inter and JetBrains Mono from the package, neutral
+   surfaces, indigo for links and the first series, amber for the second. */
+@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"JetBrains Mono";font-weight:100 800;font-display:swap;src:url(fonts/jetbrains-mono-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"JetBrains Mono";font-weight:100 800;font-display:swap;src:url(fonts/jetbrains-mono-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{color-scheme:light;--ink:#111318;--muted:#5e6470;--sub:#6b717c;--line:#e2e4e9;--base:#fff;--paper:#f7f8fa;--wash:#eef0f4;--accent:#2b47b5;--fill:#5a70d0;--pale:#dde3f7;--warm:#9a5c00;--teal:#18764e;--sky:#e9ecf7;--mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+[data-theme=dark]{color-scheme:dark;--ink:#e6e8eb;--muted:#8b919a;--sub:#80868f;--line:#262a32;--base:#0b0d10;--paper:#14171d;--wash:#1b1f27;--accent:#7d93f0;--fill:#7d93f0;--pale:#242d50;--warm:#c88626;--teal:#3fa27a;--sky:#1c2238}
+body{font:14px/1.55 var(--sans);font-variant-numeric:tabular-nums}
+button,input,select,th{font-family:var(--sans)}
+h1{font-size:clamp(26px,4vw,38px);letter-spacing:-.04em;line-height:1.16}
+#inspect,#browse{border-radius:10px;box-shadow:none}
+#save{background:var(--accent);border-color:var(--accent)}
+[data-theme=dark] #save{color:#0b0d10}
+header{background:var(--base)}
+header .wrap.top{width:auto;margin:0;padding:0 20px;min-height:56px;height:56px;gap:18px}
+header .logo{gap:9px;font-size:15px;font-weight:650;letter-spacing:-.02em;min-width:0}
+header .logo svg{width:24px;height:24px;flex:none;border-radius:6px}
+header .logo small{font-weight:400;font-size:12.5px;color:var(--muted);letter-spacing:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header nav{gap:18px}
+header nav>a,#switcher summary{font-size:13px;font-weight:500;color:var(--muted);padding:7px 0 9px}
+header nav>a:hover,#switcher summary:hover{color:var(--ink);text-decoration:none}
+header nav>a[aria-current=page]{color:var(--ink);box-shadow:inset 0 -2px var(--accent)}
+header #theme{width:32px;height:32px;font-size:16px;border-radius:7px}
+#switcher>div{border-radius:10px;box-shadow:0 12px 32px #0000002e}
+footer.kd-foot{border-top:1px solid var(--line);padding:18px 0 26px;margin-top:36px;font-size:12.5px;color:var(--muted);gap:8px 18px;justify-content:flex-start}
+footer.kd-foot a{color:var(--muted)}footer.kd-foot a:hover{color:var(--ink)}
+footer.kd-foot .kd-by a{color:var(--ink)}footer.kd-foot .top-link{margin-left:auto}
+@media(max-width:720px){header .logo small{display:none}}
+@media(max-width:620px){header .wrap.top{padding:0 12px;height:52px;min-height:52px}footer.kd-foot .top-link{margin-left:0}}
+/* Links inside running text carry an underline, not colour alone (WCAG 1.4.1). */
+p a,li a,td a,dd a,.source a,.legend a,blockquote a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
+p a:hover,li a:hover,td a:hover,dd a:hover,.source a:hover{text-decoration-color:currentColor}
+.scroll:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style></head>
+<body><a class="skip" href="#start">Skip to content</a><header><div class="wrap top"><a class="logo" href="index.html"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#14171d"/><circle cx="16" cy="16" r="9" fill="none" stroke="#8b919a" stroke-width="2.4" stroke-dasharray="49.5 7.05" transform="rotate(-90 16 16)"/><path d="M16 10v6l4.5 3" fill="none" stroke="#7d93f0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12.6" cy="7.7" r="2" fill="#c88626"/></svg><span>Civil Day Atlas</span><small>how long a local day lasts</small></a>
+<nav aria-label="Main"><a class="secondary" href="index.html">Overview</a><a class="" href="Explore.html">Day explorer</a><a class="secondary" href="Revisions.html">Revisions</a><a class="" href="Resources.html">Data &amp; methods</a><a class="secondary" href="https://oss.korayoner.dev/">All projects</a><details id="switcher"><summary>Studies ⌄</summary><div><a class="" href="index.html">Overview</a><a class="" href="Explore.html"><small>01</small>Day explorer</a><a class="" href="Revisions.html"><small>02</small>Rule revisions</a><a class="" href="Lab.html"><small>03</small>Sampling lab</a><a class="" href="Weather.html"><small>04</small>Temperature records</a><a class="" href="Coverage.html"><small>05</small>Coverage and precision</a><a class="" href="Archive.html" aria-current="page"><small>06</small>Historical archive</a><a class="" href="Measures.html"><small>07</small>Physical measurements</a><a class="" href="Inference.html"><small>08</small>Sampling and inference</a><a class="" href="Benchmarks.html"><small>09</small>Replication benchmarks</a><a class="" href="Resources.html">Data &amp; methods</a></div></details><button id="theme" aria-label="Switch theme">◐</button></nav></div></header>
+<main class="wrap" id="start"><div class="lead"><div><div class="kicker">Historical archive &nbsp; / &nbsp; Study 06</div><h1>What did earlier editions miss?</h1><p>Compare local days across 219 editions of the time zone database, from 2000a to 2026f.</p></div><div class="stamp">Civil Day Atlas · v1.2.0</div></div>
+<div id="tabs"><button data-tab="sampling">Sampling hour</button><button data-tab="history">Revision history</button><button data-tab="early">Earlier rules</button><button data-tab="sources">Source checks</button></div>
+<section id="inspect"><div id="controls5"><div><div class="kicker" id="context"></div><h2 id="question"></h2></div>
+<label><span id="choose"></span><select id="mode"></select></label></div>
+<div id="body5" aria-live="polite"><div class="view"><div id="numbers"></div><div id="chart"></div><p id="caption"></p></div>
+<aside><div class="kicker" id="side"></div><h3 id="subject"></h3><div id="callout"></div><p id="limit"></p></aside></div></section>
+<section id="browse"><div class="sectionTitle"><div><div class="kicker" id="tableTitle"></div><h2 id="tableName"></h2></div><label id="filter">Region<select id="area"></select></label></div><div class="scroll"><table><thead id="head"></thead><tbody id="rows"></tbody></table></div><p class="legend5" id="foot"></p></section>
+
+<div class="notes"><div><h3>Reading the results</h3><p>All historical comparisons use exact zone identifiers. Each reference date is evaluated against the same 2026f edition in the earlier rules experiment. A difference between releases cannot establish how people set their clocks. <a href="notes/DEPTH.html">Research note</a> · <a href="depth/diagnostics.csv">Sensitivity table</a></p></div>
+<div><h3>Sources and reuse</h3><p>Rule data from <a href="https://data.iana.org/time-zones/releases/">IANA</a>. Hourly temperatures from <a href="https://meteostat.net/docs/license">Meteostat and NOAA NCEI ISD Lite</a>, filtered and reaggregated under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="depth/NOTICE.md">Attribution</a> · <a href="depth/evidence.csv">Document register</a></p></div></div></main>
+<footer class="wrap kd-foot"><span class="kd-by">Built by <a href="https://korayoner.dev/koray-oner/">Koray Öner</a></span><span>Civil Day Atlas 1.2.0 · works offline</span><a href="Resources.html#rights">Rights and credits</a><a href="https://oss.korayoner.dev/">More projects</a><a class="top-link" href="#start">Back to top ↑</a></footer>
+<script>"use strict";
+const db={"timing":[{"step_h":1,"origin_h":0,"n":996,"grids":996,"changed":839,"mae_c":0.05716057709097258},{"step_h":3,"origin_h":0,"n":996,"grids":724,"changed":654,"mae_c":0.11821153662268119},{"step_h":3,"origin_h":1,"n":996,"grids":133,"changed":74,"mae_c":0.01518574297188755},{"step_h":3,"origin_h":2,"n":996,"grids":139,"changed":110,"mae_c":0.0380530056734876},{"step_h":6,"origin_h":0,"n":996,"grids":0,"changed":0,"mae_c":0.0},{"step_h":6,"origin_h":1,"n":996,"grids":0,"changed":0,"mae_c":0.0},{"step_h":6,"origin_h":2,"n":996,"grids":131,"changed":103,"mae_c":0.07396251673360107},{"step_h":6,"origin_h":3,"n":996,"grids":724,"changed":654,"mae_c":0.23678714859437752},{"step_h":6,"origin_h":4,"n":996,"grids":133,"changed":74,"mae_c":0.0303714859437751},{"step_h":6,"origin_h":5,"n":996,"grids":8,"changed":7,"mae_c":0.0019076305220883532}],"diagnostics":[{"sample":"all","identifiers":319,"ever":59840,"endpoint":53731,"returned":6109,"changes":65982,"tested":2460129,"early_diff":77764,"late_diff":14797,"complete":996,"changed":839},{"sample":"unflagged","identifiers":313,"ever":57981,"endpoint":51872,"returned":6109,"changes":64123,"tested":2407537,"early_diff":75456,"late_diff":14777,"complete":988,"changed":832}],"prefixes":[{"prefix":"Africa","identifier_years":918,"tested":335273,"early_diff":5168,"late_diff":271},{"prefix":"America","identifier_years":2252,"tested":822475,"early_diff":18123,"late_diff":14},{"prefix":"Antarctica","identifier_years":170,"tested":62088,"early_diff":10694,"late_diff":7336},{"prefix":"Arctic","identifier_years":18,"tested":6574,"early_diff":0,"late_diff":0},{"prefix":"Asia","identifier_years":1269,"tested":463466,"early_diff":29819,"late_diff":4254},{"prefix":"Atlantic","identifier_years":173,"tested":63183,"early_diff":456,"late_diff":0},{"prefix":"Australia","identifier_years":191,"tested":69757,"early_diff":384,"late_diff":0},{"prefix":"Europe","identifier_years":915,"tested":334178,"early_diff":5036,"late_diff":0},{"prefix":"Indian","identifier_years":198,"tested":72314,"early_diff":669,"late_diff":0},{"prefix":"Pacific","identifier_years":632,"tested":230821,"early_diff":7415,"late_diff":2922}],"yearly":[{"year":2002,"early":"2000h","late":"2004g","identifiers":327,"tested":119355,"early_diff":3185,"late_diff":738,"resolved":2448,"introduced":1,"persistent":737},{"year":2003,"early":"2001d","late":"2005r","identifiers":333,"tested":121545,"early_diff":3241,"late_diff":1099,"resolved":2142,"introduced":0,"persistent":1099},{"year":2004,"early":"2002d","late":"2006p","identifiers":337,"tested":123342,"early_diff":3050,"late_diff":1539,"resolved":1511,"introduced":0,"persistent":1539},{"year":2005,"early":"2003e","late":"2007k","identifiers":341,"tested":124465,"early_diff":3866,"late_diff":1245,"resolved":2621,"introduced":0,"persistent":1245},{"year":2006,"early":"2004g","late":"2008i","identifiers":352,"tested":128480,"early_diff":4672,"late_diff":1097,"resolved":3575,"introduced":0,"persistent":1097},{"year":2007,"early":"2005r","late":"2009u","identifiers":354,"tested":129210,"early_diff":3499,"late_diff":1095,"resolved":2404,"introduced":0,"persistent":1095},{"year":2008,"early":"2006p","late":"2010o","identifiers":365,"tested":133590,"early_diff":5585,"late_diff":1219,"resolved":4366,"introduced":0,"persistent":1219},{"year":2009,"early":"2007k","late":"2011n","identifiers":373,"tested":136145,"early_diff":4708,"late_diff":1176,"resolved":3532,"introduced":0,"persistent":1176},{"year":2010,"early":"2008i","late":"2012j","identifiers":378,"tested":137970,"early_diff":4055,"late_diff":828,"resolved":3227,"introduced":0,"persistent":828},{"year":2011,"early":"2009u","late":"2013i","identifiers":380,"tested":138700,"early_diff":5871,"late_diff":730,"resolved":5141,"introduced":0,"persistent":730},{"year":2012,"early":"2010o","late":"2014j","identifiers":386,"tested":141276,"early_diff":6120,"late_diff":556,"resolved":5564,"introduced":0,"persistent":556},{"year":2013,"early":"2011n","late":"2015g","identifiers":393,"tested":143445,"early_diff":3654,"late_diff":548,"resolved":3106,"introduced":0,"persistent":548},{"year":2014,"early":"2012j","late":"2016j","identifiers":394,"tested":143810,"early_diff":4340,"late_diff":548,"resolved":3792,"introduced":0,"persistent":548},{"year":2015,"early":"2013i","late":"2017c","identifiers":397,"tested":144905,"early_diff":7620,"late_diff":552,"resolved":7068,"introduced":0,"persistent":552},{"year":2016,"early":"2014j","late":"2018i","identifiers":401,"tested":146766,"early_diff":4317,"late_diff":549,"resolved":3768,"introduced":0,"persistent":549},{"year":2017,"early":"2015g","late":"2019c","identifiers":402,"tested":146730,"early_diff":4134,"late_diff":548,"resolved":3586,"introduced":0,"persistent":548},{"year":2018,"early":"2016j","late":"2020f","identifiers":411,"tested":150015,"early_diff":3209,"late_diff":365,"resolved":2844,"introduced":0,"persistent":365},{"year":2019,"early":"2017c","late":"2021e","identifiers":412,"tested":150380,"early_diff":2638,"late_diff":365,"resolved":2273,"introduced":0,"persistent":365}],"evidence":[{"zone":"Africa/Cairo","start_date":"2014-06-24","end_date":"2014-06-29","publisher":"Microsoft","locator":"Egypt 2014 Ramadan interruption","url":"https://support.microsoft.com/en-gb/servicing/os/windows/2017/01/2014-egypt-ramadan-dst-changes-easy-fix-solutions","expected_min":-60,"observed_min":-60,"agrees":1},{"zone":"Africa/Casablanca","start_date":"2018-05-12","end_date":"2018-05-14","publisher":"Microsoft","locator":"Morocco 2018 Ramadan interruption","url":"https://support.microsoft.com/en-us/topic/update-for-dst-changes-for-volgograd-morocco-and-fiji-islands-in-windows-embedded-compact-2013-7425471e-3e79-c891-108b-2da58534111a","expected_min":-60,"observed_min":-60,"agrees":1},{"zone":"Africa/Khartoum","start_date":"2017-10-30","end_date":"2017-11-02","publisher":"Time and Date","locator":"Sudan change dated 1 November","url":"https://www.timeanddate.com/time/change/sudan?year=2017","expected_min":-60,"observed_min":-60,"agrees":1},{"zone":"Africa/Khartoum","start_date":"2017-11-10","end_date":"2017-11-12","publisher":"Microsoft","locator":"Sudan change dated 11 November","url":"https://support.microsoft.com/en-us/topic/update-for-time-zone-and-dst-2018-changes-for-fiji-islands-northern-cyprus-sudan-and-tonga-in-windows-embedded-compact-7-9417f2d5-9410-3494-57cb-b3dee12950dc","expected_min":-60,"observed_min":0,"agrees":0},{"zone":"America/Cancun","start_date":"2015-04-04","end_date":"2015-04-06","publisher":"Microsoft","locator":"Quintana Roo April DST schedule in the support article","url":"https://support.microsoft.com/en-au/servicing/os/windows-server/2017/01/daylight-saving-time-changes-for-chile-and-mexico-in-windows","expected_min":60,"observed_min":0,"agrees":0},{"zone":"America/Caracas","start_date":"2016-04-30","end_date":"2016-05-02","publisher":"Microsoft","locator":"Venezuela May 2016","url":"https://support.microsoft.com/es-es/servicing/os/windows/2016/06/june-2016-dst-and-time-zone-update-for-windows","expected_min":30,"observed_min":30,"agrees":1},{"zone":"America/Sao_Paulo","start_date":"2019-10-01","end_date":"2019-12-01","publisher":"Brazil MME","locator":"Summer time FAQ and repeal in 2019","url":"https://www.gov.br/mme/pt-br/assuntos/secretarias/secretaria-nacional-energia-eletrica/horario-de-verao","expected_min":0,"observed_min":0,"agrees":1},{"zone":"Asia/Pyongyang","start_date":"2018-05-03","end_date":"2018-05-06","publisher":"Microsoft","locator":"Korea May 2018","url":"https://support.microsoft.com/en-us/servicing/os/windows/2019/03/time-zone-and-dst-changes-in-windows-for-north-korea","expected_min":30,"observed_min":30,"agrees":1},{"zone":"Europe/Moscow","start_date":"2014-10-25","end_date":"2014-10-27","publisher":"Microsoft","locator":"Russia October 2014","url":"https://support.microsoft.com/en-us/servicing/os/windows-server/2014/09/a-september-2014-time-zone-update-for-russia-is-available","expected_min":-60,"observed_min":-60,"agrees":1},{"zone":"Europe/Volgograd","start_date":"2018-10-27","end_date":"2018-10-29","publisher":"Microsoft","locator":"Volgograd October 2018","url":"https://support.microsoft.com/en-us/topic/update-for-dst-changes-for-volgograd-morocco-and-fiji-islands-in-windows-embedded-compact-2013-7425471e-3e79-c891-108b-2da58534111a","expected_min":60,"observed_min":60,"agrees":1},{"zone":"Pacific/Apia","start_date":"2011-12-29","end_date":"2011-12-31","publisher":"Samoa MCIL","locator":"Annual report 2011\u201312 section 2.4.2.9","url":"https://www.mcil.gov.ws/sites/default/files/documents/2012-01/MCIL-AR-11-12-Sept-2013-ENG-FINAL.pdf#page=21","expected_min":1440,"observed_min":1440,"agrees":1},{"zone":"Pacific/Fiji","start_date":"2018-11-02","end_date":"2018-11-05","publisher":"Government of Fiji","locator":"Daylight Saving Order 2018 section 2","url":"https://www.fiji.gov.fj/getattachment/ac11e09c-a2f3-4bdf-9ea1-5d0138020fda/LN-36-Daylight-Saving-Order-2018.aspx#page=1","expected_min":60,"observed_min":60,"agrees":1}],"phase":[{"zone":"Africa/Cairo","step_h":1,"origin_h":0,"n":493,"grids":493,"changed":470,"mae_c":0.04859148366992974},{"zone":"Africa/Cairo","step_h":3,"origin_h":0,"n":493,"grids":493,"changed":470,"mae_c":0.14593716797063655},{"zone":"Africa/Cairo","step_h":3,"origin_h":1,"n":493,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Cairo","step_h":3,"origin_h":2,"n":493,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Cairo","step_h":6,"origin_h":0,"n":493,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Cairo","step_h":6,"origin_h":1,"n":493,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Cairo","step_h":6,"origin_h":2,"n":493,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Cairo","step_h":6,"origin_h":3,"n":493,"grids":493,"changed":470,"mae_c":0.2926774847870182},{"zone":"Africa/Cairo","step_h":6,"origin_h":4,"n":493,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Cairo","step_h":6,"origin_h":5,"n":493,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Khartoum","step_h":1,"origin_h":0,"n":231,"grids":231,"changed":184,"mae_c":0.06608946608946609},{"zone":"Africa/Khartoum","step_h":3,"origin_h":0,"n":231,"grids":231,"changed":184,"mae_c":0.19823232323232323},{"zone":"Africa/Khartoum","step_h":3,"origin_h":1,"n":231,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Khartoum","step_h":3,"origin_h":2,"n":231,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Khartoum","step_h":6,"origin_h":0,"n":231,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Khartoum","step_h":6,"origin_h":1,"n":231,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Khartoum","step_h":6,"origin_h":2,"n":231,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Khartoum","step_h":6,"origin_h":3,"n":231,"grids":231,"changed":184,"mae_c":0.3963203463203463},{"zone":"Africa/Khartoum","step_h":6,"origin_h":4,"n":231,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Khartoum","step_h":6,"origin_h":5,"n":231,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Tripoli","step_h":1,"origin_h":0,"n":20,"grids":20,"changed":18,"mae_c":0.11041666666666668},{"zone":"Africa/Tripoli","step_h":3,"origin_h":0,"n":20,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Tripoli","step_h":3,"origin_h":1,"n":20,"grids":20,"changed":18,"mae_c":0.33125},{"zone":"Africa/Tripoli","step_h":3,"origin_h":2,"n":20,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Tripoli","step_h":6,"origin_h":0,"n":20,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Tripoli","step_h":6,"origin_h":1,"n":20,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Tripoli","step_h":6,"origin_h":2,"n":20,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Tripoli","step_h":6,"origin_h":3,"n":20,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Africa/Tripoli","step_h":6,"origin_h":4,"n":20,"grids":20,"changed":18,"mae_c":0.6625},{"zone":"Africa/Tripoli","step_h":6,"origin_h":5,"n":20,"grids":0,"changed":0,"mae_c":0.0},{"zone":"America/Caracas","step_h":1,"origin_h":0,"n":103,"grids":103,"changed":53,"mae_c":0.02552061347966793},{"zone":"America/Caracas","step_h":3,"origin_h":0,"n":103,"grids":0,"changed":0,"mae_c":0.0},{"zone":"America/Caracas","step_h":3,"origin_h":1,"n":103,"grids":103,"changed":52,"mae_c":0.07645631067961164},{"zone":"America/Caracas","step_h":3,"origin_h":2,"n":103,"grids":0,"changed":0,"mae_c":0.0},{"zone":"America/Caracas","step_h":6,"origin_h":0,"n":103,"grids":0,"changed":0,"mae_c":0.0},{"zone":"America/Caracas","step_h":6,"origin_h":1,"n":103,"grids":0,"changed":0,"mae_c":0.0},{"zone":"America/Caracas","step_h":6,"origin_h":2,"n":103,"grids":0,"changed":0,"mae_c":0.0},{"zone":"America/Caracas","step_h":6,"origin_h":3,"n":103,"grids":0,"changed":0,"mae_c":0.0},{"zone":"America/Caracas","step_h":6,"origin_h":4,"n":103,"grids":103,"changed":52,"mae_c":0.1529126213592233},{"zone":"America/Caracas","step_h":6,"origin_h":5,"n":103,"grids":0,"changed":0,"mae_c":0.0},{"zone":"America/Sao_Paulo","step_h":1,"origin_h":0,"n":67,"grids":67,"changed":50,"mae_c":0.07845284447328574},{"zone":"America/Sao_Paulo","step_h":3,"origin_h":0,"n":67,"grids":0,"changed":0,"mae_c":0.0},{"zone":"America/Sao_Paulo","step_h":3,"origin_h":1,"n":67,"grids":0,"changed":0,"mae_c":0.0},{"zone":"America/Sao_Paulo","step_h":3,"origin_h":2,"n":67,"grids":67,"changed":50,"mae_c":0.2353411513859275},{"zone":"America/Sao_Paulo","step_h":6,"origin_h":0,"n":67,"grids":0,"changed":0,"mae_c":0.0},{"zone":"America/Sao_Paulo","step_h":6,"origin_h":1,"n":67,"grids":0,"changed":0,"mae_c":0.0},{"zone":"America/Sao_Paulo","step_h":6,"origin_h":2,"n":67,"grids":67,"changed":50,"mae_c":0.47139303482587064},{"zone":"America/Sao_Paulo","step_h":6,"origin_h":3,"n":67,"grids":0,"changed":0,"mae_c":0.0},{"zone":"America/Sao_Paulo","step_h":6,"origin_h":4,"n":67,"grids":0,"changed":0,"mae_c":0.0},{"zone":"America/Sao_Paulo","step_h":6,"origin_h":5,"n":67,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Europe/Volgograd","step_h":1,"origin_h":0,"n":64,"grids":64,"changed":53,"mae_c":0.10967504528985507},{"zone":"Europe/Volgograd","step_h":3,"origin_h":0,"n":64,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Europe/Volgograd","step_h":3,"origin_h":1,"n":64,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Europe/Volgograd","step_h":3,"origin_h":2,"n":64,"grids":64,"changed":53,"mae_c":0.3286830357142857},{"zone":"Europe/Volgograd","step_h":6,"origin_h":0,"n":64,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Europe/Volgograd","step_h":6,"origin_h":1,"n":64,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Europe/Volgograd","step_h":6,"origin_h":2,"n":64,"grids":64,"changed":53,"mae_c":0.6575520833333334},{"zone":"Europe/Volgograd","step_h":6,"origin_h":3,"n":64,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Europe/Volgograd","step_h":6,"origin_h":4,"n":64,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Europe/Volgograd","step_h":6,"origin_h":5,"n":64,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Pacific/Apia","step_h":1,"origin_h":0,"n":10,"grids":10,"changed":4,"mae_c":0.020833333333333332},{"zone":"Pacific/Apia","step_h":3,"origin_h":0,"n":10,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Pacific/Apia","step_h":3,"origin_h":1,"n":10,"grids":10,"changed":4,"mae_c":0.0625},{"zone":"Pacific/Apia","step_h":3,"origin_h":2,"n":10,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Pacific/Apia","step_h":6,"origin_h":0,"n":10,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Pacific/Apia","step_h":6,"origin_h":1,"n":10,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Pacific/Apia","step_h":6,"origin_h":2,"n":10,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Pacific/Apia","step_h":6,"origin_h":3,"n":10,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Pacific/Apia","step_h":6,"origin_h":4,"n":10,"grids":10,"changed":4,"mae_c":0.125},{"zone":"Pacific/Apia","step_h":6,"origin_h":5,"n":10,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Pacific/Fiji","step_h":1,"origin_h":0,"n":8,"grids":8,"changed":7,"mae_c":0.048604166666666664},{"zone":"Pacific/Fiji","step_h":3,"origin_h":0,"n":8,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Pacific/Fiji","step_h":3,"origin_h":1,"n":8,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Pacific/Fiji","step_h":3,"origin_h":2,"n":8,"grids":8,"changed":7,"mae_c":0.1371527777777778},{"zone":"Pacific/Fiji","step_h":6,"origin_h":0,"n":8,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Pacific/Fiji","step_h":6,"origin_h":1,"n":8,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Pacific/Fiji","step_h":6,"origin_h":2,"n":8,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Pacific/Fiji","step_h":6,"origin_h":3,"n":8,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Pacific/Fiji","step_h":6,"origin_h":4,"n":8,"grids":0,"changed":0,"mae_c":0.0},{"zone":"Pacific/Fiji","step_h":6,"origin_h":5,"n":8,"grids":8,"changed":7,"mae_c":0.2375}],"risk":[{"zone":"America/Havana","n":18},{"zone":"America/Iqaluit","n":7},{"zone":"America/Merida","n":4},{"zone":"America/Monterrey","n":4},{"zone":"America/Pangnirtung","n":7},{"zone":"America/Thule","n":11},{"zone":"Asia/Amman","n":8},{"zone":"Atlantic/Stanley","n":9},{"zone":"Pacific/Fiji","n":7}],"paths":[{"zone":"Pacific/Fakaofo","ever":10957,"endpoint":10957,"returned":0,"changes":10957},{"zone":"Asia/Urumqi","ever":7184,"endpoint":7184,"returned":0,"changes":7184},{"zone":"America/Cancun","ever":5809,"endpoint":374,"returned":5435,"changes":11248},{"zone":"Asia/Samarkand","ever":3470,"endpoint":3470,"returned":0,"changes":3470},{"zone":"Pacific/Niue","ever":3196,"endpoint":3196,"returned":0,"changes":3196},{"zone":"Pacific/Chatham","ever":2074,"endpoint":2074,"returned":0,"changes":2074},{"zone":"Europe/Istanbul","ever":1689,"endpoint":1689,"returned":0,"changes":1689},{"zone":"America/Cambridge_Bay","ever":1478,"endpoint":1478,"returned":0,"changes":1478},{"zone":"America/Inuvik","ever":1478,"endpoint":1478,"returned":0,"changes":1478},{"zone":"America/Iqaluit","ever":1478,"endpoint":1478,"returned":0,"changes":1478},{"zone":"America/Rankin_Inlet","ever":1478,"endpoint":1478,"returned":0,"changes":1478},{"zone":"Indian/Chagos","ever":1461,"endpoint":1461,"returned":0,"changes":1461},{"zone":"America/Montevideo","ever":1394,"endpoint":1394,"returned":0,"changes":1394},{"zone":"America/Miquelon","ever":1291,"endpoint":1291,"returned":0,"changes":1291},{"zone":"America/Tijuana","ever":1280,"endpoint":1280,"returned":0,"changes":1280},{"zone":"Atlantic/Azores","ever":1089,"endpoint":1089,"returned":0,"changes":1089},{"zone":"Atlantic/Madeira","ever":923,"endpoint":923,"returned":0,"changes":923},{"zone":"Asia/Aqtau","ever":859,"endpoint":744,"returned":115,"changes":977},{"zone":"Europe/Kaliningrad","ever":740,"endpoint":740,"returned":0,"changes":740},{"zone":"Europe/Vilnius","ever":736,"endpoint":736,"returned":0,"changes":736},{"zone":"America/Managua","ever":700,"endpoint":700,"returned":0,"changes":700},{"zone":"Antarctica/Palmer","ever":642,"endpoint":626,"returned":16,"changes":658},{"zone":"Pacific/Guam","ever":555,"endpoint":555,"returned":0,"changes":555},{"zone":"Pacific/Saipan","ever":555,"endpoint":555,"returned":0,"changes":555},{"zone":"Asia/Tehran","ever":462,"endpoint":461,"returned":1,"changes":464},{"zone":"Asia/Hong_Kong","ever":458,"endpoint":458,"returned":0,"changes":458},{"zone":"America/Guyana","ever":457,"endpoint":457,"returned":0,"changes":457},{"zone":"Asia/Manila","ever":430,"endpoint":430,"returned":0,"changes":430},{"zone":"Asia/Hovd","ever":423,"endpoint":409,"returned":14,"changes":438},{"zone":"Asia/Ulaanbaatar","ever":423,"endpoint":409,"returned":14,"changes":438},{"zone":"America/Thule","ever":366,"endpoint":366,"returned":0,"changes":366},{"zone":"Asia/Aqtobe","ever":315,"endpoint":200,"returned":115,"changes":430},{"zone":"Africa/El_Aaiun","ever":306,"endpoint":306,"returned":0,"changes":306},{"zone":"Pacific/Easter","ever":239,"endpoint":168,"returned":71,"changes":320},{"zone":"Europe/Chisinau","ever":190,"endpoint":190,"returned":0,"changes":190},{"zone":"Asia/Taipei","ever":185,"endpoint":184,"returned":1,"changes":188},{"zone":"America/Juneau","ever":183,"endpoint":183,"returned":0,"changes":183},{"zone":"Asia/Tashkent","ever":183,"endpoint":183,"returned":0,"changes":183},{"zone":"Asia/Gaza","ever":177,"endpoint":175,"returned":2,"changes":183},{"zone":"Asia/Jerusalem","ever":177,"endpoint":175,"returned":2,"changes":183},{"zone":"Europe/Vienna","ever":175,"endpoint":175,"returned":0,"changes":175},{"zone":"Indian/Mauritius","ever":162,"endpoint":162,"returned":0,"changes":162},{"zone":"Asia/Almaty","ever":131,"endpoint":16,"returned":115,"changes":246},{"zone":"Pacific/Efate","ever":130,"endpoint":130,"returned":0,"changes":130},{"zone":"Pacific/Norfolk","ever":127,"endpoint":127,"returned":0,"changes":127},{"zone":"America/Cuiaba","ever":126,"endpoint":0,"returned":126,"changes":252},{"zone":"America/Santiago","ever":126,"endpoint":110,"returned":16,"changes":142},{"zone":"Asia/Kuala_Lumpur","ever":122,"endpoint":122,"returned":0,"changes":123},{"zone":"Asia/Singapore","ever":122,"endpoint":122,"returned":0,"changes":123},{"zone":"Africa/Monrovia","ever":116,"endpoint":116,"returned":0,"changes":116},{"zone":"America/Jamaica","ever":113,"endpoint":113,"returned":0,"changes":113},{"zone":"America/Bogota","ever":97,"endpoint":39,"returned":58,"changes":156},{"zone":"Asia/Baku","ever":95,"endpoint":95,"returned":0,"changes":95},{"zone":"America/Lima","ever":90,"endpoint":90,"returned":0,"changes":90},{"zone":"America/Noronha","ever":90,"endpoint":90,"returned":0,"changes":90},{"zone":"Pacific/Nauru","ever":81,"endpoint":81,"returned":0,"changes":81},{"zone":"America/Guayaquil","ever":69,"endpoint":69,"returned":0,"changes":69},{"zone":"Pacific/Galapagos","ever":69,"endpoint":69,"returned":0,"changes":69},{"zone":"America/Grand_Turk","ever":42,"endpoint":42,"returned":0,"changes":42},{"zone":"Australia/Lord_Howe","ever":30,"endpoint":30,"returned":0,"changes":30},{"zone":"America/Goose_Bay","ever":26,"endpoint":26,"returned":0,"changes":26},{"zone":"America/St_Johns","ever":26,"endpoint":26,"returned":0,"changes":26},{"zone":"Asia/Shanghai","ever":20,"endpoint":20,"returned":0,"changes":20},{"zone":"America/Asuncion","ever":16,"endpoint":8,"returned":8,"changes":24},{"zone":"Africa/Windhoek","ever":14,"endpoint":14,"returned":0,"changes":14},{"zone":"Atlantic/Stanley","ever":8,"endpoint":8,"returned":0,"changes":8},{"zone":"Europe/Lisbon","ever":8,"endpoint":8,"returned":0,"changes":8},{"zone":"Europe/Madrid","ever":8,"endpoint":8,"returned":0,"changes":8},{"zone":"Europe/Rome","ever":8,"endpoint":8,"returned":0,"changes":8},{"zone":"Europe/San_Marino","ever":8,"endpoint":8,"returned":0,"changes":8},{"zone":"Europe/Simferopol","ever":8,"endpoint":8,"returned":0,"changes":8},{"zone":"Europe/Vatican","ever":8,"endpoint":8,"returned":0,"changes":8},{"zone":"Asia/Amman","ever":7,"endpoint":7,"returned":0,"changes":7},{"zone":"Pacific/Tongatapu","ever":6,"endpoint":6,"returned":0,"changes":6},{"zone":"Asia/Anadyr","ever":4,"endpoint":4,"returned":0,"changes":4},{"zone":"Asia/Irkutsk","ever":4,"endpoint":4,"returned":0,"changes":4},{"zone":"Asia/Kamchatka","ever":4,"endpoint":4,"returned":0,"changes":4},{"zone":"Asia/Krasnoyarsk","ever":4,"endpoint":4,"returned":0,"changes":4},{"zone":"Asia/Magadan","ever":4,"endpoint":4,"returned":0,"changes":4},{"zone":"Asia/Novosibirsk","ever":4,"endpoint":4,"returned":0,"changes":4},{"zone":"Asia/Omsk","ever":4,"endpoint":4,"returned":0,"changes":4},{"zone":"Asia/Seoul","ever":4,"endpoint":4,"returned":0,"changes":4},{"zone":"Asia/Vladivostok","ever":4,"endpoint":4,"returned":0,"changes":4},{"zone":"Asia/Yakutsk","ever":4,"endpoint":4,"returned":0,"changes":4},{"zone":"Asia/Yekaterinburg","ever":4,"endpoint":4,"returned":0,"changes":4},{"zone":"Asia/Yerevan","ever":4,"endpoint":4,"returned":0,"changes":4},{"zone":"Europe/Malta","ever":4,"endpoint":4,"returned":0,"changes":4},{"zone":"Europe/Moscow","ever":4,"endpoint":4,"returned":0,"changes":4},{"zone":"Europe/Samara","ever":4,"endpoint":4,"returned":0,"changes":4},{"zone":"Pacific/Kiritimati","ever":2,"endpoint":2,"returned":0,"changes":2},{"zone":"Pacific/Kwajalein","ever":2,"endpoint":2,"returned":0,"changes":2},{"zone":"America/Hermosillo","ever":1,"endpoint":1,"returned":0,"changes":1},{"zone":"America/Mazatlan","ever":1,"endpoint":1,"returned":0,"changes":1}]},el=id=>document.getElementById(id),text=(id,x)=>el(id).textContent=x;
+const fmt=n=>n.toLocaleString("en-US"),pct=x=>x==null?"—":(x*100).toFixed(1)+"%",deg=x=>x==null?"—":x.toFixed(4)+" °C";
+let tab;
+const value=id=>el(id).value;
+function chart(rows){
+  el("chart").innerHTML=rows.map(([s,x,highlight])=>`<div class="line ${highlight?"chosen":""}"><span>${s}</span><i><b style="width:${100*x}%"></b></i><code>${pct(x)}</code></div>`).join("");
+}
+function stats(rows){el("numbers").innerHTML=rows.map(([s,x])=>`<div><strong>${x}</strong>${s}</div>`).join("")}
+function aside(subject,heading,rows,note){
+  text("side",subject);text("subject",heading);text("limit",note);
+  el("callout").innerHTML=rows.map(([s,x])=>`<div class="pair"><span>${s}</span><b>${x}</b></div>`).join("");
+}
+function table(title,headers,rows,foot){
+  text("tableName",title);
+  el("head").innerHTML="<tr>"+headers.map(s=>"<th>"+s+"</th>").join("")+"</tr>";
+  el("rows").replaceChildren();
+  for(const row of rows){
+    const tr=document.createElement("tr");
+    for(const v of row){const td=document.createElement("td");td.textContent=v;tr.append(td)}
+    el("rows").append(tr);
+  }
+  text("foot",foot);
+}
+const options={
+sampling:[[6,"Every six hours"],[3,"Every three hours"],[1,"Every hour"]],
+history:[["all","All eligible identifiers"],["unflagged","Exclude flagged identifiers"]],
+early:[[0,"All years · 2002–2019"],...db.yearly.map(r=>[r.year,String(r.year)])],
+sources:[["all","All checks"],["flags","Disagreements"]]};
+const clock=h=>String(h).padStart(2,"0")+":00 UTC";
+let selected=null;
+function paint(){
+ const mode=value("mode");
+
+ el("filter").hidden=true;
+ if(tab==="sampling"){
+  const rows=db.timing.filter(r=>r.step_h===+mode);
+  const best=rows.find(r=>r.origin_h===selected)||rows.reduce((a,b)=>a.changed>b.changed?a:b);
+  text("context","Matched dates · 2010–2019");
+  text("question","Does the starting hour hide the change?");
+  text("choose","Sampling interval");
+  stats([["Same complete pairs",fmt(best.n)],["Grid changed",fmt(best.grids)],["Changed at "+clock(best.origin_h),fmt(best.changed)]]);
+  chart(rows.map(r=>[clock(r.origin_h),r.changed/r.n,r===best]));
+  [...el("chart").children].forEach((entry,i)=>{
+    const btn=document.createElement("button");
+    btn.type="button";btn.className=entry.className;btn.setAttribute("aria-pressed",rows[i]===best);
+    btn.innerHTML=entry.innerHTML;
+    btn.onclick=()=>{selected=rows[i].origin_h;paint();el("chart").children[i].focus({preventScroll:true})};
+    entry.replaceWith(btn);
+  });
+  text("caption","Select a starting hour to inspect the stations. Bars show the share of changed means. Every start time uses the same dates and hourly readings. A different start time selects a different subset of those readings.");
+  aside("Selected start",clock(best.origin_h),[["Different sample times",fmt(best.grids)],["Different means",fmt(best.changed)],["Mean absolute change",deg(best.mae_c)]],
+  "The comparison uses the last edition labelled two years before the target year and the 2026f reference. Selection favors stations with complete coverage.");
+  text("tableTitle","Contributing stations · "+clock(best.origin_h));
+  table("Where do the changes occur?",["Time zone","Complete","Grid changed","Mean changed","Mean |Δ|"],db.phase.filter(r=>r.step_h===+mode&&r.origin_h===best.origin_h).map(r=>[r.zone,fmt(r.n),fmt(r.grids),fmt(r.changed),deg(r.mae_c)]),"Rows include only stations with complete hourly pairs. The weather table records every station-year, including those with no complete pairs.");
+ }else if(tab==="history"){
+  const a=db.diagnostics.find(r=>r.sample===mode);
+  const list=db.paths.filter(r=>mode==="all"||!db.risk.some(q=>q.zone===r.zone));
+  text("context","1970–1999 · fixed historical cohort");text("question","What disappears between the endpoints?");text("choose","Compiler sensitivity");
+  stats([["Stable identifiers",fmt(a.identifiers)],["Dates ever revised",fmt(a.ever)],["Back to initial window",fmt(a.returned)]]);
+  chart(list.slice(0,6).map(r=>[r.zone,r.ever/10957,r.returned>0]));
+  text("caption","Most affected identifiers. Each bar is a share of the 10,957 dates in the study period. Teal marks identifiers with at least one return to the initial window.");
+  aside("Full path","Across 218 edition steps",[["Changes with repeats",fmt(a.changes)],["Endpoint differences",fmt(a.endpoint)],["Returns among revised",pct(a.returned/a.ever)]],
+  "Nine identifiers had at least one discrepant time probe across compilation methods. Six belong to this fixed cohort. The exclusion removes their entire histories.");
+  text("tableTitle","Revised identifiers · "+list.length);
+  table("Changes by identifier",["Time zone","Ever revised","Endpoint","Returned","All changes"],list.map(r=>[r.zone,fmt(r.ever),fmt(r.endpoint),fmt(r.returned),fmt(r.changes)]),"A date that returns to the initial UTC window can disappear from a first-versus-last comparison.");
+ }else if(tab==="early"){
+  const rows=db.yearly.filter(r=>+mode===0||r.year===+mode);
+  const sum=k=>rows.reduce((n,r)=>n+r[k],0);
+  text("context","2002–2019 · reference edition 2026f");text("question","How often do the windows disagree?");text("choose","Reference year");
+  stats([["Identifier-dates",fmt(sum("tested"))],["Early differences",fmt(sum("early_diff"))],["Later differences",fmt(sum("late_diff"))]]);
+  const x=sum("early_diff"),y=sum("late_diff"),b=sum("persistent");
+  chart([["Early only",(x-b)/x,true],["Both editions",b/x,false]]);
+  text("caption","Bars partition the early differences. The early and later editions use year labels two years before and after each reference year. The table lists each edition pair.");
+  aside("Compared with 2026f","Window disagreements",[["Early share",pct(x/sum("tested"))],["Later share",pct(y/sum("tested"))],["New in later edition",fmt(y-b)]],
+  "Cohorts vary by year. A later match is agreement with a database edition. The study does not establish historical correctness.");
+  text("tableTitle","Matched identifiers within each year");
+  table("Earlier and later rules",["Year","Edition pair","Identifiers","Early only","Both","Later only"],rows.map(r=>[r.year,r.early+" / "+r.late,r.identifiers,fmt(r.resolved),fmt(r.persistent),fmt(r.introduced)]),"The common sample requires a listed identifier in all three releases and complete calendar coverage.");
+ }else{
+  const rows=db.evidence.filter(r=>mode==="all"||!r.agrees),hits=db.evidence.filter(r=>r.agrees).length;
+  text("context","External documents · purposive checks");text("question","Do published claims agree with 2026f?");text("choose","Table filter");
+  stats([["Claims",db.evidence.length],["Agree",hits],["Disagree",db.evidence.length-hits]]);
+  chart([["Agreement",hits/db.evidence.length,true],["Disagreement",1-hits/db.evidence.length,false]]);
+  text("caption","These checks compare changes in UTC offset at noon UTC on two selected dates. Several documents describe planned changes. This small set cannot estimate the accuracy of a time zone database.");
+  aside("Two open differences","Khartoum and Cancún",[["Khartoum · 10–12 Nov 2017","−60 vs 0 min"],["Cancún · 4–6 Apr 2015","+60 vs 0 min"]],"The first value represents a published claim. The second comes from 2026f. The earlier November interval for Khartoum is tested separately.");
+  text("tableTitle","External documents · "+rows.length+" checks");
+  table("Evidence register",["Time zone","First date","Second date","Claim (min)","2026f (min)","Source","Result"],rows.map(r=>[r.zone,r.start_date,r.end_date,r.expected_min,r.observed_min,r.publisher,r.agrees?"Agree":"Disagree"]),"Source links open the publisher’s website. The offline register preserves each citation and numerical comparison.");
+  rows.forEach((r,i)=>{const tr=el("rows").children[i],a=document.createElement("a");a.href=r.url;a.textContent=r.publisher;a.rel="noreferrer";a.target="_blank";tr.children[5].replaceChildren(a);if(!r.agrees)tr.className="flag"});
+ }
+}
+function switchTab(name){
+ tab=name;selected=null;
+ for(const b of el("tabs").children)b.setAttribute("aria-pressed",b.dataset.tab===name);
+ el("mode").replaceChildren(...options[name].map(([key,label])=>new Option(label,key)));
+ paint();
+}
+for(const b of el("tabs").children)b.onclick=()=>switchTab(b.dataset.tab);
+el("mode").onchange=()=>{selected=null;paint()};
+el("theme").onclick=()=>{const d=document.documentElement.dataset;d.theme=d.theme==="dark"?"light":"dark"};
+switchTab("sampling");
+</script><script>(()=>{
+const menu=document.querySelector("#switcher"),root=document.documentElement,t=document.querySelector("#theme");
+function sync(){t.textContent=root.dataset.theme==="dark"?"☀":"◐";t.setAttribute("aria-label",root.dataset.theme==="dark"?"Use light theme":"Use dark theme")}
+let saved=null;try{saved=localStorage.getItem("cda-mode")}catch{}
+root.dataset.theme=saved==="dark"||saved==="light"?saved:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
+sync();
+t.onclick=()=>{root.dataset.theme=root.dataset.theme==="dark"?"light":"dark";sync();try{localStorage.setItem("cda-mode",root.dataset.theme)}catch{}};
+document.addEventListener("click",e=>{if(!menu.contains(e.target))menu.open=false});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&menu.open){menu.open=false;menu.querySelector("summary").focus()}});
+const q=new URLSearchParams(location.search),z=q.get("zone"),d=q.get("date");
+if(location.pathname.endsWith("Explore.html")&&z&&d&&typeof inspect==="function"&&Object.hasOwn(atlas,z)&&/^\d{4}-\d\d-\d\d$/.test(d)&&d>=start&&d<=end&&Number.isFinite(Date.parse(d))&&new Date(d).toISOString().slice(0,10)===d)inspect(z,d);
+})();
+</script></body></html>
+
+<!--MIT License
+
+Copyright (c) 2026 Koray Öner
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+Unless specified below, all files in the tz code and data (including
+this LICENSE file) are in the public domain.
+
+If the files date.c, newstrftime.3, and strftime.c are present, they
+contain material derived from BSD and use the BSD 3-clause license.
+-->

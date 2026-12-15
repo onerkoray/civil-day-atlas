@@ -1,0 +1,73 @@
+design | sites | contributing | screened | n | changed | pooled_pct | station_pct | region_pct | mean_abs_c | largest_pct | effective_sites | lower_pct | upper_pct
+archive | 5 | 5 | 7390 | 7368 | 6888 | 93.485 | 93.487 | 93.487 | 0.107057 | 20.06 | 5.0 | 93.207 | 93.505
+check | 1 | 1 | 362 | 360 | 355 | 98.611 | 98.611 | 98.611 | 0.110081 | 100.0 | 1.0 | 98.066 | 98.619
+expanded | 47 | 13 | 36772 | 2027 | 1605 | 79.181 | 76.363 | 76.231 | 0.074262 | 51.998 | 3.297 | 4.365 | 98.852
+historical | 22 | 3 | 7837 | 70 | 52 | 74.286 | 59.375 | 64.063 | 0.044211 | 91.429 | 1.19 | 0.664 | 99.77
+original | 25 | 10 | 28935 | 1957 | 1553 | 79.356 | 81.46 | 79.505 | 0.075337 | 53.858 | 3.083 | 5.367 | 98.604
+shift | 48 | 46 | 17434 | 15031 | 13030 | 86.688 | 86.057 | 86.093 | 0.075243 | 2.422 | 43.831 | 74.739 | 88.522
+substitution | 47 | 13 | 36772 | 8652 | 7871 | 90.973 | 80.27 | 78.771 | 0.100017 | 17.083 | 6.243 | 21.405 | 97.876
+
+name | n | changed
+Subic Bay | 64 | 50
+Cartagena / Rafael Nunez | 4 | 0
+Cali / Alfonso Bonillaaragon | 2 | 2
+
+name | remaining | pooled_share | pooled_mae_c
+Lajes Acores | 973 | 0.8108941418293937 | 0.0860009959282715
+
+site | counterpart | candidates | direct_n | prior_n | joint | agreed | switches | mean_gap_c
+C2202570 | 71957 | 1478 | 1470 | 188 | 188 | 28 | 14 | 0.012934415
+C2300500 | 71926 | 1478 | 1464 | 128 | 128 | 12 | 20 | 0.014182688
+C2400600 | 71925 | 1478 | 1478 | 142 | 142 | 17 | 19 | 0.013770667
+C2402590 | 71909 | 1478 | 1478 | 147 | 147 | 17 | 26 | 0.013924628
+C2403500 | 71924 | 1478 | 1478 | 138 | 138 | 10 | 22 | 0.01363159
+D01420 | G10637 | 362 | 360 | 362 | 360 | 360 | 0 | 0.0
+
+mode | hours | original_whole | direct_whole | exact_hours | pairs | exact_pairs | disagreements
+half_away | 54554 | 54554 | 4940 | 54401 | 743 | 739 | 0
+half_even | 54554 | 54554 | 4940 | 52295 | 743 | 672 | 19
+half_upward | 54554 | 54554 | 4940 | 52787 | 743 | 695 | 13
+native | 54554 | 54554 | 4940 | 4930 | 743 | 84 | 101
+
+mode | paired | n | changed_mean | below_zero_switch | prior_switch
+half_away | 1 | 743 | 622 | 1 | 1
+half_even | 1 | 743 | 623 | 1 | 1
+half_upward | 1 | 743 | 623 | 1 | 1
+native | 1 | 743 | 723 | 0 | 1
+half_away | 0 | 6625 | 5546 | 36 | NA
+half_even | 0 | 6625 | 5541 | 35 | NA
+half_upward | 0 | 6625 | 5544 | 35 | NA
+native | 0 | 6625 | 6165 | 35 | NA
+
+day | version | mode | orig_old | orig_new | direct_old | direct_new
+1979-09-17 | 2022g | half_away | -1.0 | 0.0 | -1.0 | 0.0
+1979-09-17 | 2022g | half_even | -1.0 | 0.0 | -1.0 | 0.0
+1979-09-17 | 2022g | half_upward | -1.0 | 0.0 | -1.0 | 0.0
+1979-09-17 | 2022g | native | -1.0 | 0.0 | -0.7 | -0.3
+
+step | sample | n | changed | pct | step_pp
+1 | baseline | 2027 | 1605 | 79.1811 | NA
+2 | common support | 2027 | 1706 | 84.1638 | 4.9827
+3 | all direct cases | 8652 | 7871 | 90.9732 | 6.8094
+
+design | region | sites | contributing | screened | n | changed | pooled_share | station_share | station_mae_c
+shift | Africa | 8 | 7 | 2908 | 1436 | 1191 | 0.8293871866295265 | 0.8140229787924118 | 0.04372474793606971
+shift | Asia | 8 | 8 | 2912 | 2891 | 2345 | 0.8111380145278451 | 0.8110065494608933 | 0.06522930774389213
+shift | Europe | 8 | 8 | 2896 | 2758 | 2643 | 0.9583031182015953 | 0.9585587564882618 | 0.10012533214761388
+shift | North America | 8 | 8 | 2904 | 2723 | 2290 | 0.8409842085934631 | 0.8322153085011105 | 0.07259091825576103
+shift | Oceania | 8 | 7 | 2906 | 2437 | 2247 | 0.9220352892901108 | 0.9239661819161041 | 0.0731902656777078
+shift | South America | 8 | 8 | 2908 | 2786 | 2314 | 0.8305814788226848 | 0.8257815123477652 | 0.07887815490246788
+
+providers | complete | changed
+1 | 12526 | 10957
+2 | 2386 | 1980
+3 | 119 | 93
+
+omitted_region | pct | abs_c
+Africa | 87.031 | 0.078003
+Asia | 87.091 | 0.073702
+Europe | 84.14 | 0.066723
+North America | 86.667 | 0.07223
+Oceania | 84.832 | 0.07211
+South America | 86.795 | 0.070972
+

@@ -1,0 +1,2 @@
+PASS · every phase histogram, including 134 distinct modulo patterns and nine fixed cases
+PASS · SQLite and Parquet agree on all nine fields for 6381648 rows

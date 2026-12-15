@@ -1,0 +1,1 @@
+PASS 43,944 primary, diagnostic and year-edge estimates, 32,109 threshold checks, 996 matched temperature dates, 859,104 hourly labels, SQL and CSV parity

@@ -1,0 +1,8 @@
+.bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin:8px 0 15px;color:var(--muted);font-size:12px}.bar label{display:flex;align-items:center;gap:10px}.bar label[hidden]{display:none}.bar select{font-size:13px;padding:7px 12px}
+#chart .line{grid-template-columns:132px 1fr 62px}
+#chart .dotrow{display:grid;grid-template-columns:105px 1fr 25px;gap:12px;align-items:center;font-size:14px;margin:4px 0}
+.dots{display:flex;gap:4px;flex-wrap:wrap}#chart .dots i{width:11px;height:16px;border-radius:3px;background:var(--fill)}#chart .dots.era i{background:var(--teal)}#chart .dots.joint i{background:var(--warm)}#chart .dotrow b{background:transparent;text-align:right;font:600 14px var(--mono)}
+#rows td.up,#rows td.down{color:var(--teal);font-weight:700;background:var(--wash)}#rows td.down{color:var(--warm)}
+#callout .pair{gap:7px}#limit{overflow-wrap:anywhere}
+#mode{max-width:100%}#chart .dotrow small{color:var(--muted)}
+@media(max-width:530px){#controls5 label{min-width:0}.bar label{width:100%}.bar select{min-width:0}#chart .dotrow{grid-template-columns:82px 1fr 21px;font-size:12px;gap:5px}#chart .dots i{width:8px;height:13px}#chart .line{grid-template-columns:96px 1fr 51px}#numbers strong{font-size:20px}#tabs button{padding:0 8px}#numbers div{min-width:68px;overflow-wrap:anywhere}}

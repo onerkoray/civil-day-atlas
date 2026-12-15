@@ -1,0 +1,2 @@
+PASS all 33 pinned archive replays
+PASS offline history fingerprints and licence identity

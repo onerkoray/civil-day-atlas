@@ -1,0 +1,24 @@
+# Civil Day Atlas 1.2.0 · workflow rerun · 2026-12-15 · Ubuntu 24.04, rustc 1.97.0, Python 3.13.18, SQLite 3.53.1
+# A third environment: Python and SQLite differ from the 1.0.1 and 1.1.0 reruns (3.12.3 and 3.45.1).
+PASS python verify.py · 580 packaged file hashes match and no file is unlisted
+PASS cargo fmt --check
+PASS cargo clippy --all-targets --locked --offline -- -D warnings
+PASS python tools/physical_source.py --bundled · study 07 pins, roster and unit conventions
+PASS python tools/build.py (fresh directory) · cargo test and every study contract
+PASS diff -qr release/tables build/tables · identical
+PASS cmp of by_zone.csv, durations.csv, results.json, phase_counts.csv and the ten top-level readers · identical
+PASS diff -qr -x '*.sqlite' for history, lab, weather, coverage, depth, physical, inference, benchmark · identical
+PASS all nine SQLite databases logically identical row for row; atlas.sqlite differs only in the stored release string
+PASS python tests/databases.py · integrity, foreign keys and views in all nine databases
+PASS python tests/links.py · 1079 local links in 35 HTML pages and 23 Markdown files
+PASS python tests/claims.py · all nine replication SQL files match checks/ line for line
+PASS python tests/libc_reference.py · glibc localtime_r on 146,778 edition-dates and 42,272,064 quarter-hour labels
+PASS python tests/history_reference.py · 33 slim compilations, 388 profiles
+PASS python tests/zoneinfo_cross.py · all 15,148 exceptions from the operating system's zone files (tzdata 2026e)
+PASS python python/tests/against_release.py · civilday reproduces all 15,148 exceptions
+PASS python -m unittest discover -s python/tests · 14 tests on Python 3.9.25 and 3.13.18
+PASS civilday wheel and sdist built; twine check; mypy --strict; ruff check and format
+PASS audit example equals replication/result.json
+PASS nine browser suites on the release · five widths, both themes, no network
+PASS python tests/accessibility.py · 35 pages, light and dark, zero WCAG 2.2 AA violations (axe-core 4.14.1)
+SKIP python tests/reference.py on Ubuntu zic · runs in the Debian 13 job; see docs/REPRODUCE.md

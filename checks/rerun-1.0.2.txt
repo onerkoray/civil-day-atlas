@@ -1,0 +1,43 @@
+# Civil Day Atlas 1.0.2 · workflow rerun · 2026-12-14T19:07:49Z · Ubuntu 24.04, rustc 1.97.0, Python 3.12.3, SQLite 3.45.1
+PASS cargo fmt
+PASS cargo clippy
+PASS 98 pinned JSON responses re-extracted byte for byte
+PASS study 07 pins, roster and unit conventions
+{'releases': 33, 'zone_union': 352, 'matched': 307, 'excluded': 15354, 'eligible': 5591080, 'comparisons': 178914560, 'nonzero_steps': 12, 'adjacent_changed': 22843, 'adjacent_duration': 232, 'affected_zones': 27, 'ever_changed': 22841, 'ever_duration': 231, 'net_changed': 22840, 'net_duration': 230, 'returned': 1, 'hidden_all': 100, 'hidden_any': 101, 'hidden_lost': 0, 'hidden_gained': 1}
+PASS 307 complete timelines, all release windows, ledger, balanced and pairwise results, masks, CSV and SQLite parity
+{'change_events': 22843, 'geometries': 88, 'grids': 194, 'trials': 110670, 'cadences': {'900': {'origin_event_pairs': 20558700, 'same_count_distinct': 20349900, 'different_count': 208800, 'identical': 0, 'aligned_distinct': 22843, 'aligned_same_count_distinct': 22611, 'always_distinct_profiles': 88, 'sometimes_distinct_profiles': 0, 'never_distinct_profiles': 0}, '3600': {'origin_event_pairs': 82234800, 'same_count_distinct': 75540600, 'different_count': 820800, 'identical': 5873400, 'aligned_distinct': 22843, 'aligned_same_count_distinct': 22612, 'always_distinct_profiles': 77, 'sometimes_distinct_profiles': 11, 'never_distinct_profiles': 0}}}
+PASS 110,670 paired trials, 396,000 profile-origin combinations, 40 exact summaries, four bounds and CSV/SQLite agreement
+PASS fixture and reversal, decimal values, shifted grid, invalid timestamps, missing, nonfinite and duplicate inputs
+PASS 159,964 temperatures, 86,805 pairs, 37,710 contrast classifications, Phase 3 grid parity, exact bounds and table checks
+PASS coverage tables and paired archive keys
+{'zone_dates': 6381648, 'eligible': 6366018, 'excluded': 15630, 'anomalous': 15148, 'skipped': 5, 'split': 126, 'hourly_mismatch': 260, 'quarter_mismatch': 126, 'hidden_hourly': 101, 'phase_sensitive': 260, 'can_hide': 257, 'zones': 312, 'release': '1.0.2', 'tzdb': '2026f'}
+PASS · every phase histogram, including 134 distinct modulo patterns and nine fixed cases
+PASS · joint and marginal feasibility, both cadences, masked dates and bounds
+PASS 61,958 panel rows, all observed means and extrema, 29,472 rounding checks, archive substitution and six-region balance
+PASS 219 editions, 65,982 historical changes, 2,460,129 horizon comparisons, 9,303 weather contrasts, 9,960 matched phases, 15 CSV exports and diagnostics
+PASS 43,944 primary, diagnostic and year-edge estimates, 32,109 threshold checks, 996 matched temperature dates, 859,104 hourly labels, SQL and CSV parity
+PASS 117 sampled units, 16,492 daily aggregates from ERA5 end labels, three exact design estimates and variances, 209,979 resamples, 4,999 validation draws and all CSV/SQLite records
+PASS ZoneInfo 73389 dates 31704048 membership checks
+PASS 1,516,392 hourly labels, 64,524 total pairs, five thresholds, 42 zones, negative transfer result, CSV and SQLite parity
+PASS integrity checks, declared foreign keys and view resolution across all nine SQLite databases
+[('README.md', 'release/daily.parquet')]
+PASS release/tables identical
+42272064
+PASS glibc localtime_r on 146,778 edition-dates and 42,272,064 quarter-hour labels
+PASS 33 slim compilations, 10,686 identifier-release records, 515 distinct binary/profile pairs
+PASS 388 profiles, 18,262 dates per pair, including guards, skips and disconnected UTC sets
+Reference path uses Python ZoneInfo, 12-hour probes, bisection and independent per-date intersections.
+PASS audit example
+System tzdata: version 2026e · 312 identifiers · 15,148 exceptions found
+PASS · all 15,148 packaged exceptions, durations, UTC components and hourly and quarter-hour counts reproduced from the operating system's zone files
+PASS · six cases, shifted grid export, exclusions, date navigation, filters, pagination and five screen widths. No network requests.
+PASS offline reader links, all three cases, reversal, empty transition, filters, CSV totals, dark theme, five viewport widths
+PASS 331 browser comparisons with Rust, 4 presets, CSV round trip, 5 widths, theme, deep link, no network
+PASS 4,685 hourly differences in browser, missing values, source credit, export, presets, schedules, five widths and no network
+PASS coverage, four precision rules, four historical designs, two weighting choices, Africa filter, five widths, both themes and no network
+PASS four archive tabs, all ten sampling origins, two cohorts, edition filter, evidence flags, five viewport widths, both themes and no network
+PASS four measurement tabs, two samples, seven thresholds, three measures, two diagnostics, 28 edges, five viewport widths, both themes and no network
+PASS four tabs, 13 views, survey estimates, strata, paired sensitivity, calibration histogram, five screen widths, both themes, no network
+PASS offline portal, 5 deep links, search, mobile navigation, resources, 13 views and CSV round trips, both themes and 5 widths
+--- tests/reference.py with this machine's zic (expected to stop at America/Ojinaga, see docs/REPRODUCE.md)
+FAIL · America/Ojinaga: zic output (1667116801, -18000) differs from the source offsets (1678608000, -18000) (UTC seconds, offset). Compiler: zic (Ubuntu GLIBC 2.39-0ubuntu8.12) 2.39. The recorded pass used Debian glibc zic 2.41. See docs/REPRODUCE.md.

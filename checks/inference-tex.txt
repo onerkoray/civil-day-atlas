@@ -1,0 +1,2 @@
+PASS three LaTeX tables compiled with pdfLaTeX, article, booktabs and graphicx
+PASS independent Tectonic compilation in a minimal article

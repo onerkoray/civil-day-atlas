@@ -1,0 +1,9 @@
+{
+  "NOTICE.md": "cdf8ab9fa1388c9404c6cd080ed594cfc4ed5dca2a10b88a0442fc3cefcac1f6",
+  "catalogue.csv": "c878f43ca3726601b9f904d40adce73e3bc106b35315bbdaf63e7d89091790ce",
+  "design.md": "192d8aba3303273cee3ce99ff450ecb5688db65bd9d50f1c34dd8b649c58ef85",
+  "draw.csv": "8a85b48a9ff6c5fadf9361d2e6c36b21a353f8a611ce2346b814e2989788343c",
+  "responses.zip": "aa1cc06a9a274014edcf185b1f76135d1e6f2d5aa11e51afe1986f895652e74d",
+  "sources.json": "7c3fa701fb59b8b50d25ea3a99ed5ad37568cad1cd99e235038081879b924940",
+  "stations.parquet": "9d0a04c865b3bb838bdc9e65a3513717e79f5645b7071e852eb4d8f7e9c87c5d"
+}

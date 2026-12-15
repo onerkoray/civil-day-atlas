@@ -1,0 +1,3 @@
+PASS · 312 zones and 6,381,648 date classifications, including 15,630 exclusions
+PASS · all 15,148 exceptions, UTC components, wall gaps, repetitions and sampled counts
+Reference implementation: unbounded slim zic + Python ZoneInfo, 12-hour probes and second-level bisection

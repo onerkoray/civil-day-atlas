@@ -1,0 +1,7 @@
+cohort,metric,n,neither,one_changed,both_changed,opposite,same_sign
+extension,precip,1971,790,779,402,143,1049
+extension,pressure,1971,6,82,1883,194,1695
+extension,solar,1971,1971,0,0,0,1971
+linked,precip,2616,1896,468,252,70,2078
+linked,pressure,2616,4,97,2515,213,2306
+linked,solar,2616,2616,0,0,0,2616

@@ -1,0 +1,2 @@
+PASS 98 pinned JSON responses re-extracted byte for byte
+PASS study 07 pins, roster and unit conventions

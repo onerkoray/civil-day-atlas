@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Study 08 · Research tables</title>
+ <style>body{font:16px/1.5 Georgia,serif;color:#14243b;max-width:860px;margin:3em auto;padding:0 16px}header,footer{font:13px/1.6 system-ui;color:#39546b}section{break-inside:avoid;margin:2em 0}h1{margin:.4em 0}h2{font-size:19px}a{color:#075787}div{overflow:auto}table{width:100%;font:14px/1.4 system-ui;font-variant-numeric:tabular-nums;border-collapse:collapse;border-block:2px solid}th,td{text-align:right;white-space:nowrap;padding:.45em}th{border-bottom:1px solid}td:first-child,th:first-child{text-align:left}p{font-size:14px}@media print{body{margin:0}section{margin:12pt 0}table,p,footer,header{font-size:9pt}h1{font-size:16pt}h2{font-size:11pt}div{overflow:visible}}</style>
+ <header>CIVIL DAY ATLAS · RESEARCH TABLES 08 · 1.2.0 &nbsp; <a href="../Inference.html">Explore</a> · <a href="Tables.tex">LaTeX</a></header>
+ <h1>Daily precipitation under two calendar editions</h1>
+ <header>2002–2019 · <a href="https://open-meteo.com/">Weather data by Open-Meteo.com</a> · NASA POWER · Meteostat · <a href="NOTICE.md">Credits</a></header>
+<section><h2>Table 1. Coverage by time zone prefix</h2><div><table><thead><tr><th>Prefix</th><th>Whole hours</th><th>Study 07</th><th>Eligible</th><th>Study 08</th></tr></thead><tbody>
+<tr><td>Africa</td><td>5,152</td><td>2,305</td><td>5,152</td><td>1,045</td></tr>
+<tr><td>America</td><td>16,950</td><td>1,098</td><td>15,775</td><td>3,612</td></tr>
+<tr><td>Antarctica</td><td>10,646</td><td>0</td><td>9,168</td><td>1,990</td></tr>
+<tr><td>Arctic</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Asia</td><td>27,381</td><td>195</td><td>24,756</td><td>5,312</td></tr>
+<tr><td>Atlantic</td><td>456</td><td>0</td><td>456</td><td>456</td></tr>
+<tr><td>Australia</td><td>267</td><td>147</td><td>267</td><td>193</td></tr>
+<tr><td>Europe</td><td>5,002</td><td>559</td><td>5,002</td><td>1,401</td></tr>
+<tr><td>Indian</td><td>663</td><td>87</td><td>300</td><td>300</td></tr>
+<tr><td>Pacific</td><td>6,872</td><td>196</td><td>6,119</td><td>2,183</td></tr>
+<tr><td>Total</td><td>73,389</td><td>4,587</td><td>66,995</td><td>16,492</td></tr>
+</tbody></table></div><p>Columns count zone-dates. Eligible dates have a matching catalogue coordinate. The two samples can overlap. Prefixes follow IANA naming.</p></section>
+<section><h2>Table 2. Estimated frequency of a change</h2><div><table><thead><tr><th>Outcome</th><th>Events</th><th>Raw %</th><th>Design %</th><th>95% interval</th><th>Bootstrap 95%</th></tr></thead><tbody>
+<tr><td>Wet-day switch</td><td>195</td><td>1.182</td><td>1.196</td><td>[0.906, 1.485]</td><td>[0.915, 1.498]</td></tr>
+<tr><td>Length change</td><td>198</td><td>1.201</td><td>1.187</td><td>[1.052, 1.323]</td><td>[1.053, 1.326]</td></tr>
+<tr><td>Rain total change</td><td>3,969</td><td>24.066</td><td>22.894</td><td>[18.717, 27.071]</td><td>[18.815, 27.102]</td></tr>
+</tbody></table></div><p>16,492 selected dates in 117 zone-years. The design uses a fixed denominator of 66,995 dates. Intervals are in percent. The length control has a known census rate of 1.285%. A wet day has at least 1 mm.</p></section>
+<section><h2>Table 3. Paired product sensitivity in study 07</h2><div><table><thead><tr><th>Sample</th><th>Outcome</th><th>Blocks</th><th>Gap</th><th>Lower</th><th>Upper</th></tr></thead><tbody>
+<tr><td>Linked</td><td>Wet-day switch</td><td>10</td><td>0.000</td><td>-0.411</td><td>0.618</td></tr>
+<tr><td>Linked</td><td>Rain total change</td><td>10</td><td>15.214</td><td>7.566</td><td>28.168</td></tr>
+<tr><td>Extension</td><td>Wet-day switch</td><td>10</td><td>0.254</td><td>-0.175</td><td>0.716</td></tr>
+<tr><td>Extension</td><td>Rain total change</td><td>10</td><td>36.276</td><td>25.619</td><td>46.414</td></tr>
+</tbody></table></div><p>Gap in percentage points, POWER minus ERA5. Bounds are percentiles 2.5 and 97.5 of 9,999 location resamples within each purposive sample.</p></section>
+<footer>Derived from ERA5 via Open-Meteo, NASA Langley POWER Hourly v2.10.5 and Meteostat catalogue metadata. Adapted 14 December 2026 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Contains modified Copernicus Climate Change Service information 2026. Neither the European Commission nor ECMWF is responsible for how these data are used.</footer></html>

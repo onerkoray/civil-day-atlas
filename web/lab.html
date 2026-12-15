@@ -1,0 +1,28 @@
+<nav><a href="Explore.html">Day explorer</a><a href="Revisions.html">Revisions</a><a href="Weather.html">Weather</a><button id="theme" aria-label="Switch theme">◐</button></nav></div></header>
+<main class="wrap" id="start">
+<div class="lead"><div><div class="kicker">Aggregation lab &nbsp; / &nbsp; Study 03</div><h1>One series, two versions of a day</h1>
+<p>Keep the UTC readings fixed. Change the date boundary and compare daily results.</p></div><div class="stamp">Synthetic experiment · v1.2.0</div></div>
+<section id="inspect">
+<div class="presets"><span>Experiments</span><div id="examples"><button data-demo="2">Short day</button><button data-demo="0">Lost peak</button><button data-demo="1">Half-hour shift</button><button data-demo="3">Daily cycle</button></div></div>
+<div class="labInputs"><label>Time zone<select id="zone"></select></label><label>Block start · release pair<select id="pair"></select></label>
+<label>Cadence<select id="period"><option value="3600">Hourly</option><option value="900">15 minutes</option></select></label>
+<label>Signal<select id="signal"><option value="pulse">Single peak</option><option value="dip">Single dip</option><option value="daily">Daily triangle</option><option value="weekly">Weekly triangle</option><option value="constant">Constant</option></select></label></div>
+<div class="workbench"><div class="view">
+<div class="pair"><h3 id="heading"></h3><span id="when"></span></div>
+<div class="key"><span>Shared</span><span>Removed</span><span>Added</span></div>
+<div class="plot" id="plot"></div><div id="times" class="ticks"></div>
+<div class="bands" id="bands"></div>
+<div class="sliders"><label for="offset">UTC sampling offset <output id="offsetOut"></output><input id="offset" type="range" min="0" max="3599" step="1" value="0"></label>
+<label id="phaseLabel" for="phase"><span id="phaseText">Peak position</span><output id="phaseOut"></output><input id="phase" type="range" min="0" step="1" value="0"></label></div>
+<p id="caption" class="clockNote"></p></div>
+<aside><div class="kicker">Paired daily results</div>
+<div id="results" aria-live="polite"></div>
+<p id="interpret"></p><div id="limits"></div>
+<button id="save">Export UTC series ↓</button></aside></div>
+</section>
+<section id="browse"><div class="sectionTitle"><div><div class="kicker">All 22,843 revision events</div><h2>How often does the result change?</h2></div><label>Measure<select id="metric"><option value="mean">Mean</option><option value="sum">Sum</option><option value="min">Minimum</option><option value="max">Maximum</option></select></label></div>
+<div id="compare"></div>
+<p class="foot">Each percentage averages over sampling offsets and signal positions within each revision event. The bars use all changed date windows, regardless of the example above. A short bar marks a nonzero share below 1%. These are experimental frequencies.</p></section>
+<section id="methods"><div class="notes"><div><h3>Reading the experiment</h3><p>Each block starts on the date shown. Its UTC window pattern repeats for the number of dates indicated. The same synthetic values enter both calculations. The sum counts point values. Each release includes instants at the start of its window and excludes those at the end.</p></div><div><h3>What the bounds mean</h3><p>All input values lie between zero and one. For this pair of sampled sets, the displayed limits are the largest possible absolute differences for any series in that range. The individual limits may require different series. The triangles vary over 24 hours or seven days.</p></div></div></section>
+</main><footer class="wrap"><span>Koray Öner &nbsp; / &nbsp; Civil Day Atlas</span><a href="#start">Back to top ↑</a></footer>
+<script>__SCRIPT__</script></body></html>

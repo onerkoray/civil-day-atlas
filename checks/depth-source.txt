@@ -1,0 +1,1 @@
+PASS study 06 manifest and overlap with 33 releases. Replayed files ['hourly.csv', 'weather.json']

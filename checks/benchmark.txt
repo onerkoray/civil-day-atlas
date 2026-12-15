@@ -1,0 +1,1 @@
+PASS 1,516,392 hourly labels, 64,524 total pairs, five thresholds, 42 zones, negative transfer result, CSV and SQLite parity

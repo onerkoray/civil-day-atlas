@@ -1,0 +1,84 @@
+name: Reproduce compact edition
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python verify.py
+      - run: cargo fmt --check
+      - run: cargo clippy --all-targets --locked --offline -- -D warnings
+      - run: python tools/physical_source.py --bundled
+      - run: python tools/build.py build
+      - run: python tests/databases.py build
+      - run: python tests/links.py
+      - run: python tests/claims.py
+      - run: diff -qr release/tables build/tables
+      - run: |
+          for f in by_zone.csv durations.csv results.json phase_counts.csv Explore.html Revisions.html Lab.html Weather.html Coverage.html Archive.html Measures.html Inference.html Benchmarks.html index.html
+          do
+            cmp "release/$f" "build/$f"
+          done
+      - run: diff -qr -x '*.sqlite' release/history build/history
+      - run: diff -qr -x '*.sqlite' release/lab build/lab
+      - run: diff -qr -x '*.sqlite' release/weather build/weather
+      - run: diff -qr -x '*.sqlite' release/coverage build/coverage
+      - run: diff -qr -x '*.sqlite' release/depth build/depth
+      - run: diff -qr -x '*.sqlite' release/physical build/physical
+      - run: diff -qr -x '*.sqlite' release/inference build/inference
+      - run: diff -qr -x '*.sqlite' release/benchmark build/benchmark
+      - run: python tests/libc_reference.py build/benchmark
+      - run: python tests/history_reference.py build/history
+      - run: python -m unittest discover -s python/tests
+      - run: |
+          python tools/audit.py America/St_Johns replication/st-johns.csv > example.json
+          cmp example.json replication/result.json
+  reference:
+    # The zic reference depends on the compiler. Ubuntu glibc zic 2.39 adds a CDT week to
+    # America/Ojinaga in October 2022 that the 2026f source does not contain.
+    runs-on: ubuntu-latest
+    container: debian:13
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: apt-get update && apt-get install -y --no-install-recommends python3
+      - run: zic --version
+      - run: python3 tests/reference.py
+  package:
+    # civilday on the three operating systems. Windows has no system zone files and
+    # installs the tzdata package through the dependency marker in pyproject.toml.
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.9", "3.13"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python verify.py
+      - run: python -m pip install ./python
+      - run: python -m unittest discover -s python/tests -v
+      - run: civilday day Asia/Kathmandu 1986-01-01
+      - run: civilday audit America/St_Johns replication/st-johns.csv
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: python -m pip install ruff==0.16.9 mypy==2.3.1 build twine
+      - working-directory: python
+        run: |
+          ruff check civilday
+          ruff format --check civilday
+          mypy civilday
+          python -m build
+          twine check dist/*

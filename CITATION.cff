@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite Civil Day Atlas and identify the relevant editions of IANA tzdb 2000a–2026f in the methods. Listed licences cover project data contributions only. Follow observations/NOTICE.md for study 04 and coverage/NOTICE.md for study 05, including the Open Government Licence – Canada for direct ECCC data. Follow depth/NOTICE.md for study 06 and physical/NOTICE.md for study 07, including NASA POWER and Open-Meteo ERA5 credits. Follow inference/NOTICE.md for study 08 and benchmarks/NOTICE.md for study 09."
+title: "Civil Day Atlas. Local date duration, sampling coverage and historical revisions"
+type: dataset
+version: "1.2.0"
+date-released: "2026-12-15"
+authors:
+  - family-names: "Öner"
+    given-names: "Koray"
+license:
+  - CC0-1.0
+  - CC-BY-4.0
+keywords:
+  - civil time
+  - time zones
+  - measurement error
+  - sampling
+  - temporal aggregation
+  - time series
+  - sensitivity analysis
+  - stratified sampling
+  - survey estimation
+  - meteorological observations
+  - precipitation
+  - solar radiation
+  - surface pressure

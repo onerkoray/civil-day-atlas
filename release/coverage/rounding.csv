@@ -1,0 +1,5 @@
+mode,overlap_hours,prior_whole,native_whole,equal_hours,joint,equal_contrast,switches,mean_gap_c
+half_away,54554,54554,4940,54401,743,739,0,0.000280395
+half_even,54554,54554,4940,52295,743,672,19,0.003945476
+half_upward,54554,54554,4940,52787,743,695,13,0.002686914
+native,54554,54554,4940,4930,743,84,101,0.013634682

@@ -1,0 +1,1 @@
+PASS coverage, four precision rules, four historical designs, two weighting choices, Africa filter, five widths, both themes and no network

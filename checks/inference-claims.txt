@@ -1,0 +1,59 @@
+comparisons | revised | edges | skipped | partial_hours | unlinked | eligible | units | sampled | observed
+2460129 | 77764 | 439 | 2 | 3934 | 6394 | 66995 | 484 | 117 | 16492
+
+prefix | aligned | prior_dates | frame_dates | sample_dates
+Africa | 5152 | 2305 | 5152 | 1045
+America | 16950 | 1098 | 15775 | 3612
+Antarctica | 10646 | 0 | 9168 | 1990
+Arctic | 0 | 0 | 0 | 0
+Asia | 27381 | 195 | 24756 | 5312
+Atlantic | 456 | 0 | 456 | 456
+Australia | 267 | 147 | 267 | 193
+Europe | 5002 | 559 | 5002 | 1401
+Indian | 663 | 87 | 300 | 300
+Pacific | 6872 | 196 | 6119 | 2183
+
+zones | sites | units | reporting_switches
+73 | 73 | 117 | 61
+
+switches | into_wet | out_of_wet
+195 | 92 | 103
+
+wet_pct | total_pct | duration_pct
+1.195587 | 22.893836 | 1.187465
+
+metric | sample_events | raw_pct | ratio_pct | design_pct | lower_pct | upper_pct | bootstrap_low | bootstrap_high
+changed | 3969 | 24.0662 | 22.0546 | 22.8938 | 18.7171 | 27.0706 | 18.8154 | 27.1022
+duration | 198 | 1.2006 | 1.1439 | 1.1875 | 1.0517 | 1.3233 | 1.0526 | 1.3263
+wet | 195 | 1.1824 | 1.1518 | 1.1956 | 0.9058 | 1.4854 | 0.9151 | 1.4976
+
+repetitions | truth | mean_rate | bias | mean_se | coverage
+4999 | 0.012851705351145607 | 0.012859421354069794 | 7.71600292418565e-06 | 0.0006721852640754052 | 0.9455891178235647
+
+lag | pairs | earlier_wet_switches | later_wet_switches | joint_switches | joint_changes | opposite | earlier_changes | later_changes
+1 | 16342 | 194 | 195 | 8 | 2692 | 2114 | 3934 | 3944
+7 | 15504 | 183 | 180 | 4 | 1620 | 778 | 3736 | 3748
+30 | 12829 | 156 | 156 | 3 | 1377 | 706 | 3077 | 3136
+
+cohort | metric | method | blocks | gap_pp | lower_pp | upper_pp
+extension | changed | month30 | 80 | 36.276 | 31.3863 | 41.2614
+extension | changed | near | 9 | 36.276 | 25.3569 | 46.952
+extension | changed | site | 10 | 36.276 | 25.619 | 46.4139
+extension | changed | week | 292 | 36.276 | 32.7967 | 39.878
+extension | changed | wide | 7 | 36.276 | 23.7483 | 49.5906
+extension | wet | month30 | 80 | 0.2537 | -0.3625 | 0.8381
+extension | wet | near | 9 | 0.2537 | -0.08 | 0.495
+extension | wet | site | 10 | 0.2537 | -0.1754 | 0.7161
+extension | wet | week | 292 | 0.2537 | -0.3071 | 0.8218
+extension | wet | wide | 7 | 0.2537 | -0.1764 | 0.4757
+linked | changed | month30 | 122 | 15.2141 | 11.4814 | 19.1836
+linked | changed | near | 8 | 15.2141 | 7.2039 | 27.5403
+linked | changed | site | 10 | 15.2141 | 7.5656 | 28.1679
+linked | changed | week | 408 | 15.2141 | 12.7347 | 17.7514
+linked | changed | wide | 4 | 15.2141 | 11.6038 | 58.1281
+linked | wet | month30 | 122 | 0.0 | -0.4271 | 0.4488
+linked | wet | near | 8 | 0.0 | -0.3911 | 0.5742
+linked | wet | site | 10 | 0.0 | -0.4108 | 0.6181
+linked | wet | week | 408 | 0.0 | -0.3842 | 0.4151
+linked | wet | wide | 4 | 0.0 | -0.3058 | 0.4926
+

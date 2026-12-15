@@ -1,0 +1,14 @@
+[package]
+name = "civil-day-atlas"
+default-run = "civil-day-atlas"
+version = "1.2.0"
+edition = "2024"
+rust-version = "1.85"
+publish = false
+license = "MIT"
+description = "Exact local date exposure on a bounded POSIX time axis"
+
+[profile.release]
+lto = "thin"
+strip = true
+

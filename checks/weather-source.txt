@@ -1,0 +1,1 @@
+PASS weather input digests and available station archive replay

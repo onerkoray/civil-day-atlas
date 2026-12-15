@@ -1,0 +1,3 @@
+PASS 33 slim compilations, 10,686 identifier-release records, 515 distinct binary/profile pairs
+PASS 388 profiles, 18,262 dates per pair, including guards, skips and disconnected UTC sets
+Reference path uses Python ZoneInfo, 12-hour probes, bisection and independent per-date intersections.

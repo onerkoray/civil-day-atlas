@@ -1,0 +1,2007 @@
+{
+  "acquired": "2026-12-14",
+  "archives": [
+    {
+      "site": "H80022",
+      "year": 1992,
+      "path": "raw/80022-1992.gz",
+      "url": "https://data.meteostat.net/hourly/1992/80022.csv.gz",
+      "status": "read",
+      "sha256": "ccfe9c9e8c182b6de7705aad5ae93ff734014a1cf6262f5320c17eae31d1c801",
+      "retained": 34,
+      "screen": {
+        "isd_lite": 5291
+      }
+    },
+    {
+      "site": "H80022",
+      "year": 1993,
+      "path": "raw/80022-1993.gz",
+      "url": "https://data.meteostat.net/hourly/1993/80022.csv.gz",
+      "status": "read",
+      "sha256": "13544306c228d37bccc15fd035f2cdfef40d0ce72ed2733630cbcecf866a35a8",
+      "retained": 1071,
+      "screen": {
+        "isd_lite": 7154
+      }
+    },
+    {
+      "site": "H80110",
+      "year": 1992,
+      "path": "raw/80110-1992.gz",
+      "url": "https://data.meteostat.net/hourly/1992/80110.csv.gz",
+      "status": "read",
+      "sha256": "58fbbf1e6ed7014364dbcdf5b48d0d2798584d7b2fb16bd2bb591c67d3e9c9bd",
+      "retained": 3,
+      "screen": {
+        "isd_lite": 425
+      }
+    },
+    {
+      "site": "H80110",
+      "year": 1993,
+      "path": "raw/80110-1993.gz",
+      "url": "https://data.meteostat.net/hourly/1993/80110.csv.gz",
+      "status": "read",
+      "sha256": "240ba041c2018d1716cef365804700dc790213dbd84930362ad53bded15ab844",
+      "retained": 20,
+      "screen": {
+        "isd_lite": 66
+      }
+    },
+    {
+      "site": "H80259",
+      "year": 1992,
+      "path": "raw/80259-1992.gz",
+      "url": "https://data.meteostat.net/hourly/1992/80259.csv.gz",
+      "status": "read",
+      "sha256": "0e319f7a4f3d9999469941e2b056e9fa1855334d807a103c5cf978b39e7446b4",
+      "retained": 32,
+      "screen": {
+        "isd_lite": 5513
+      }
+    },
+    {
+      "site": "H80259",
+      "year": 1993,
+      "path": "raw/80259-1993.gz",
+      "url": "https://data.meteostat.net/hourly/1993/80259.csv.gz",
+      "status": "read",
+      "sha256": "40a724135af76651df90651c9cbc310d5648d35a90df007c8a5c2d08fd1200df",
+      "retained": 1166,
+      "screen": {
+        "isd_lite": 7140
+      }
+    },
+    {
+      "site": "H80001",
+      "year": 1992,
+      "path": "raw/80001-1992.gz",
+      "url": "https://data.meteostat.net/hourly/1992/80001.csv.gz",
+      "status": "read",
+      "sha256": "6324dee6783d1421dfa29bb765bb62f3ca8bf241a24fd2f2b2139015156fa133",
+      "retained": 14,
+      "screen": {
+        "isd_lite": 3869
+      }
+    },
+    {
+      "site": "H80001",
+      "year": 1993,
+      "path": "raw/80001-1993.gz",
+      "url": "https://data.meteostat.net/hourly/1993/80001.csv.gz",
+      "status": "read",
+      "sha256": "1974458689c1b8c0b9ad105803a3c9c695afffe28fe047ac087fc4ff2cb8b391",
+      "retained": 909,
+      "screen": {
+        "isd_lite": 5390
+      }
+    },
+    {
+      "site": "H98646",
+      "year": 1977,
+      "path": "raw/98646-1977.gz",
+      "url": "https://data.meteostat.net/hourly/1977/98646.csv.gz",
+      "status": "404",
+      "retained": 0
+    },
+    {
+      "site": "H98646",
+      "year": 1978,
+      "path": "raw/98646-1978.gz",
+      "url": "https://data.meteostat.net/hourly/1978/98646.csv.gz",
+      "status": "404",
+      "retained": 0
+    },
+    {
+      "site": "H98646",
+      "year": 1990,
+      "path": "raw/98646-1990.gz",
+      "url": "https://data.meteostat.net/hourly/1990/98646.csv.gz",
+      "status": "404",
+      "retained": 0
+    },
+    {
+      "site": "H98753",
+      "year": 1977,
+      "path": "raw/98753-1977.gz",
+      "url": "https://data.meteostat.net/hourly/1977/98753.csv.gz",
+      "status": "read",
+      "sha256": "f5ecdccdcab0db03ffaa3efb3f39ef13dface314d2e8eb9640a0074358359769",
+      "retained": 1148,
+      "screen": {
+        "isd_lite": 2418
+      }
+    },
+    {
+      "site": "H98753",
+      "year": 1978,
+      "path": "raw/98753-1978.gz",
+      "url": "https://data.meteostat.net/hourly/1978/98753.csv.gz",
+      "status": "read",
+      "sha256": "17451edfebf822ef52b7091ff4f5159b07a9bbe4faf9d47a1c44fe9e2bebb17e",
+      "retained": 1037,
+      "screen": {
+        "isd_lite": 2205
+      }
+    },
+    {
+      "site": "H98753",
+      "year": 1990,
+      "path": "raw/98753-1990.gz",
+      "url": "https://data.meteostat.net/hourly/1990/98753.csv.gz",
+      "status": "read",
+      "sha256": "cef7c686542acd6863b961e39827e990bfd382a80187da1aee833401b075fcf2",
+      "retained": 482,
+      "screen": {
+        "isd_lite": 2688
+      }
+    },
+    {
+      "site": "H98223",
+      "year": 1977,
+      "path": "raw/98223-1977.gz",
+      "url": "https://data.meteostat.net/hourly/1977/98223.csv.gz",
+      "status": "read",
+      "sha256": "9ad8ff1026b1c0530294a2dc40a1210cf6b7326dfb4f5c08c605a48d1983d519",
+      "retained": 998,
+      "screen": {
+        "isd_lite": 2346
+      }
+    },
+    {
+      "site": "H98223",
+      "year": 1978,
+      "path": "raw/98223-1978.gz",
+      "url": "https://data.meteostat.net/hourly/1978/98223.csv.gz",
+      "status": "read",
+      "sha256": "b631b0871d3e1b45bf52160b12463a44312ef5c27e4be4729f19cb80909c916c",
+      "retained": 2323,
+      "screen": {
+        "isd_lite": 4683
+      }
+    },
+    {
+      "site": "H98223",
+      "year": 1990,
+      "path": "raw/98223-1990.gz",
+      "url": "https://data.meteostat.net/hourly/1990/98223.csv.gz",
+      "status": "read",
+      "sha256": "7fec5aff64deb09920ff87bbcdd37262589329ff49e5b21bdd7ddd588134cbf0",
+      "retained": 568,
+      "screen": {
+        "isd_lite": 3044
+      }
+    },
+    {
+      "site": "H98426",
+      "year": 1977,
+      "path": "raw/98426-1977.gz",
+      "url": "https://data.meteostat.net/hourly/1977/98426.csv.gz",
+      "status": "read",
+      "sha256": "87c641df61646591f3250ac72ebf0fc5b8c364a7626963cd54900403f31a7bd8",
+      "retained": 1424,
+      "screen": {
+        "isd_lite": 2921
+      }
+    },
+    {
+      "site": "H98426",
+      "year": 1978,
+      "path": "raw/98426-1978.gz",
+      "url": "https://data.meteostat.net/hourly/1978/98426.csv.gz",
+      "status": "read",
+      "sha256": "ca4eb2db7113dd6b406e99a86f44b4a47ad8c3619adaf145527e6cb8e05a5c49",
+      "retained": 1464,
+      "screen": {
+        "isd_lite": 2921
+      }
+    },
+    {
+      "site": "H98426",
+      "year": 1990,
+      "path": "raw/98426-1990.gz",
+      "url": "https://data.meteostat.net/hourly/1990/98426.csv.gz",
+      "status": "read",
+      "sha256": "ad427baec75da73d056b9348035ded2d60844b4774edaba7a7993b35f90ab956",
+      "retained": 1645,
+      "screen": {
+        "isd_lite": 8734
+      }
+    },
+    {
+      "site": "H40745",
+      "year": 1977,
+      "path": "raw/40745-1977.gz",
+      "url": "https://data.meteostat.net/hourly/1977/40745.csv.gz",
+      "status": "read",
+      "sha256": "50bb85af6551a0f5b73a07aa155684d6082792d88600367baf934a8f9da9aaa4",
+      "retained": 1063,
+      "screen": {
+        "isd_lite": 1764
+      }
+    },
+    {
+      "site": "H40745",
+      "year": 1978,
+      "path": "raw/40745-1978.gz",
+      "url": "https://data.meteostat.net/hourly/1978/40745.csv.gz",
+      "status": "read",
+      "sha256": "4ca49da674a1d239bb1d7c3dd758c647183cbeeca33a073812f59a4900407eed",
+      "retained": 490,
+      "screen": {
+        "isd_lite": 1833
+      }
+    },
+    {
+      "site": "H40745",
+      "year": 1979,
+      "path": "raw/40745-1979.gz",
+      "url": "https://data.meteostat.net/hourly/1979/40745.csv.gz",
+      "status": "read",
+      "sha256": "1ededb917824eb3e6bdf6905524e4bb1b7d1b56ab0fb74f1f20ff7bf0ca7197f",
+      "retained": 123,
+      "screen": {
+        "isd_lite": 1261
+      }
+    },
+    {
+      "site": "H40848",
+      "year": 1977,
+      "path": "raw/40848-1977.gz",
+      "url": "https://data.meteostat.net/hourly/1977/40848.csv.gz",
+      "status": "read",
+      "sha256": "7823643f49c548adcc198ffee02e2374e1dc0dba68dfbbba9f0ef0349f71b200",
+      "retained": 860,
+      "screen": {
+        "isd_lite": 1501
+      }
+    },
+    {
+      "site": "H40848",
+      "year": 1978,
+      "path": "raw/40848-1978.gz",
+      "url": "https://data.meteostat.net/hourly/1978/40848.csv.gz",
+      "status": "read",
+      "sha256": "af7da7ff5ec813f00898f337f4d502a877eefd615d2427a027bb0419d07e2e89",
+      "retained": 552,
+      "screen": {
+        "isd_lite": 1936
+      }
+    },
+    {
+      "site": "H40848",
+      "year": 1979,
+      "path": "raw/40848-1979.gz",
+      "url": "https://data.meteostat.net/hourly/1979/40848.csv.gz",
+      "status": "read",
+      "sha256": "c048c89392d476d5493e72ae9d0fdb38d7b5350e605f9370e6d8733f36ba8e45",
+      "retained": 140,
+      "screen": {
+        "isd_lite": 1004
+      }
+    },
+    {
+      "site": "H40706",
+      "year": 1977,
+      "path": "raw/40706-1977.gz",
+      "url": "https://data.meteostat.net/hourly/1977/40706.csv.gz",
+      "status": "read",
+      "sha256": "9b4bcad0026b357e6582c3f52afe9fc5c4ad47c1130d378fe9c5c29a962631f4",
+      "retained": 897,
+      "screen": {
+        "isd_lite": 1504
+      }
+    },
+    {
+      "site": "H40706",
+      "year": 1978,
+      "path": "raw/40706-1978.gz",
+      "url": "https://data.meteostat.net/hourly/1978/40706.csv.gz",
+      "status": "read",
+      "sha256": "caf81310873f075782b2d7a110aebe4182efd43c2726d14ef7d2f047876c64db",
+      "retained": 479,
+      "screen": {
+        "isd_lite": 1753
+      }
+    },
+    {
+      "site": "H40706",
+      "year": 1979,
+      "path": "raw/40706-1979.gz",
+      "url": "https://data.meteostat.net/hourly/1979/40706.csv.gz",
+      "status": "read",
+      "sha256": "10bcdc5646358bbd53338ada967924979545f651bf08225ecf2c097d36bf2656",
+      "retained": 182,
+      "screen": {
+        "isd_lite": 1248
+      }
+    },
+    {
+      "site": "H40719",
+      "year": 1977,
+      "path": "raw/40719-1977.gz",
+      "url": "https://data.meteostat.net/hourly/1977/40719.csv.gz",
+      "status": "read",
+      "sha256": "26123c998fba3afd889d0fdc2b5728f4bfc413de401a4a722042ef55a4818a70",
+      "retained": 506,
+      "screen": {
+        "isd_lite": 853
+      }
+    },
+    {
+      "site": "H40719",
+      "year": 1978,
+      "path": "raw/40719-1978.gz",
+      "url": "https://data.meteostat.net/hourly/1978/40719.csv.gz",
+      "status": "read",
+      "sha256": "099a23380c01ea4fc8c9670144d93dfe4123987dd2b174e7d4ede1ed2243c2d6",
+      "retained": 312,
+      "screen": {
+        "isd_lite": 757
+      }
+    },
+    {
+      "site": "H40719",
+      "year": 1979,
+      "path": "raw/40719-1979.gz",
+      "url": "https://data.meteostat.net/hourly/1979/40719.csv.gz",
+      "status": "read",
+      "sha256": "6b101f2f4838d488b4fbfd422b1ab47efc021a4bc1da657308700dd77ca869ea",
+      "retained": 2,
+      "screen": {
+        "isd_lite": 432
+      }
+    },
+    {
+      "site": "H81002",
+      "year": 1975,
+      "path": "raw/81002-1975.gz",
+      "url": "https://data.meteostat.net/hourly/1975/81002.csv.gz",
+      "status": "read",
+      "sha256": "264f007de34464444c128fae149bbc7cf015224256ad38bcbb0300399bcebb44",
+      "retained": 38,
+      "screen": {
+        "isd_lite": 6003
+      }
+    },
+    {
+      "site": "H81002",
+      "year": 1990,
+      "path": "raw/81002-1990.gz",
+      "url": "https://data.meteostat.net/hourly/1990/81002.csv.gz",
+      "status": "read",
+      "sha256": "ee5fc40c82b3e565b5678943b101ecc88cc1fbf6ee2da6ec30cf345a1dd46e82",
+      "retained": 0,
+      "screen": {
+        "isd_lite": 10
+      }
+    },
+    {
+      "site": "H81002",
+      "year": 1991,
+      "path": "raw/81002-1991.gz",
+      "url": "https://data.meteostat.net/hourly/1991/81002.csv.gz",
+      "status": "read",
+      "sha256": "1451b04a80e2662ce1545b4aa82db972e1d35c68e17bdc636e41df049da8100f",
+      "retained": 229,
+      "screen": {
+        "isd_lite": 229
+      }
+    },
+    {
+      "site": "H81002",
+      "year": 1992,
+      "path": "raw/81002-1992.gz",
+      "url": "https://data.meteostat.net/hourly/1992/81002.csv.gz",
+      "status": "read",
+      "sha256": "6445bb6720d07f94031c39ac981b653f73606a8c106725d6ecb8371a6b7e9f0b",
+      "retained": 40,
+      "screen": {
+        "isd_lite": 381
+      }
+    },
+    {
+      "site": "H91554",
+      "year": 1973,
+      "path": "raw/91554-1973.gz",
+      "url": "https://data.meteostat.net/hourly/1973/91554.csv.gz",
+      "status": "read",
+      "sha256": "53e0b25b7b22026110f673058c2ab17fd6bab38c92d4812c8b25e1d678b6776e",
+      "retained": 57,
+      "screen": {
+        "isd_lite": 1997
+      }
+    },
+    {
+      "site": "H91554",
+      "year": 1974,
+      "path": "raw/91554-1974.gz",
+      "url": "https://data.meteostat.net/hourly/1974/91554.csv.gz",
+      "status": "read",
+      "sha256": "6fd94f3865a5770d5a1a2c42c51907b8f6b7b770faa4877fb7dd8131115ca116",
+      "retained": 501,
+      "screen": {
+        "isd_lite": 2022
+      }
+    },
+    {
+      "site": "H91554",
+      "year": 1984,
+      "path": "raw/91554-1984.gz",
+      "url": "https://data.meteostat.net/hourly/1984/91554.csv.gz",
+      "status": "read",
+      "sha256": "bc881f5edbe148cb859fc708bcdb5d7da109e58a3151a1aa407e3080017c2280",
+      "retained": 207,
+      "screen": {
+        "isd_lite": 2469
+      }
+    },
+    {
+      "site": "H48692",
+      "year": 1981,
+      "path": "raw/48692-1981.gz",
+      "url": "https://data.meteostat.net/hourly/1981/48692.csv.gz",
+      "status": "read",
+      "sha256": "317508d80509cc5e304c519ec49ed219e0246fcc58ba31b38a095c8e196a0aee",
+      "retained": 0,
+      "screen": {
+        "reanalysis": 8760
+      }
+    },
+    {
+      "site": "H48692",
+      "year": 1982,
+      "path": "raw/48692-1982.gz",
+      "url": "https://data.meteostat.net/hourly/1982/48692.csv.gz",
+      "status": "read",
+      "sha256": "5d1373c5bf0894394e4401701389e7b52a5c1a20dda1b4b57ef7aa6e1b3a7954",
+      "retained": 0,
+      "screen": {
+        "reanalysis": 8760
+      }
+    },
+    {
+      "site": "H76005",
+      "year": 1970,
+      "path": "raw/76005-1970.gz",
+      "url": "https://data.meteostat.net/hourly/1970/76005.csv.gz",
+      "status": "404",
+      "retained": 0
+    },
+    {
+      "site": "H76005",
+      "year": 1971,
+      "path": "raw/76005-1971.gz",
+      "url": "https://data.meteostat.net/hourly/1971/76005.csv.gz",
+      "status": "404",
+      "retained": 0
+    },
+    {
+      "site": "H76005",
+      "year": 1972,
+      "path": "raw/76005-1972.gz",
+      "url": "https://data.meteostat.net/hourly/1972/76005.csv.gz",
+      "status": "404",
+      "retained": 0
+    },
+    {
+      "site": "H76005",
+      "year": 1973,
+      "path": "raw/76005-1973.gz",
+      "url": "https://data.meteostat.net/hourly/1973/76005.csv.gz",
+      "status": "404",
+      "retained": 0
+    },
+    {
+      "site": "H76005",
+      "year": 1974,
+      "path": "raw/76005-1974.gz",
+      "url": "https://data.meteostat.net/hourly/1974/76005.csv.gz",
+      "status": "404",
+      "retained": 0
+    },
+    {
+      "site": "H76005",
+      "year": 1975,
+      "path": "raw/76005-1975.gz",
+      "url": "https://data.meteostat.net/hourly/1975/76005.csv.gz",
+      "status": "404",
+      "retained": 0
+    },
+    {
+      "site": "H40155",
+      "year": 1980,
+      "path": "raw/40155-1980.gz",
+      "url": "https://data.meteostat.net/hourly/1980/40155.csv.gz",
+      "status": "read",
+      "sha256": "333a16ed65fd2a27367dcb30153d650cb3f55f89ffd6b0a0e71474a2043f0d40",
+      "retained": 19,
+      "screen": {
+        "isd_lite": 1835
+      }
+    },
+    {
+      "site": "H40155",
+      "year": 1984,
+      "path": "raw/40155-1984.gz",
+      "url": "https://data.meteostat.net/hourly/1984/40155.csv.gz",
+      "status": "read",
+      "sha256": "f2c0641ce5d2d49dab13b4861991d2c48ac7ba732f7af11a37a53b5f114b8572",
+      "retained": 15,
+      "screen": {
+        "isd_lite": 2052
+      }
+    },
+    {
+      "site": "H40155",
+      "year": 1985,
+      "path": "raw/40155-1985.gz",
+      "url": "https://data.meteostat.net/hourly/1985/40155.csv.gz",
+      "status": "read",
+      "sha256": "9ee29b46ea3e392a15a27ba4492d686bdfcddb41e8d33ac53051af8696f49319",
+      "retained": 90,
+      "screen": {
+        "isd_lite": 2132
+      }
+    },
+    {
+      "site": "H40184",
+      "year": 1980,
+      "path": "raw/40184-1980.gz",
+      "url": "https://data.meteostat.net/hourly/1980/40184.csv.gz",
+      "status": "read",
+      "sha256": "1ecbca118be4f635691fc7e2030db4b7e90decfcb2412144da3b3c068f5b527a",
+      "retained": 31,
+      "screen": {
+        "isd_lite": 2639
+      }
+    },
+    {
+      "site": "H40184",
+      "year": 1984,
+      "path": "raw/40184-1984.gz",
+      "url": "https://data.meteostat.net/hourly/1984/40184.csv.gz",
+      "status": "read",
+      "sha256": "3b27382e1ce9263b629150d18ea80230bd39bfa488c70c6ebc76ca9d0bb83703",
+      "retained": 27,
+      "screen": {
+        "isd_lite": 2629
+      }
+    },
+    {
+      "site": "H40184",
+      "year": 1985,
+      "path": "raw/40184-1985.gz",
+      "url": "https://data.meteostat.net/hourly/1985/40184.csv.gz",
+      "status": "read",
+      "sha256": "dc2bf690d18ef12f6b5d2331100fb53c89d91297a48d2c4664645bc90f826d66",
+      "retained": 113,
+      "screen": {
+        "isd_lite": 2678
+      }
+    },
+    {
+      "site": "H08501",
+      "year": 1977,
+      "path": "raw/08501-1977.gz",
+      "url": "https://data.meteostat.net/hourly/1977/08501.csv.gz",
+      "status": "404",
+      "retained": 0
+    },
+    {
+      "site": "H08501",
+      "year": 1978,
+      "path": "raw/08501-1978.gz",
+      "url": "https://data.meteostat.net/hourly/1978/08501.csv.gz",
+      "status": "read",
+      "sha256": "54a6f8a524bb08e995239597a9baa083baa3cbc8818a23a2715fe23b842d5e55",
+      "retained": 0,
+      "screen": {
+        "isd_lite": 127
+      }
+    },
+    {
+      "site": "H08501",
+      "year": 1979,
+      "path": "raw/08501-1979.gz",
+      "url": "https://data.meteostat.net/hourly/1979/08501.csv.gz",
+      "status": "read",
+      "sha256": "c96840bec71ea71586c8e6c4c3d13730925784d10b74ca5af046e6a6a03ddae3",
+      "retained": 982,
+      "screen": {
+        "isd_lite": 1942
+      }
+    },
+    {
+      "site": "H08501",
+      "year": 1980,
+      "path": "raw/08501-1980.gz",
+      "url": "https://data.meteostat.net/hourly/1980/08501.csv.gz",
+      "status": "read",
+      "sha256": "2726c80ae3f5ce3c99f651c3eb5c82a8ffa3a98559b1fe3c707d40f3430290a4",
+      "retained": 1114,
+      "screen": {
+        "isd_lite": 2211
+      }
+    },
+    {
+      "site": "H08501",
+      "year": 1981,
+      "path": "raw/08501-1981.gz",
+      "url": "https://data.meteostat.net/hourly/1981/08501.csv.gz",
+      "status": "read",
+      "sha256": "e34aae61b089382a92f3578ada35e525a34c6a71f561b288aec13e8078152106",
+      "retained": 1154,
+      "screen": {
+        "isd_lite": 2329
+      }
+    },
+    {
+      "site": "H08501",
+      "year": 1992,
+      "path": "raw/08501-1992.gz",
+      "url": "https://data.meteostat.net/hourly/1992/08501.csv.gz",
+      "status": "read",
+      "sha256": "62f39a157f758222a216d95dcc5fab141417ddec3ab7063f48bcda45fec89bf1",
+      "retained": 62,
+      "screen": {
+        "isd_lite": 2078
+      }
+    },
+    {
+      "site": "H08501",
+      "year": 1993,
+      "path": "raw/08501-1993.gz",
+      "url": "https://data.meteostat.net/hourly/1993/08501.csv.gz",
+      "status": "read",
+      "sha256": "e18a9463cf34401ebbdc29f9b01b8860163c39d4b8b5629cee6afb3e9bb0027c",
+      "retained": 61,
+      "screen": {
+        "isd_lite": 533
+      }
+    },
+    {
+      "site": "H08505",
+      "year": 1977,
+      "path": "raw/08505-1977.gz",
+      "url": "https://data.meteostat.net/hourly/1977/08505.csv.gz",
+      "status": "read",
+      "sha256": "a49ce71b78cba70b18d2fb68a8b229be70a04a4aed3e17307ad0ed7753f6e3ce",
+      "retained": 915,
+      "screen": {
+        "isd_lite": 1836
+      }
+    },
+    {
+      "site": "H08505",
+      "year": 1978,
+      "path": "raw/08505-1978.gz",
+      "url": "https://data.meteostat.net/hourly/1978/08505.csv.gz",
+      "status": "read",
+      "sha256": "a9ab205e0756cc898aa9078e069b9c181e22f34c2f1d4189915d50cebef20b1c",
+      "retained": 1080,
+      "screen": {
+        "isd_lite": 2196
+      }
+    },
+    {
+      "site": "H08505",
+      "year": 1979,
+      "path": "raw/08505-1979.gz",
+      "url": "https://data.meteostat.net/hourly/1979/08505.csv.gz",
+      "status": "read",
+      "sha256": "3fdc1a18ec1b10bef7ffdc5e2b438402d413d5ebb971e92c63935f7f47404ed3",
+      "retained": 1158,
+      "screen": {
+        "isd_lite": 2428
+      }
+    },
+    {
+      "site": "H08505",
+      "year": 1980,
+      "path": "raw/08505-1980.gz",
+      "url": "https://data.meteostat.net/hourly/1980/08505.csv.gz",
+      "status": "read",
+      "sha256": "25ca66164cca18367872d271f61efc297cf135846b0ec1b54b97421da2fc2c78",
+      "retained": 1421,
+      "screen": {
+        "isd_lite": 2823
+      }
+    },
+    {
+      "site": "H08505",
+      "year": 1981,
+      "path": "raw/08505-1981.gz",
+      "url": "https://data.meteostat.net/hourly/1981/08505.csv.gz",
+      "status": "read",
+      "sha256": "df31353ec40808d9a6c0e24216087d932a8abc52bf02fd8cd25d63d257acbeaf",
+      "retained": 1328,
+      "screen": {
+        "isd_lite": 2727
+      }
+    },
+    {
+      "site": "H08505",
+      "year": 1992,
+      "path": "raw/08505-1992.gz",
+      "url": "https://data.meteostat.net/hourly/1992/08505.csv.gz",
+      "status": "read",
+      "sha256": "a597068c5a37ef8e59f1239beda1756d31068cc77574ebd6747f475fb99c9c96",
+      "retained": 669,
+      "screen": {
+        "isd_lite": 2641
+      }
+    },
+    {
+      "site": "H08505",
+      "year": 1993,
+      "path": "raw/08505-1993.gz",
+      "url": "https://data.meteostat.net/hourly/1993/08505.csv.gz",
+      "status": "read",
+      "sha256": "48b60f2b60a9f49c9eaa34cbca846e56ae58693cb0214f60eda847b2fbd805eb",
+      "retained": 645,
+      "screen": {
+        "isd_lite": 2842
+      }
+    },
+    {
+      "site": "H76695",
+      "year": 1981,
+      "path": "raw/76695-1981.gz",
+      "url": "https://data.meteostat.net/hourly/1981/76695.csv.gz",
+      "status": "read",
+      "sha256": "9b8730e1b516ddae01b4775ea6999e7179334f4ccf3f25d6cea2466cdf785314",
+      "retained": 10,
+      "screen": {
+        "isd_lite": 933
+      }
+    },
+    {
+      "site": "H76695",
+      "year": 1982,
+      "path": "raw/76695-1982.gz",
+      "url": "https://data.meteostat.net/hourly/1982/76695.csv.gz",
+      "status": "read",
+      "sha256": "29b729cbd8bd191f0c6802ac693c852362b7aaab55d78b0b7cad14e233a731ce",
+      "retained": 71,
+      "screen": {
+        "isd_lite": 816
+      }
+    },
+    {
+      "site": "H76750",
+      "year": 1981,
+      "path": "raw/76750-1981.gz",
+      "url": "https://data.meteostat.net/hourly/1981/76750.csv.gz",
+      "status": "read",
+      "sha256": "cc388a5b7d4cee08b7325dde0c539c7d54312971619b141776f50c0ad973cbcd",
+      "retained": 23,
+      "screen": {
+        "isd_lite": 5249
+      }
+    },
+    {
+      "site": "H76750",
+      "year": 1982,
+      "path": "raw/76750-1982.gz",
+      "url": "https://data.meteostat.net/hourly/1982/76750.csv.gz",
+      "status": "read",
+      "sha256": "e86d86f51bf729df2bf816291daf63ab42df50ecb66e3280b4ad2e5ccad672a9",
+      "retained": 270,
+      "screen": {
+        "isd_lite": 3833
+      }
+    },
+    {
+      "site": "G60156",
+      "year": 2024,
+      "path": "raw/60156-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/60156.csv.gz",
+      "status": "read",
+      "sha256": "b6beebb0598654eb467db80ba47f425a31b882ab7552f496ce2f9fbb04a820f4",
+      "retained": 8776,
+      "screen": {
+        "dwd_mosmix": 8,
+        "ghcnh": 7901,
+        "isd_lite": 835,
+        "metar": 40
+      }
+    },
+    {
+      "site": "G61641",
+      "year": 2024,
+      "path": "raw/61641-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/61641.csv.gz",
+      "status": "read",
+      "sha256": "4d4a1de25ec79a96e8cc24176f6675833a333818432425e37b54e3c89b6ada8c",
+      "retained": 8363,
+      "screen": {
+        "dwd_mosmix": 421,
+        "ghcnh": 298,
+        "isd_lite": 7992,
+        "metar": 73
+      }
+    },
+    {
+      "site": "G62366",
+      "year": 2024,
+      "path": "raw/62366-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/62366.csv.gz",
+      "status": "read",
+      "sha256": "3aa1fa24029d21496e2c32aa1781090a4a0e4286d165b6502ad32ff3d3d08952",
+      "retained": 8771,
+      "screen": {
+        "dwd_mosmix": 13,
+        "isd_lite": 8388,
+        "metar": 383
+      }
+    },
+    {
+      "site": "G63450",
+      "year": 2024,
+      "path": "raw/63450-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/63450.csv.gz",
+      "status": "read",
+      "sha256": "71d45f05365cf6e1ffaa67517c815b4a834b2fcc1eecaf886986ece04aed2629",
+      "retained": 6263,
+      "screen": {
+        "dwd_mosmix": 2521,
+        "ghcnh": 586,
+        "isd_lite": 5614,
+        "metar": 63
+      }
+    },
+    {
+      "site": "G63742",
+      "year": 2024,
+      "path": "raw/63742-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/63742.csv.gz",
+      "status": "read",
+      "sha256": "19f94b4fd7bb65be4998e9534b4ce7f7bd72ca22e529934a5e9afa58c0580bdc",
+      "retained": 8399,
+      "screen": {
+        "ghcnh": 3348,
+        "isd_lite": 4993,
+        "metar": 58,
+        "metno_forecast": 368,
+        "reanalysis": 17
+      }
+    },
+    {
+      "site": "G65201",
+      "year": 2024,
+      "path": "raw/65201-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/65201.csv.gz",
+      "status": "read",
+      "sha256": "00b83ea575aa691a41be4ba9ca29f232aa88105235c445e462c0b4beec9fe4a4",
+      "retained": 7829,
+      "screen": {
+        "dwd_mosmix": 955,
+        "ghcnh": 728,
+        "isd_lite": 7031,
+        "metar": 70
+      }
+    },
+    {
+      "site": "G65472",
+      "year": 2024,
+      "path": "raw/65472-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/65472.csv.gz",
+      "status": "read",
+      "sha256": "89a6a9eb04508f241c9e17a987e2120c9bb0ee0001a043ba43ebdab16ce5f8eb",
+      "retained": 8294,
+      "screen": {
+        "dwd_mosmix": 490,
+        "isd_lite": 7947,
+        "metar": 347
+      }
+    },
+    {
+      "site": "G68593",
+      "year": 2024,
+      "path": "raw/68593-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/68593.csv.gz",
+      "status": "read",
+      "sha256": "700cc15a1345ce1fb2c310ec733b3dd9648b2a226bee73decdd4248d8839ba0c",
+      "retained": 2660,
+      "screen": {
+        "isd_lite": 2660,
+        "metno_forecast": 5944
+      }
+    },
+    {
+      "site": "G41194",
+      "year": 2024,
+      "path": "raw/41194-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/41194.csv.gz",
+      "status": "read",
+      "sha256": "a1f9cb5f98ae18e40d03057576bff1d0cb9f3fdcb3ef8aa6cdbf9f06f25f4d49",
+      "retained": 8779,
+      "screen": {
+        "dwd_mosmix": 5,
+        "ghcnh": 320,
+        "isd_lite": 8392,
+        "metar": 67
+      }
+    },
+    {
+      "site": "G42181",
+      "year": 2024,
+      "path": "raw/42181-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/42181.csv.gz",
+      "status": "read",
+      "sha256": "fd3dc4097f7932a4fa59af75dc17f82e887011a9fb8d2350bb4acbb949d32a84",
+      "retained": 8781,
+      "screen": {
+        "dwd_mosmix": 3,
+        "ghcnh": 8321,
+        "isd_lite": 426,
+        "metar": 34
+      }
+    },
+    {
+      "site": "G45007",
+      "year": 2024,
+      "path": "raw/45007-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/45007.csv.gz",
+      "status": "read",
+      "sha256": "05897ae17dd90499c5115aeea97e8d400754425430192fe14b0220daaeaf635b",
+      "retained": 8778,
+      "screen": {
+        "dwd_mosmix": 6,
+        "isd_lite": 8421,
+        "metar": 357
+      }
+    },
+    {
+      "site": "G47113",
+      "year": 2024,
+      "path": "raw/47113-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/47113.csv.gz",
+      "status": "read",
+      "sha256": "d1f38a065284e8ae20a71b1a3b14da20ad242a68e4fefb237485a9de096d1966",
+      "retained": 8783,
+      "screen": {
+        "dwd_mosmix": 1,
+        "ghcnh": 363,
+        "isd_lite": 8380,
+        "metar": 40
+      }
+    },
+    {
+      "site": "G47671",
+      "year": 2024,
+      "path": "raw/47671-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/47671.csv.gz",
+      "status": "read",
+      "sha256": "a261abaed87cc48729092764df269d579bcd03d106a7353904c0c6ebb0dd7e3c",
+      "retained": 8783,
+      "screen": {
+        "dwd_mosmix": 1,
+        "ghcnh": 861,
+        "isd_lite": 7888,
+        "metar": 34
+      }
+    },
+    {
+      "site": "G48698",
+      "year": 2024,
+      "path": "raw/48698-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/48698.csv.gz",
+      "status": "read",
+      "sha256": "78204ede7cce3304338b38d8e6eac1da841176dc8efcdaf5757dd1aecc1fec1b",
+      "retained": 8784,
+      "screen": {
+        "ghcnh": 340,
+        "isd_lite": 8425,
+        "metar": 19
+      }
+    },
+    {
+      "site": "G54511",
+      "year": 2024,
+      "path": "raw/54511-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/54511.csv.gz",
+      "status": "read",
+      "sha256": "2e33be352e1230e836631dd64fe7255e9b20dfc53e809af32396b3ecc1e555fd",
+      "retained": 8781,
+      "screen": {
+        "dwd_mosmix": 3,
+        "isd_lite": 8399,
+        "metar": 382
+      }
+    },
+    {
+      "site": "G96749",
+      "year": 2024,
+      "path": "raw/96749-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/96749.csv.gz",
+      "status": "read",
+      "sha256": "95a644b2de4a4f88f6304d277278262a4cdf56d5ce89a886a8c7a741e8f8de35",
+      "retained": 8780,
+      "screen": {
+        "dwd_mosmix": 4,
+        "isd_lite": 8398,
+        "metar": 382
+      }
+    },
+    {
+      "site": "G01384",
+      "year": 2024,
+      "path": "raw/01384-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/01384.csv.gz",
+      "status": "read",
+      "sha256": "9b97497172e5ada065821b798b73920754d9b1dfc53e2c8d89f51cb5e8c38719",
+      "retained": 8547,
+      "screen": {
+        "dwd_poi": 339,
+        "isd_lite": 8208
+      }
+    },
+    {
+      "site": "G02974",
+      "year": 2024,
+      "path": "raw/02974-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/02974.csv.gz",
+      "status": "read",
+      "sha256": "0624e11e01646aa84c0b6b52f5b815e42e43d0bbdac46862c9c7ab7d691e3c6a",
+      "retained": 8782,
+      "screen": {
+        "dwd_mosmix": 2,
+        "dwd_poi": 37,
+        "isd_lite": 8559,
+        "metar": 186
+      }
+    },
+    {
+      "site": "G03772",
+      "year": 2024,
+      "path": "raw/03772-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/03772.csv.gz",
+      "status": "read",
+      "sha256": "1342f5afdaae000aec233dee69ed38226e178cdccee427f70f9d2c770fa2790c",
+      "retained": 8784,
+      "screen": {
+        "dwd_poi": 381,
+        "isd_lite": 8397,
+        "metar": 6
+      }
+    },
+    {
+      "site": "G06670",
+      "year": 2024,
+      "path": "raw/06670-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/06670.csv.gz",
+      "status": "read",
+      "sha256": "7191a1a41f44240ccf705390c6c0765bdf8aa4c59ec46283bae3c3113ec071fb",
+      "retained": 8745,
+      "screen": {
+        "dwd_mosmix": 39,
+        "dwd_poi": 364,
+        "isd_lite": 8372,
+        "metar": 9
+      }
+    },
+    {
+      "site": "G07157",
+      "year": 2024,
+      "path": "raw/07157-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/07157.csv.gz",
+      "status": "read",
+      "sha256": "2f71c6e057855ec9c9e3421477497a286c288cddab11a0df3edfe1d7bcf3f486",
+      "retained": 8780,
+      "screen": {
+        "dwd_mosmix": 4,
+        "isd_lite": 8411,
+        "metar": 369
+      }
+    },
+    {
+      "site": "G08221",
+      "year": 2024,
+      "path": "raw/08221-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/08221.csv.gz",
+      "status": "read",
+      "sha256": "a66b437375e6e969cae4cae3a94030854307f056e66941087dff7fbf4db08c34",
+      "retained": 8781,
+      "screen": {
+        "dwd_mosmix": 3,
+        "dwd_poi": 62,
+        "isd_lite": 8409,
+        "metar": 310
+      }
+    },
+    {
+      "site": "G10637",
+      "year": 2024,
+      "path": "raw/10637-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/10637.csv.gz",
+      "status": "read",
+      "sha256": "1c6f193717bdce212dca0550e30a97f061f1d89ed1b2d9a0e807ba6b859cf624",
+      "retained": 8784,
+      "screen": {
+        "dwd_hourly": 8779,
+        "isd_lite": 5
+      }
+    },
+    {
+      "site": "G16242",
+      "year": 2024,
+      "path": "raw/16242-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/16242.csv.gz",
+      "status": "read",
+      "sha256": "debe7501e96ec35e1d3645eb187830902e9b3ad6f0aa6a021ffa5dd4aa753643",
+      "retained": 8780,
+      "screen": {
+        "dwd_mosmix": 4,
+        "isd_lite": 8387,
+        "metar": 393
+      }
+    },
+    {
+      "site": "G71624",
+      "year": 2024,
+      "path": "raw/71624-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/71624.csv.gz",
+      "status": "read",
+      "sha256": "dc653ecc688a00312b42002d81c55121df2d4b31bc75ca58892e1a86ed16785b",
+      "retained": 8783,
+      "screen": {
+        "dwd_mosmix": 1,
+        "eccc_hourly": 8783
+      }
+    },
+    {
+      "site": "G71892",
+      "year": 2024,
+      "path": "raw/71892-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/71892.csv.gz",
+      "status": "read",
+      "sha256": "7be3cb15ebdc865e4cd7fbf98ad8cfc587c479d804b31ddc1696c98ae88bf416",
+      "retained": 8779,
+      "screen": {
+        "dwd_mosmix": 5,
+        "eccc_hourly": 8766,
+        "metar": 13
+      }
+    },
+    {
+      "site": "G72565",
+      "year": 2024,
+      "path": "raw/72565-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/72565.csv.gz",
+      "status": "read",
+      "sha256": "11d92704b555562fe5ed495c38bd2477f107bf02b4cfa47c5522c6a455a38f18",
+      "retained": 8783,
+      "screen": {
+        "dwd_mosmix": 1,
+        "isd_lite": 8775,
+        "metar": 8
+      }
+    },
+    {
+      "site": "G74486",
+      "year": 2024,
+      "path": "raw/74486-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/74486.csv.gz",
+      "status": "read",
+      "sha256": "497be2a4f99fe2416d7170449efc38e99ba575960024b10c1f10aba066109ead",
+      "retained": 8784,
+      "screen": {
+        "isd_lite": 8764,
+        "metar": 20
+      }
+    },
+    {
+      "site": "G76679",
+      "year": 2024,
+      "path": "raw/76679-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/76679.csv.gz",
+      "status": "read",
+      "sha256": "4674c4b4f776c2d1a9e9a209a9ee220acba374ea57183863d334c7e8a3f1abb6",
+      "retained": 8257,
+      "screen": {
+        "dwd_mosmix": 527,
+        "isd_lite": 1690,
+        "metar": 6567
+      }
+    },
+    {
+      "site": "G78397",
+      "year": 2024,
+      "path": "raw/78397-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/78397.csv.gz",
+      "status": "read",
+      "sha256": "14da1bee0e772de065d0a1916e21d1c7cd1dda50f1606687d6967be2a92b19d7",
+      "retained": 8741,
+      "screen": {
+        "dwd_mosmix": 43,
+        "isd_lite": 8355,
+        "metar": 386
+      }
+    },
+    {
+      "site": "G78485",
+      "year": 2024,
+      "path": "raw/78485-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/78485.csv.gz",
+      "status": "read",
+      "sha256": "1f47af6653d6c1f2c7faa782414babffae39ecfc80851a197241175ede6c87c9",
+      "retained": 8670,
+      "screen": {
+        "dwd_mosmix": 114,
+        "isd_lite": 8361,
+        "metar": 309
+      }
+    },
+    {
+      "site": "G78762",
+      "year": 2024,
+      "path": "raw/78762-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/78762.csv.gz",
+      "status": "read",
+      "sha256": "552602a63c1d987f1299a9b4fdf4ee83f2c4169eedd8dbd15eda8a17906ca1c3",
+      "retained": 8778,
+      "screen": {
+        "dwd_mosmix": 6,
+        "isd_lite": 8407,
+        "metar": 371
+      }
+    },
+    {
+      "site": "G80222",
+      "year": 2024,
+      "path": "raw/80222-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/80222.csv.gz",
+      "status": "read",
+      "sha256": "d2c01bcde2f5c3b6ae53340ce98106725862299477092b8b37c8cef8cd43f400",
+      "retained": 8777,
+      "screen": {
+        "dwd_mosmix": 7,
+        "isd_lite": 8412,
+        "metar": 365
+      }
+    },
+    {
+      "site": "G83378",
+      "year": 2024,
+      "path": "raw/83378-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/83378.csv.gz",
+      "status": "read",
+      "sha256": "d61d76c372abc2ec3ab70684978e534c543dcdc0c9fea1350fa2c21da1bb4995",
+      "retained": 8774,
+      "screen": {
+        "dwd_mosmix": 10,
+        "isd_lite": 8379,
+        "metar": 395
+      }
+    },
+    {
+      "site": "G84628",
+      "year": 2024,
+      "path": "raw/84628-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/84628.csv.gz",
+      "status": "read",
+      "sha256": "3be595686d9307209b26cd564ef2a9146fd30f5a9fc6f540ab9ebb24fad9c0db",
+      "retained": 8412,
+      "screen": {
+        "dwd_mosmix": 372,
+        "isd_lite": 8412
+      }
+    },
+    {
+      "site": "G85201",
+      "year": 2024,
+      "path": "raw/85201-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/85201.csv.gz",
+      "status": "read",
+      "sha256": "459587e339be2488345dce1e41ec605907b10078d969633f5264ee52d2ac48b8",
+      "retained": 8756,
+      "screen": {
+        "dwd_mosmix": 28,
+        "isd_lite": 8374,
+        "metar": 382
+      }
+    },
+    {
+      "site": "G85574",
+      "year": 2024,
+      "path": "raw/85574-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/85574.csv.gz",
+      "status": "read",
+      "sha256": "a469d49b9fdbdb193789c2b2af0686aaeb79f2a0539f9acce6180ebbc51a5fa3",
+      "retained": 8767,
+      "screen": {
+        "dwd_mosmix": 17,
+        "isd_lite": 8428,
+        "metar": 339
+      }
+    },
+    {
+      "site": "G86218",
+      "year": 2024,
+      "path": "raw/86218-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/86218.csv.gz",
+      "status": "read",
+      "sha256": "4761f55135ae17fb0942d02102289adb84bcdcd233e2fb529cdb66df96d634cd",
+      "retained": 8735,
+      "screen": {
+        "dwd_mosmix": 49,
+        "isd_lite": 8377,
+        "metar": 358
+      }
+    },
+    {
+      "site": "G86580",
+      "year": 2024,
+      "path": "raw/86580-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/86580.csv.gz",
+      "status": "read",
+      "sha256": "81b7ae9d53d1bc0fbed53fd774841a4fd5cf2341aaf063c7dbb71cc4ab1e3632",
+      "retained": 8775,
+      "screen": {
+        "dwd_mosmix": 9,
+        "isd_lite": 8420,
+        "metar": 355
+      }
+    },
+    {
+      "site": "G87576",
+      "year": 2024,
+      "path": "raw/87576-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/87576.csv.gz",
+      "status": "read",
+      "sha256": "32dc3799f391b6bc1312906001cb5f63ec2011f25253d8eee3daaf1520a9db1f",
+      "retained": 8781,
+      "screen": {
+        "dwd_mosmix": 3,
+        "isd_lite": 8448,
+        "metar": 333
+      }
+    },
+    {
+      "site": "G91212",
+      "year": 2024,
+      "path": "raw/91212-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/91212.csv.gz",
+      "status": "read",
+      "sha256": "e8cc8f2e98724ffb385e6565488881b10307d6686989d38e16c20a8660356436",
+      "retained": 8776,
+      "screen": {
+        "isd_lite": 8711,
+        "metar": 65,
+        "metno_forecast": 8
+      }
+    },
+    {
+      "site": "G91592",
+      "year": 2024,
+      "path": "raw/91592-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/91592.csv.gz",
+      "status": "read",
+      "sha256": "9f4817d906c0093b626508ad970e8a3e71501cab292cd2d30d408a6f7630a612",
+      "retained": 17,
+      "screen": {
+        "dwd_mosmix": 8767,
+        "isd_lite": 17
+      }
+    },
+    {
+      "site": "G91680",
+      "year": 2024,
+      "path": "raw/91680-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/91680.csv.gz",
+      "status": "read",
+      "sha256": "c817ce5732e8825594a96c2f9bb10f5076299a69ae6c87bab5d54b3f6cef797e",
+      "retained": 8781,
+      "screen": {
+        "dwd_mosmix": 3,
+        "isd_lite": 8404,
+        "metar": 377
+      }
+    },
+    {
+      "site": "G93119",
+      "year": 2024,
+      "path": "raw/93119-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/93119.csv.gz",
+      "status": "read",
+      "sha256": "740b8881a2b769f9f7b4faa9c966e9d5d575065b1a40c0cb715cfabd906de597",
+      "retained": 8780,
+      "screen": {
+        "dwd_mosmix": 4,
+        "isd_lite": 8392,
+        "metar": 388
+      }
+    },
+    {
+      "site": "G94578",
+      "year": 2024,
+      "path": "raw/94578-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/94578.csv.gz",
+      "status": "read",
+      "sha256": "c61853b675d82892297eef42b0ee38bf7c1719299c8f6f165b975b052fa825f0",
+      "retained": 8691,
+      "screen": {
+        "dwd_mosmix": 93,
+        "isd_lite": 8407,
+        "metar": 284
+      }
+    },
+    {
+      "site": "G94610",
+      "year": 2024,
+      "path": "raw/94610-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/94610.csv.gz",
+      "status": "read",
+      "sha256": "a1cd735e6b9393bcfb094ec9fc0ded5339a71e93c59255eb1e4a230dfe141c08",
+      "retained": 8730,
+      "screen": {
+        "isd_lite": 8397,
+        "metar": 333,
+        "metno_forecast": 54
+      }
+    },
+    {
+      "site": "G94767",
+      "year": 2024,
+      "path": "raw/94767-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/94767.csv.gz",
+      "status": "read",
+      "sha256": "7edecdc1f57829e4008741ba52a16db32dbb96a7509a891431bf76228fd87c1b",
+      "retained": 8677,
+      "screen": {
+        "dwd_mosmix": 107,
+        "isd_lite": 8411,
+        "metar": 266
+      }
+    },
+    {
+      "site": "G94866",
+      "year": 2024,
+      "path": "raw/94866-2024.gz",
+      "url": "https://data.meteostat.net/hourly/2024/94866.csv.gz",
+      "status": "read",
+      "sha256": "f30b13b7b4253abcd68fd9b31f2e9ac7e7de14e4e807d83f6e47a756f9fc4eb7",
+      "retained": 8681,
+      "screen": {
+        "dwd_mosmix": 103,
+        "isd_lite": 8411,
+        "metar": 270
+      }
+    },
+    {
+      "site": "C2202570",
+      "year": 1972,
+      "path": "ca/2202570-1972.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2202570&datetime=1972-01-01T00:00:00Z/1972-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "5f7e1373b9785333dc4dceb120be4078afee68ad14cbd9d89c01e3aa57e7c667",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8784
+      }
+    },
+    {
+      "site": "C2202570",
+      "year": 1973,
+      "path": "ca/2202570-1973.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2202570&datetime=1973-01-01T00:00:00Z/1973-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "8bede8e8df9d4df1cd13a3d84720f106ebe0737bc105c045410b49af5329c647",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2202570",
+      "year": 1974,
+      "path": "ca/2202570-1974.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2202570&datetime=1974-01-01T00:00:00Z/1974-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "c3ab4c3fda878609c17a91e5da05a8615f3a024fee08a28931dc9aaa7945ba6c",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2202570",
+      "year": 1975,
+      "path": "ca/2202570-1975.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2202570&datetime=1975-01-01T00:00:00Z/1975-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "d8a8a6d810df44169d0383d1ebc7c01385dbec5471e5af0f5d249c0a8be51ef4",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2202570",
+      "year": 1976,
+      "path": "ca/2202570-1976.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2202570&datetime=1976-01-01T00:00:00Z/1976-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "0026a2cfc4cba36266fad86833e617e434b5503e61080de62d0332080d97e884",
+      "retained": 4560,
+      "screen": {
+        "unflagged": 8784
+      }
+    },
+    {
+      "site": "C2202570",
+      "year": 1977,
+      "path": "ca/2202570-1977.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2202570&datetime=1977-01-01T00:00:00Z/1977-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "79396ecc4b93f00f82d8590e132ce6d80386fd00ac9ad792ed7550af9571fff7",
+      "retained": 4560,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2202570",
+      "year": 1978,
+      "path": "ca/2202570-1978.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2202570&datetime=1978-01-01T00:00:00Z/1978-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "c1f6262c266042271543bee7ac044631cf74e3c1dcb1ce3ad8111fa2aa16fa74",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2202570",
+      "year": 1979,
+      "path": "ca/2202570-1979.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2202570&datetime=1979-01-01T00:00:00Z/1979-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "589def8299223f36102889c73e7d1ff707ebf2aab0464179cbb8fe1443f96f0a",
+      "retained": 4338,
+      "screen": {
+        "unflagged": 8694
+      }
+    },
+    {
+      "site": "C2300500",
+      "year": 1972,
+      "path": "ca/2300500-1972.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2300500&datetime=1972-01-01T00:00:00Z/1972-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "0013fc93ea5ef571a8fc72861c5ed8493c46ad8b3374329e1989bed8ff30f11b",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8784
+      }
+    },
+    {
+      "site": "C2300500",
+      "year": 1973,
+      "path": "ca/2300500-1973.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2300500&datetime=1973-01-01T00:00:00Z/1973-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "799d0aa1e32bb93b69b91046f5df5112cb6190d887f2a8a9f31f919b17c4ec70",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2300500",
+      "year": 1974,
+      "path": "ca/2300500-1974.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2300500&datetime=1974-01-01T00:00:00Z/1974-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "a3f33b281e66308a40e12f07be99847be7faf9b3a596c1a4436498f535ffa55d",
+      "retained": 4388,
+      "screen": {
+        "unflagged": 8756
+      }
+    },
+    {
+      "site": "C2300500",
+      "year": 1975,
+      "path": "ca/2300500-1975.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2300500&datetime=1975-01-01T00:00:00Z/1975-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "12934d828f3f88715bea91fcbac755c596269ec2fcdbe72a71551b4c149fbb80",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2300500",
+      "year": 1976,
+      "path": "ca/2300500-1976.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2300500&datetime=1976-01-01T00:00:00Z/1976-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "bb258ddaab74263373b7046a4987b38a507980cfadf33f60acf400c2f9cd239c",
+      "retained": 4560,
+      "screen": {
+        "unflagged": 8784
+      }
+    },
+    {
+      "site": "C2300500",
+      "year": 1977,
+      "path": "ca/2300500-1977.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2300500&datetime=1977-01-01T00:00:00Z/1977-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "618ba1ff3adebe512b8b11aa6973b387b10afe000c2e98e34a625dfb8470f68c",
+      "retained": 4560,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2300500",
+      "year": 1978,
+      "path": "ca/2300500-1978.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2300500&datetime=1978-01-01T00:00:00Z/1978-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "004be9ed2e8e452892256b1d4cb596a83cef21416e78a9213904238796150f2b",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2300500",
+      "year": 1979,
+      "path": "ca/2300500-1979.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2300500&datetime=1979-01-01T00:00:00Z/1979-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "3b7305bd900671f9b1d66575ac64309b455dc1077d8d51dc098f00e0c16f9fcd",
+      "retained": 4120,
+      "screen": {
+        "empty": 3,
+        "unflagged": 8296
+      }
+    },
+    {
+      "site": "C2402590",
+      "year": 1972,
+      "path": "ca/2402590-1972.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2402590&datetime=1972-01-01T00:00:00Z/1972-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "6656fa8f25e480991a0e5164607529b88b01546daff32a95eb865ae1cbb53220",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8784
+      }
+    },
+    {
+      "site": "C2402590",
+      "year": 1973,
+      "path": "ca/2402590-1973.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2402590&datetime=1973-01-01T00:00:00Z/1973-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "55f5dd272e1fe705bd8f8beccb50e3dd178ed90320e66aaca218de2088e33d04",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2402590",
+      "year": 1974,
+      "path": "ca/2402590-1974.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2402590&datetime=1974-01-01T00:00:00Z/1974-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "6b3fd26d2801bf88857620c6281b21750dfce27fea1e52fc788cd38053bb6628",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2402590",
+      "year": 1975,
+      "path": "ca/2402590-1975.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2402590&datetime=1975-01-01T00:00:00Z/1975-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "974751b42b16bf07f2e3e7d43e13122d8092c8ae9a64cd1acc3a3ae849b0fdaf",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2402590",
+      "year": 1976,
+      "path": "ca/2402590-1976.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2402590&datetime=1976-01-01T00:00:00Z/1976-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "e2352ffafc38187931c8f2576993d8845037928c160066e5d47a42161f24425d",
+      "retained": 4560,
+      "screen": {
+        "unflagged": 8784
+      }
+    },
+    {
+      "site": "C2402590",
+      "year": 1977,
+      "path": "ca/2402590-1977.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2402590&datetime=1977-01-01T00:00:00Z/1977-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "055eb5f6a16dc9f570c4c5640c89e9c0ac27fad3501ca02d754989cb9c6a6f6b",
+      "retained": 4560,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2402590",
+      "year": 1978,
+      "path": "ca/2402590-1978.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2402590&datetime=1978-01-01T00:00:00Z/1978-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "03e0107971e5393d67313d34b851fc7783b005a0c78df5971acc5fd6822237fe",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2402590",
+      "year": 1979,
+      "path": "ca/2402590-1979.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2402590&datetime=1979-01-01T00:00:00Z/1979-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "6aa60740def5810ad1220f3c12640a45cceb48792eb0063ddcbd097819dea66b",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2403500",
+      "year": 1972,
+      "path": "ca/2403500-1972.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2403500&datetime=1972-01-01T00:00:00Z/1972-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "e56c29ee28330d7b22e55fafb3741ff762d3987ebf8800109a610f872e2544ac",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8784
+      }
+    },
+    {
+      "site": "C2403500",
+      "year": 1973,
+      "path": "ca/2403500-1973.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2403500&datetime=1973-01-01T00:00:00Z/1973-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "9696692be073767be645bdfecf1d3867f9106caf8712b35ccc956d1bfe1db468",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2403500",
+      "year": 1974,
+      "path": "ca/2403500-1974.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2403500&datetime=1974-01-01T00:00:00Z/1974-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "c73d6adc6ce50baf0808cf6da827e3d87acccbfa8f1427bf594a60553f01f8dc",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2403500",
+      "year": 1975,
+      "path": "ca/2403500-1975.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2403500&datetime=1975-01-01T00:00:00Z/1975-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "23410877f22c6f17f90b317fce889a805729ad8f037de90ed46e9d63321890b4",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2403500",
+      "year": 1976,
+      "path": "ca/2403500-1976.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2403500&datetime=1976-01-01T00:00:00Z/1976-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "7878e9df41f1468849b5610eb5313f423db9420e6dfe0ca76c0f30f435803a08",
+      "retained": 4560,
+      "screen": {
+        "unflagged": 8784
+      }
+    },
+    {
+      "site": "C2403500",
+      "year": 1977,
+      "path": "ca/2403500-1977.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2403500&datetime=1977-01-01T00:00:00Z/1977-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "6c17fbab418848e61b59342d9ed38cc68787f84b72c09093ed0977cf5a9f521c",
+      "retained": 4560,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2403500",
+      "year": 1978,
+      "path": "ca/2403500-1978.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2403500&datetime=1978-01-01T00:00:00Z/1978-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "87a3021dae423fcd507233f24d70dded90e6b4270a16196ebed69a1fde61ba88",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2403500",
+      "year": 1979,
+      "path": "ca/2403500-1979.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2403500&datetime=1979-01-01T00:00:00Z/1979-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "e2539386e06e42ffa9c4770efdaef8301ef593967d2874ebf0b6db16e816d9fa",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2400600",
+      "year": 1972,
+      "path": "ca/2400600-1972.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2400600&datetime=1972-01-01T00:00:00Z/1972-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "4930d822f44b4f9d118b7454d6980d6fb46dac6a6929287453469a0753a21915",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8784
+      }
+    },
+    {
+      "site": "C2400600",
+      "year": 1973,
+      "path": "ca/2400600-1973.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2400600&datetime=1973-01-01T00:00:00Z/1973-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "f6ddb4c096dd044976ee9c1c1486177c0ff0dffcae5ab9ceefac230e3cf41d66",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2400600",
+      "year": 1974,
+      "path": "ca/2400600-1974.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2400600&datetime=1974-01-01T00:00:00Z/1974-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "5bf79ef9227805159244d0666852a7feb6adad8a6f87c839f43b476a7301b7d9",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2400600",
+      "year": 1975,
+      "path": "ca/2400600-1975.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2400600&datetime=1975-01-01T00:00:00Z/1975-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "dadbe821404728e4778c5dcb428a4e4c121b11936e39e12272ddf4bf038701db",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2400600",
+      "year": 1976,
+      "path": "ca/2400600-1976.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2400600&datetime=1976-01-01T00:00:00Z/1976-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "32c1d6005b4263bf6aba81b854cf67a45575ece560399bec4bdf3bb1e60bd157",
+      "retained": 4560,
+      "screen": {
+        "unflagged": 8784
+      }
+    },
+    {
+      "site": "C2400600",
+      "year": 1977,
+      "path": "ca/2400600-1977.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2400600&datetime=1977-01-01T00:00:00Z/1977-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "9c88e31273476c28277fab3894e8cb75ac8a7ec09b77a089431cac80d7d8efc6",
+      "retained": 4560,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2400600",
+      "year": 1978,
+      "path": "ca/2400600-1978.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2400600&datetime=1978-01-01T00:00:00Z/1978-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "51230adbd011d0a7944bce875aba6e05d66b75d1fb2c5280af13cdddd25e9f5d",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "C2400600",
+      "year": 1979,
+      "path": "ca/2400600-1979.csv",
+      "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=2400600&datetime=1979-01-01T00:00:00Z/1979-12-31T23:00:00Z&limit=10000&f=csv",
+      "status": "read",
+      "sha256": "b0c974d15aa95b7b022febd9d3c84fb18fcec41935fda576521143993c490ba9",
+      "retained": 4392,
+      "screen": {
+        "unflagged": 8760
+      }
+    },
+    {
+      "site": "D01420",
+      "year": 2024,
+      "path": "dwd.zip",
+      "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/air_temperature/historical/stundenwerte_TU_01420_19810101_20251231_hist.zip",
+      "status": "read",
+      "sha256": "c50d340202d5147d781f6bbb5a880691fbd3215e2c730d9b9cca2ea801440282",
+      "retained": 8779,
+      "screen": {
+        "QN_3": 8784
+      }
+    }
+  ],
+  "metadata": [
+    {
+      "url": "https://data.meteostat.net/stations.parquet",
+      "sha256": "9d0a04c865b3bb838bdc9e65a3513717e79f5645b7071e852eb4d8f7e9c87c5d"
+    },
+    {
+      "url": "https://api.weather.gc.ca/collections/climate-stations/items?limit=15000&f=csv",
+      "sha256": "65f381ad0fadf1cb9cac68617860d5fc9573b40dc6f0fcff3bc21ec77e1e3c9b"
+    },
+    {
+      "url": "https://open.canada.ca/data/api/3/action/package_show?id=df2e6e1a-6057-4c4d-a509-94aa57705a8c",
+      "sha256": "709c911784bd96a70d4e4c27ccde4230abaf030c61b0ec3320fa9caa5c6370c5"
+    }
+  ],
+  "derived": {
+    "sites.csv": "ee44cb19fd296e8beffcf2dbc0068763a44c8e5ad853675c5d111cb84fa27d5b",
+    "hourly.csv": "fdb08de7cd618c3b5ba76d8d413bad77f5ef1a538c6e01f9093c369708989b01",
+    "NOTICE.md": "29864459f45f477c093fa308731e3acc1360f8006e4354aac566143c9ca330c6"
+  }
+}

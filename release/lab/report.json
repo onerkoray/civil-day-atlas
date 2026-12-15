@@ -1,0 +1,30 @@
+{
+  "change_events": 22843,
+  "geometries": 88,
+  "grids": 194,
+  "trials": 110670,
+  "cadences": {
+    "900": {
+      "origin_event_pairs": 20558700,
+      "same_count_distinct": 20349900,
+      "different_count": 208800,
+      "identical": 0,
+      "aligned_distinct": 22843,
+      "aligned_same_count_distinct": 22611,
+      "always_distinct_profiles": 88,
+      "sometimes_distinct_profiles": 0,
+      "never_distinct_profiles": 0
+    },
+    "3600": {
+      "origin_event_pairs": 82234800,
+      "same_count_distinct": 75540600,
+      "different_count": 820800,
+      "identical": 5873400,
+      "aligned_distinct": 22843,
+      "aligned_same_count_distinct": 22612,
+      "always_distinct_profiles": 77,
+      "sometimes_distinct_profiles": 11,
+      "never_distinct_profiles": 0
+    }
+  }
+}

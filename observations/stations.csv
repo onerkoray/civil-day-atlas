@@ -1,0 +1,26 @@
+station,name,listed_zone,zone,assignment
+08509,Lajes Acores,Atlantic/Azores,Atlantic/Azores,exact
+08512,Ponta Delgada / Nordela Acores,Atlantic/Azores,Atlantic/Azores,exact
+08521,Funchal / S. Catarina,Atlantic/Madeira,Atlantic/Madeira,exact
+08524,Porto Santo,Atlantic/Madeira,Atlantic/Madeira,exact
+08536,Lisboa / Portela,Europe/Lisbon,Europe/Lisbon,exact
+33946,Simferopol,Europe/Simferopol,Europe/Simferopol,exact
+40180,Ben-Gurion International Airport,Asia/Jerusalem,Asia/Jerusalem,exact
+40754,Tehran-Mehrabad,Asia/Tehran,Asia/Tehran,exact
+48694,Singapore / Paya Lebar,Asia/Singapore,Asia/Singapore,exact
+48698,Singapore / Changi Airport,Asia/Singapore,Asia/Singapore,exact
+71909,Iqaluit Ua,America/Iqaluit,America/Iqaluit,exact
+71924,Resolute Bay Airport,America/Resolute,America/Resolute,exact
+71925,Cambridge Bay Airport,America/Cambridge_Bay,America/Cambridge_Bay,exact
+71926,Baker Lake Airport,America/Rankin_Inlet,America/Rankin_Inlet,exact
+71957,"Inuvik, N. W. T.",America/Inuvik,America/Inuvik,exact
+76595,Cancun,America/Cancun,America/Cancun,exact
+76644,Merida / lic Manuel Crecencio,America/Merida,America/Merida,exact
+76648,Cozumel / Banco Playa,America/Cancun,America/Cancun,exact
+80222,Bogota / Eldorado,America/Bogota,America/Bogota,exact
+81001,Georgetown,America/Guyana,America/Guyana,exact
+89611,Casey,Antarctica/Davis,Antarctica/Casey,named_site
+91557,Bauerfield Efate,Pacific/Efate,Pacific/Efate,exact
+91822,Alofi / Niue,Pacific/Niue,Pacific/Niue,exact
+94998,Macquarie Island*,Australia/Hobart,Antarctica/Macquarie,named_site
+98429,Ninoy Aquino Inter-National Airport,Asia/Manila,Asia/Manila,exact

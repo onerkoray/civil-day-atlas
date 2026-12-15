@@ -1,0 +1,65 @@
+"""Render the physical measurements dashboard from the same SQLite tables as the study."""
+
+from pathlib import Path
+import sqlite3, json, sys
+from snapshot import ROOT
+
+
+def render(out):
+    db = sqlite3.connect(
+        (out / "physical/physical.sqlite").as_uri() + "?mode=ro", uri=True
+    )
+    db.row_factory = sqlite3.Row
+
+    def read(f):
+        return (ROOT / "web" / f).read_text(encoding="utf8")
+
+    def fetch(sql):
+        return [dict(r) for r in db.execute(sql)]
+
+    payload = {
+        k: fetch(f"select * from {k} order by {order}")
+        for k, order in [
+            ("summary", "cohort,metric,product,aligned"),
+            ("by_site", "cohort,zone,metric,product,aligned"),
+            ("sweep", "cohort,cut_centi"),
+            ("crossings", "cohort,cut_centi,day,site"),
+            ("matched", "metric,product,aligned"),
+            ("resolution", "cohort"),
+            ("label_summary", "cohort,metric"),
+            ("year_edges", "day,zone,product,metric"),
+        ]
+    }
+    db.close()
+    head = (
+        read("index.html")
+        .split("<nav>")[0]
+        .replace('href="#start"', 'href="Explore.html"')
+        .replace("1970–2025", "Physical measurements")
+    )
+    common = read("coverage.html")
+    panel = common[
+        common.index('<section id="inspect"') : common.index('<div class="notes">')
+    ]
+    shell = (
+        head
+        + read("measures.html").replace("__PANEL__", panel)
+        + common[common.index("<footer") :]
+    )
+    app = (read("widgets.js") + read("measures.js")).replace(
+        "__EVIDENCE__",
+        json.dumps(payload, separators=(",", ":")).replace("<", "\\u003c"),
+    )
+    notice = (
+        (ROOT / "LICENSE").read_text(encoding="utf8")
+        + "\n"
+        + (ROOT / "input/LICENSE.iana").read_text(encoding="utf8")
+    )
+    html = shell.replace(
+        "__STYLE__", read("style.css") + read("coverage.css") + read("measures.css")
+    ).replace("__APP__", app)
+    (out / "Measures.html").write_bytes((html + "\n<!--" + notice + "-->\n").encode())
+
+
+if __name__ == "__main__":
+    render(Path(sys.argv[1]).resolve())

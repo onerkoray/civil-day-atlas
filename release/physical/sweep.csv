@@ -1,0 +1,15 @@
+cohort,cut_centi,role,n,power_n,era5_n,joint,same_direction,opposite,either_n
+extension,10,exploratory,1971,16,7,0,0,0,23
+extension,50,exploratory,1971,19,11,1,1,0,29
+extension,100,primary,1971,20,15,0,0,0,35
+extension,200,exploratory,1971,20,15,1,1,0,34
+extension,500,exploratory,1971,17,13,1,1,0,29
+extension,1000,exploratory,1971,11,14,0,0,0,25
+extension,2000,exploratory,1971,5,5,1,1,0,9
+linked,10,exploratory,2616,10,13,0,0,0,23
+linked,50,exploratory,2616,12,19,1,1,0,30
+linked,100,primary,2616,13,13,0,0,0,26
+linked,200,exploratory,2616,10,10,1,1,0,19
+linked,500,exploratory,2616,11,6,1,1,0,16
+linked,1000,exploratory,2616,7,1,0,0,0,8
+linked,2000,exploratory,2616,4,0,0,0,0,4

@@ -1,0 +1,1 @@
+PASS 61,958 panel rows, all observed means and extrema, 29,472 rounding checks, archive substitution and six-region balance

@@ -1,0 +1,16 @@
+.sr,.skip:not(:focus){width:1px;height:1px;position:absolute;overflow:hidden;clip-path:inset(50%)}
+.skip:focus{position:absolute;top:6px;background:var(--paper);padding:6px;z-index:100}
+header .top{min-height:70px;flex-wrap:nowrap;gap:6px}header nav{gap:23px;flex-wrap:nowrap}
+header .logo{white-space:nowrap}header nav a{font-weight:550}
+header nav a[aria-current=page]{color:var(--accent)}
+#switcher{position:relative}#switcher summary{font-size:14px;font-weight:600;list-style:none;cursor:pointer;white-space:nowrap}
+#switcher summary::-webkit-details-marker{display:none}
+#switcher>div{position:absolute;z-index:80;top:36px;right:-36px;background:var(--paper);padding:10px;width:min(304px,91vw);border:1px solid var(--line);border-radius:13px;box-shadow:0 16px 50px #091d4130;max-height:75vh;overflow:auto}
+#switcher>div a{display:block;padding:8px 10px;border-radius:7px}
+#switcher>div a:hover,#switcher>div a[aria-current]{background:var(--wash);text-decoration:none}
+#switcher small{color:var(--sub);font:12px var(--mono);margin-right:12px}
+header #theme{width:34px;height:34px;padding:0;font-size:19px;display:grid;place-items:center}
+header summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:860px){header nav>a.secondary{display:none}}
+@media(max-width:620px){header nav>a{display:none}header nav{gap:13px}header .logo{font-size:15px;gap:6px}header .logo svg{width:27px}#switcher summary{font-size:13px}header .top{min-height:58px}header #theme{height:30px;width:30px}}
+@media print{header nav,button,.filters,.library input,.skip{display:none!important}body{background:white;color:black}.wrap{width:100%}.scroll{overflow:visible}table{font-size:10px}.studygrid article{break-inside:avoid}}

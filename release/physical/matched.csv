@@ -1,0 +1,13 @@
+product,metric,aligned,n,temperature_changes,changes,both_changed,definite
+era5,precip,0,103,53,11,6,0
+era5,precip,1,893,786,42,33,42
+era5,pressure,0,103,53,99,52,99
+era5,pressure,1,893,786,878,773,878
+era5,solar,0,103,53,0,0,0
+era5,solar,1,893,786,0,0,0
+power,precip,0,103,53,88,45,0
+power,precip,1,893,786,122,93,122
+power,pressure,0,103,53,98,50,98
+power,pressure,1,893,786,873,769,873
+power,solar,0,103,53,0,0,0
+power,solar,1,893,786,0,0,0

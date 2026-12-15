@@ -1,0 +1,1 @@
+PASS 219 editions, 65,982 historical changes, 2,460,129 horizon comparisons, 9,303 weather contrasts, 9,960 matched phases, 15 CSV exports and diagnostics

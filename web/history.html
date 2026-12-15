@@ -1,0 +1,24 @@
+<nav><a href="#scope">Methods</a><a href="Explore.html">Day explorer</a><a href="Lab.html">Lab</a><a href="Weather.html">Weather</a><button id="theme" aria-label="Switch theme">◐</button></nav></div></header>
+<main class="wrap" id="start">
+<div class="lead"><div><div class="kicker">Revision history &nbsp; / &nbsp; 1970–2019</div><h1>When the same date changes</h1>
+<p>Compare the UTC hours assigned to a local day across 33 editions of the IANA time zone database.</p></div><div class="stamp">2020a → 2026f</div></div>
+<div class="figures"><div><b>5,591,080</b>Eligible zone-dates</div><div><b>22,841</b>Changed at least once</div><div><b>231</b>Changed in length</div><div><b>1</b>Returned to its first window</div></div>
+<section id="inspect">
+<div class="chart">
+<div class="pair"><h3>Changes between releases</h3><span>Zone-dates · square-root scale · 3 px minimum for changes</span></div>
+<div id="bars"></div><div class="ticks" id="years"></div>
+<div class="pair"><div id="caption" aria-live="polite"></div><button id="reset">All releases</button></div>
+</div>
+<div class="presets"><span>Cases</span><div id="examples"><button data-case="0">Same 24 readings</button><button data-case="1">One-hour shift</button><button data-case="2">Reversal</button></div></div>
+<div class="filters"><label>New release<select id="version"><option value="">All transitions</option></select></label>
+<label>Zone<select id="zone"><option value="">All affected zones</option></select></label>
+<label>Change<select id="kind"><option value="">All changes</option><option value="membership">Same duration</option><option value="duration">New duration</option></select></label><button id="save">Export CSV ↓</button></div>
+<div id="detail" aria-live="polite"></div>
+<div class="pager"><span id="count"></span><div class="step"><button id="prev" aria-label="Previous block">←</button><button id="next" aria-label="Next block">→</button></div></div>
+</section>
+<section id="scope"><div class="kicker">Methods &amp; limitations</div><h2>Why the sample matters</h2>
+<div class="notes"><div><h3>One fixed panel</h3><p>307 identifiers occur in every edition. Dates near unspecified time are excluded throughout. Each bar counts changes from the preceding release. A date can appear more than once. Choose a bar to filter the blocks below.</p></div>
+<div><h3>A comparison of endpoints</h3><p>22,840 dates differ between the first and last edition in the fixed panel. Matching just those two editions adds Antarctica/Vostok and 17,986 changes, all with unchanged duration.</p></div>
+<div><h3>Reading the intervals</h3><p>UTC start is included and end is excluded. The example shows the first date of each block. Hourly points fall on the UTC hour. These are modelled time windows. The tool cannot establish historical truth or the effect on observed values.</p></div></div></section>
+</main><footer class="wrap"><span>Koray Öner &nbsp; / &nbsp; Civil Day Atlas v1.2.0</span><a href="#start">Back to top ↑</a></footer>
+<script>__SCRIPT__</script></body></html>

@@ -1,0 +1,46 @@
+% Civil Day Atlas 1.2.0. Include booktabs and graphicx. See inference/NOTICE.md.
+\begin{table}[htbp]\centering\small
+\caption{Coverage by time zone prefix}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrr}\toprule
+Prefix & Whole hours & Study 07 & Eligible & Study 08 \\\midrule
+Africa & 5,152 & 2,305 & 5,152 & 1,045 \\
+America & 16,950 & 1,098 & 15,775 & 3,612 \\
+Antarctica & 10,646 & 0 & 9,168 & 1,990 \\
+Arctic & 0 & 0 & 0 & 0 \\
+Asia & 27,381 & 195 & 24,756 & 5,312 \\
+Atlantic & 456 & 0 & 456 & 456 \\
+Australia & 267 & 147 & 267 & 193 \\
+Europe & 5,002 & 559 & 5,002 & 1,401 \\
+Indian & 663 & 87 & 300 & 300 \\
+Pacific & 6,872 & 196 & 6,119 & 2,183 \\
+Total & 73,389 & 4,587 & 66,995 & 16,492 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Columns count zone-dates. Eligible dates have a matching catalogue coordinate. The two samples can overlap. Prefixes follow IANA naming.
+\par Weather data by Open-Meteo.com (https://open-meteo.com/), NASA POWER and Meteostat. See Civil Day Atlas 1.2.0, Study 08 source notice.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Estimated frequency of a change}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrr}\toprule
+Outcome & Events & Raw \% & Design \% & 95\% interval & Bootstrap 95\% \\\midrule
+Wet-day switch & 195 & 1.182 & 1.196 & [0.906, 1.485] & [0.915, 1.498] \\
+Length change & 198 & 1.201 & 1.187 & [1.052, 1.323] & [1.053, 1.326] \\
+Rain total change & 3,969 & 24.066 & 22.894 & [18.717, 27.071] & [18.815, 27.102] \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize 16,492 selected dates in 117 zone-years. The design uses a fixed denominator of 66,995 dates. Intervals are in percent. The length control has a known census rate of 1.285\%. A wet day has at least 1 mm.
+\par Weather data by Open-Meteo.com (https://open-meteo.com/), NASA POWER and Meteostat. See Civil Day Atlas 1.2.0, Study 08 source notice.
+\end{table}
+\begin{table}[htbp]\centering\small
+\caption{Paired product sensitivity in study 07}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrr}\toprule
+Sample & Outcome & Blocks & Gap & Lower & Upper \\\midrule
+Linked & Wet-day switch & 10 & 0.000 & -0.411 & 0.618 \\
+Linked & Rain total change & 10 & 15.214 & 7.566 & 28.168 \\
+Extension & Wet-day switch & 10 & 0.254 & -0.175 & 0.716 \\
+Extension & Rain total change & 10 & 36.276 & 25.619 & 46.414 \\
+\bottomrule\end{tabular}}
+\par\smallskip\raggedright\footnotesize Gap in percentage points, POWER minus ERA5. Bounds are percentiles 2.5 and 97.5 of 9,999 location resamples within each purposive sample.
+\par Weather data by Open-Meteo.com (https://open-meteo.com/), NASA POWER and Meteostat. See Civil Day Atlas 1.2.0, Study 08 source notice.
+\end{table}

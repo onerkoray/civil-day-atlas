@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "civilday"
+version = "1.2.0"
+description = "How long a local day lasts in any IANA time zone, and whether daily sample counts are consistent with it"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Koray Öner"}]
+keywords = ["time zones", "tzdata", "daily aggregation", "time series", "measurement error", "civil time"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3 :: Only",
+  "Typing :: Typed",
+  "Topic :: Scientific/Engineering :: Atmospheric Science",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+# Windows has no system zone files; zoneinfo then reads the tzdata package.
+dependencies = ['tzdata; sys_platform == "win32"']
+
+[project.optional-dependencies]
+tzdata = ["tzdata"]
+
+[project.scripts]
+civilday = "civilday.__main__:main"
+
+[project.urls]
+Documentation = "https://github.com/onerkoray/civil-day-atlas/tree/main/python"
+Source = "https://github.com/onerkoray/civil-day-atlas"
+
+[tool.setuptools]
+packages = ["civilday"]
+
+[tool.setuptools.package-data]
+civilday = ["py.typed"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.mypy]
+strict = true

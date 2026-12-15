@@ -1,0 +1,81 @@
+
+running 10 tests
+test tests::cancellation ... ok
+test tests::fold ... ok
+test tests::gap ... ok
+test tests::interrupted ... ok
+test tests::leap_calendar ... ok
+test tests::negative_grid ... ok
+test tests::ordinary ... ok
+test tests::skipped ... ok
+test tests::guard ... ok
+test tests::end_points ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+
+running 7 tests
+test tests::inclusive ... ok
+test tests::guard - should panic ... ok
+test tests::hour_end ... ok
+test tests::round_first ... ok
+test tests::partial - should panic ... ok
+test tests::split ... ok
+test tests::overlap - should panic ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 4 tests
+test tests::equal_count_distinct_peak ... ok
+test tests::half_hour ... ok
+test tests::negative_and_disconnected ... ok
+test tests::full_cycle ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 5 tests
+test tests::common_fraction_cancels ... ok
+test tests::disjoint_halves ... ok
+test tests::split_and_missing ... ok
+test tests::unequal_hours ... ok
+test tests::lag_and_points ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 5 tests
+test tests::census_one ... ok
+test tests::stream ... ok
+test tests::constant ... ok
+test tests::pair_preserved ... ok
+test tests::corrected_variance ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 2 tests
+test tests::disconnected_and_touching ... ok
+test tests::uncertainty_guards ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 3 tests
+test tests::missing_is_not_zero ... ok
+test tests::coarse_grid_can_miss_change ... ok
+test tests::half_hour_and_negative_time ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

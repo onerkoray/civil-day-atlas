@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Civil Day Atlas · Data and methods</title>
+<style>:root{color-scheme:light;--ink:#15223b;--muted:#53637b;--sub:#68748a;--line:#d9e0eb;--base:#f7f9fc;--paper:#fff;--wash:#f1f5fb;--accent:#2858bd;--fill:#557bdd;--pale:#dbe6ff;--warm:#ae510b;--sky:#e5ecfd;--mono:ui-monospace,Consolas,"Liberation Mono",monospace}
+[data-theme=dark]{color-scheme:dark;--ink:#edf1fc;--muted:#b3c1d9;--sub:#98a8c4;--line:#2c374b;--base:#0e131d;--paper:#151e2d;--wash:#192437;--accent:#9eb8ff;--fill:#7095f0;--pale:#283d68;--warm:#ffb86e;--sky:#263557}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{background:var(--paper);border-bottom:1px solid var(--line)}
+.wrap{width:min(1100px,92%);margin:auto}
+.top,.logo,nav,.step,.lead,.presets,#examples,.sectionTitle,.pager,footer,.metrics,.pair{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.top,.lead,.sectionTitle,.pager,footer,.pair{justify-content:space-between}.top{min-height:65px}.logo{gap:10px;color:var(--ink);font-size:18px;letter-spacing:-.6px;font-weight:690}
+a{color:var(--accent);text-decoration:none}a:hover,.link:hover{text-decoration:underline}
+nav{gap:22px}nav a{font-size:14px;color:var(--muted)}
+button,input,select{border:1px solid var(--line);color:var(--ink);background:var(--paper);border-radius:7px;font-weight:500;font-family:inherit;font-size:14px;min-width:0;height:40px;padding:0 12px}
+button,select{cursor:pointer}button:hover{border-color:var(--accent)}button:disabled{opacity:.45;cursor:default}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#theme{height:32px;font-size:18px;padding:0 9px}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:640;line-height:1.18;letter-spacing:-.035em}h1{font-size:clamp(30px,4vw,44px);margin:10px 0 9px}h2{font-size:27px;margin-top:6px}h3{font-size:17px}
+p{color:var(--muted);font-size:15px}.lead{padding:40px 0 25px}.stamp,.kicker,.tag,.presets>span{font:12px/1.45 var(--mono);color:var(--sub)}.stamp{border:1px solid var(--line);padding:6px 10px;border-radius:20px}
+.kicker,.tag,.presets>span{text-transform:uppercase;letter-spacing:1.25px;font-size:11px;font-weight:600}.kicker{color:var(--accent)}
+#inspect,#browse{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 4px 14px #17254304}
+#controls,.filters{display:grid;gap:14px;align-items:end;grid-template-columns:minmax(230px,1fr) minmax(178px,.66fr) auto auto;padding:19px 26px;border-bottom:1px solid var(--line);background:var(--wash)}
+label{display:flex;flex-direction:column;gap:5px;min-width:0;color:var(--muted);font-size:13px}
+.step{gap:5px}#controls .step button{font-size:19px;width:42px;padding:0}
+#save{color:white;background:#2857ba;border-color:#2857ba;padding-inline:18px;white-space:nowrap}
+#day{display:grid;grid-template-columns:1.9fr 1fr;min-width:0}
+.view,aside{padding:26px;min-width:0}aside{border-left:1px solid var(--line);background:linear-gradient(var(--paper),var(--wash))}
+.amount{font-size:clamp(38px,4.7vw,54px);font-weight:610;letter-spacing:-.055em;line-height:1.12;margin:10px 0 7px}
+.badge{color:var(--warm);font-size:13px;font-weight:600}
+.pair{gap:8px}.pair span{font-size:13px;color:var(--muted)}
+.scale{position:relative;height:49px;display:flex;gap:2px;margin:22px 0 7px}
+.cell{flex:1;border-radius:3px;background:var(--fill);min-width:0;position:relative;overflow:hidden}
+.anomaly{position:absolute;inset-block:0;background:repeating-linear-gradient(-45deg,#f9ae56 0 4px,#ffdda8 4px 7px);min-width:2px}
+.repeat{background:repeating-linear-gradient(-45deg,#009285 0 4px,#64cfc3 4px 7px)}
+.ticks{display:flex;justify-content:space-between;font:11px var(--mono);color:var(--muted)}
+.clockNote,aside p,.intervals,.source,.notes p{font-size:13px;line-height:1.55;color:var(--muted)}.clockNote{margin:13px 0 19px}.clockNote b{color:var(--warm)}
+.intervals{padding-top:14px;border-top:1px solid var(--line)}
+.intervals code{display:block;padding-top:5px;overflow-wrap:anywhere;color:var(--ink);font:12px/1.5 var(--mono)}
+aside h3{margin:10px 0 15px;font-size:19px}
+aside .pair{padding:11px 0;border-top:1px solid var(--line);align-items:baseline}aside strong{font:600 17px var(--mono)}
+aside p{margin-top:9px}
+.presets{border-top:1px solid var(--line);padding:14px 26px}.presets>span{margin-right:4px}
+#examples{gap:6px}#examples button{height:31px;font-size:13px;border-radius:18px}
+#examples [aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:var(--sky)}
+#browse,#methods{margin:24px 0;scroll-margin-top:10px}.sectionTitle{padding:23px 26px}
+#stats{display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:22px}
+#stats div{padding:0 26px;border-right:1px solid var(--line)}
+#stats div:last-child{border:0}
+#stats strong{display:block;font-size:26px;font-weight:600;letter-spacing:-1px}
+#stats span,.pager span,footer{color:var(--muted);font-size:13px}
+.filters{grid-template-columns:1fr .75fr 1.5fr;border-top:1px solid var(--line);padding-block:16px}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font:13px var(--mono);white-space:nowrap;text-align:right}
+td,th{padding:13px 20px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left;padding-left:26px}
+th{font:500 13px Arial,sans-serif;color:var(--muted)}.link{border:none;height:auto;font:inherit;color:var(--accent);padding:0;background:none}
+.pager{padding:14px 26px}.pager button{font-size:13px;height:33px}
+#methods{padding:18px 0}.notes{display:grid;grid-template-columns:1fr 1fr;gap:22px 36px;margin:23px 0}.notes h3{margin-bottom:7px}
+footer{border-top:1px solid var(--line);padding:19px 0 36px}
+@media(max-width:810px){#day{grid-template-columns:1fr}aside{border:0;border-top:1px solid var(--line)}#controls{grid-template-columns:1fr 1fr}.lead{padding:24px 0 20px}.stamp{display:none}.view,aside,#controls,.sectionTitle,.filters,.presets,.pager{padding:18px}#stats div{padding:0 16px}}
+@media(max-width:590px){.wrap{width:94%}.top{min-height:55px}.logo{font-size:16px;gap:6px}.logo svg{width:28px}nav{gap:10px}nav a:first-child{display:none}#controls{grid-template-columns:minmax(0,1fr) 92px;gap:10px}#controls label:first-child{grid-column:1/-1}#save{grid-column:1/-1;height:34px}.filters{grid-template-columns:1fr 1fr}.filters label:last-child{grid-column:1/-1}
+#stats{grid-template-columns:1fr 1fr;gap:12px 0}#stats div:nth-child(2){border:0}#stats strong{font-size:22px}.notes{grid-template-columns:1fr}.lead p{font-size:14px}.scale{height:40px}.ticks{font-size:10px}.intervals code{font-size:11px}.sectionTitle h2{font-size:22px}#examples button{font-size:12px;padding:0 9px}input,select{width:100%}#controls .step button{width:40px}.view .pair{gap:2px}.presets>span{display:none}}
+
+
+.sim{background:var(--wash);border-radius:9px;padding:12px 16px;margin-top:18px}
+.sim label{flex-direction:row;justify-content:space-between;align-items:baseline;flex-wrap:wrap;font-weight:600;color:var(--ink)}
+.sim input{padding:0;width:100%;height:20px;margin:8px 0;accent-color:var(--accent)}
+.sim output{font:12px var(--mono);color:var(--accent)}
+.sim p{font-size:12px}
+#effect{border-left:2px solid var(--accent);padding-left:10px;margin-top:15px}
+@media(max-width:590px){.methodLink{display:none}}
+@media(max-width:510px){.top{padding:9px 0;gap:6px}nav{gap:12px}}
+.home{padding-bottom:4px}.intro,.endnote{display:grid;grid-template-columns:1fr 1.13fr;gap:5%;align-items:center;margin:52px 0 40px}
+.eyeline,.dialtop,#place,.idtag{font:650 11px/1.6 var(--mono);letter-spacing:1.35px;color:var(--accent)}
+.eyeline span{width:7px;height:7px;border-radius:8px;background:var(--accent);display:inline-block;vertical-align:1px;margin-right:6px}
+.copy h1{font-size:clamp(50px,5.25vw,76px);letter-spacing:-.061em;line-height:1.005;margin:15px 0 18px}
+.copy p{font-size:17px;line-height:1.62;color:var(--muted);max-width:455px}
+.actions{display:flex;gap:21px;align-items:center;margin-top:25px;flex-wrap:wrap;font-size:14px;font-weight:600}
+a.primary{background:var(--accent);display:inline-block;padding:12px 18px;border-radius:9px;color:white;font-size:14px;font-weight:600}a.primary:hover{filter:brightness(.9);text-decoration:none}
+section.dial{color:#e6e8eb;background:#14171d;border:1px solid #ffffff14;border-radius:10px;box-shadow:none;padding:22px 24px;margin:0}
+.dialtop{display:flex;align-items:center;justify-content:space-between;color:#8b919a;border-bottom:1px solid #ffffff1a;padding-bottom:15px}
+.dialtop select{background:#1b1f27;color:white;border:1px solid #ffffff38;font-size:13px;height:35px;max-width:65%}
+.profile{display:grid;grid-template-columns:1.23fr 1fr;gap:5%;align-items:center;padding:16px 0 1px}
+#ring{width:100%;display:block}#place{color:#8b919a;font-size:11px;overflow-wrap:anywhere;letter-spacing:.45px}#span{font-size:clamp(25px,2.8vw,37px);letter-spacing:-.05em;line-height:1.15;margin:8px 0}
+#when{font:13px var(--mono);color:#8b919a}
+#reason{font-size:14px;color:#c9ccd2;line-height:1.45;margin:16px 0}
+#detailLink{color:#7d93f0;font-size:14px;font-weight:600}
+.counts{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);padding:21px 0}
+.counts div{padding-left:14%;border-left:1px solid var(--line);color:var(--muted);font-size:14px}
+.counts div:first-child{padding-left:0;border:0}
+.counts strong{display:block;font-size:29px;font-weight:640;letter-spacing:-1px;color:var(--ink)}
+.library,.filters,.cardtop{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.library{margin-top:42px}#find{width:255px}
+.filters{justify-content:flex-start;gap:7px;margin:18px 0}
+.filters button{font-size:13px;height:34px;border-radius:30px}
+.filters [aria-pressed=true]{color:var(--paper);background:var(--ink)}
+.studygrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.studygrid article,.endnote,.resource{border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:23px}
+.studygrid article{display:flex;flex-direction:column}.studygrid [hidden]{display:none}
+.cardtop{color:var(--muted);font:12px var(--mono)}
+.studygrid h3{font-size:21px;margin:22px 0 8px}
+.studygrid h3 a{color:var(--ink)}.studygrid article:hover{border-color:var(--fill)}
+.studygrid p,.endnote p,.resource p{color:var(--muted);line-height:1.6;font-size:14px;margin:0 0 20px}
+.studygrid .links{margin-top:auto;border-top:1px solid var(--line);padding-top:13px;display:flex;justify-content:space-between;font-size:14px}
+.endnote{margin:32px 0;gap:24px}.endnote h2{font-size:22px;margin-bottom:10px}
+.resource{margin:15px 0}.resource h2{font-size:21px;margin:6px 0 10px}.resource a{overflow-wrap:anywhere}
+.docs{display:flex;gap:12px;flex-wrap:wrap}.docs a{font-size:13px;border:1px solid var(--line);border-radius:7px;padding:7px 11px}.resource summary{cursor:pointer;color:var(--accent)}
+@media(max-width:930px){.intro{grid-template-columns:1fr 1.1fr;gap:3%}section.dial{padding:18px}.studygrid{grid-template-columns:repeat(2,1fr)}.profile{grid-template-columns:1fr 1fr}#reason{font-size:13px}}
+@media(max-width:760px){.intro,.endnote{grid-template-columns:1fr;gap:26px;margin:30px 0}.counts{grid-template-columns:1fr 1fr;gap:18px 0}.counts div:nth-child(3){border-left:0;padding:0}.counts strong{font-size:24px}.counts div{font-size:13px}.profile{grid-template-columns:1.1fr 1fr}.copy p{max-width:none}.copy h1{font-size:52px}}
+@media(max-width:560px){.studygrid{grid-template-columns:1fr}.library{margin-top:30px}.library label,#find{width:100%}.actions{gap:13px}.filters button{font-size:12px;padding:0 8px}.intro{margin-top:24px}.copy h1{font-size:45px}.copy p{font-size:15px}.dialtop{font-size:10px;letter-spacing:.8px}section.dial{padding:15px 13px}.dialtop select{font-size:12px;padding:0 5px}.profile{gap:3%}#span{font-size:23px}#place{font-size:10px}#reason{font-size:12px;margin:8px 0}.resource{padding:17px}.actions .primary{padding:11px}.counts div{padding-left:10%}}
+
+[data-theme=dark] a.primary{color:#0b0d10}
+.sr,.skip:not(:focus){width:1px;height:1px;position:absolute;overflow:hidden;clip-path:inset(50%)}
+.skip:focus{position:absolute;top:6px;background:var(--paper);padding:6px;z-index:100}
+header .top{min-height:70px;flex-wrap:nowrap;gap:6px}header nav{gap:23px;flex-wrap:nowrap}
+header .logo{white-space:nowrap}header nav a{font-weight:550}
+header nav a[aria-current=page]{color:var(--accent)}
+#switcher{position:relative}#switcher summary{font-size:14px;font-weight:600;list-style:none;cursor:pointer;white-space:nowrap}
+#switcher summary::-webkit-details-marker{display:none}
+#switcher>div{position:absolute;z-index:80;top:36px;right:-36px;background:var(--paper);padding:10px;width:min(304px,91vw);border:1px solid var(--line);border-radius:13px;box-shadow:0 16px 50px #091d4130;max-height:75vh;overflow:auto}
+#switcher>div a{display:block;padding:8px 10px;border-radius:7px}
+#switcher>div a:hover,#switcher>div a[aria-current]{background:var(--wash);text-decoration:none}
+#switcher small{color:var(--sub);font:12px var(--mono);margin-right:12px}
+header #theme{width:34px;height:34px;padding:0;font-size:19px;display:grid;place-items:center}
+header summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:860px){header nav>a.secondary{display:none}}
+@media(max-width:620px){header nav>a{display:none}header nav{gap:13px}header .logo{font-size:15px;gap:6px}header .logo svg{width:27px}#switcher summary{font-size:13px}header .top{min-height:58px}header #theme{height:30px;width:30px}}
+@media print{header nav,button,.filters,.library input,.skip{display:none!important}body{background:white;color:black}.wrap{width:100%}.scroll{overflow:visible}table{font-size:10px}.studygrid article{break-inside:avoid}}
+/* korayoner.dev family layer: Inter and JetBrains Mono from the package, neutral
+   surfaces, indigo for links and the first series, amber for the second. */
+@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(fonts/inter-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"JetBrains Mono";font-weight:100 800;font-display:swap;src:url(fonts/jetbrains-mono-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"JetBrains Mono";font-weight:100 800;font-display:swap;src:url(fonts/jetbrains-mono-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{color-scheme:light;--ink:#111318;--muted:#5e6470;--sub:#6b717c;--line:#e2e4e9;--base:#fff;--paper:#f7f8fa;--wash:#eef0f4;--accent:#2b47b5;--fill:#5a70d0;--pale:#dde3f7;--warm:#9a5c00;--teal:#18764e;--sky:#e9ecf7;--mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+[data-theme=dark]{color-scheme:dark;--ink:#e6e8eb;--muted:#8b919a;--sub:#80868f;--line:#262a32;--base:#0b0d10;--paper:#14171d;--wash:#1b1f27;--accent:#7d93f0;--fill:#7d93f0;--pale:#242d50;--warm:#c88626;--teal:#3fa27a;--sky:#1c2238}
+body{font:14px/1.55 var(--sans);font-variant-numeric:tabular-nums}
+button,input,select,th{font-family:var(--sans)}
+h1{font-size:clamp(26px,4vw,38px);letter-spacing:-.04em;line-height:1.16}
+#inspect,#browse{border-radius:10px;box-shadow:none}
+#save{background:var(--accent);border-color:var(--accent)}
+[data-theme=dark] #save{color:#0b0d10}
+header{background:var(--base)}
+header .wrap.top{width:auto;margin:0;padding:0 20px;min-height:56px;height:56px;gap:18px}
+header .logo{gap:9px;font-size:15px;font-weight:650;letter-spacing:-.02em;min-width:0}
+header .logo svg{width:24px;height:24px;flex:none;border-radius:6px}
+header .logo small{font-weight:400;font-size:12.5px;color:var(--muted);letter-spacing:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header nav{gap:18px}
+header nav>a,#switcher summary{font-size:13px;font-weight:500;color:var(--muted);padding:7px 0 9px}
+header nav>a:hover,#switcher summary:hover{color:var(--ink);text-decoration:none}
+header nav>a[aria-current=page]{color:var(--ink);box-shadow:inset 0 -2px var(--accent)}
+header #theme{width:32px;height:32px;font-size:16px;border-radius:7px}
+#switcher>div{border-radius:10px;box-shadow:0 12px 32px #0000002e}
+footer.kd-foot{border-top:1px solid var(--line);padding:18px 0 26px;margin-top:36px;font-size:12.5px;color:var(--muted);gap:8px 18px;justify-content:flex-start}
+footer.kd-foot a{color:var(--muted)}footer.kd-foot a:hover{color:var(--ink)}
+footer.kd-foot .kd-by a{color:var(--ink)}footer.kd-foot .top-link{margin-left:auto}
+@media(max-width:720px){header .logo small{display:none}}
+@media(max-width:620px){header .wrap.top{padding:0 12px;height:52px;min-height:52px}footer.kd-foot .top-link{margin-left:0}}
+/* Links inside running text carry an underline, not colour alone (WCAG 1.4.1). */
+p a,li a,td a,dd a,.source a,.legend a,blockquote a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
+p a:hover,li a:hover,td a:hover,dd a:hover,.source a:hover{text-decoration-color:currentColor}
+.scroll:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style></head>
+<body><a class="skip" href="#start">Skip to content</a><header><div class="wrap top"><a class="logo" href="index.html"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#14171d"/><circle cx="16" cy="16" r="9" fill="none" stroke="#8b919a" stroke-width="2.4" stroke-dasharray="49.5 7.05" transform="rotate(-90 16 16)"/><path d="M16 10v6l4.5 3" fill="none" stroke="#7d93f0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12.6" cy="7.7" r="2" fill="#c88626"/></svg><span>Civil Day Atlas</span><small>how long a local day lasts</small></a>
+<nav aria-label="Main"><a class="secondary" href="index.html">Overview</a><a class="" href="Explore.html">Day explorer</a><a class="secondary" href="Revisions.html">Revisions</a><a class="" href="Resources.html" aria-current="page">Data &amp; methods</a><a class="secondary" href="https://oss.korayoner.dev/">All projects</a><details id="switcher"><summary>Studies ⌄</summary><div><a class="" href="index.html">Overview</a><a class="" href="Explore.html"><small>01</small>Day explorer</a><a class="" href="Revisions.html"><small>02</small>Rule revisions</a><a class="" href="Lab.html"><small>03</small>Sampling lab</a><a class="" href="Weather.html"><small>04</small>Temperature records</a><a class="" href="Coverage.html"><small>05</small>Coverage and precision</a><a class="" href="Archive.html"><small>06</small>Historical archive</a><a class="" href="Measures.html"><small>07</small>Physical measurements</a><a class="" href="Inference.html"><small>08</small>Sampling and inference</a><a class="" href="Benchmarks.html"><small>09</small>Replication benchmarks</a><a class="" href="Resources.html" aria-current="page">Data &amp; methods</a></div></details><button id="theme" aria-label="Switch theme">◐</button></nav></div></header><main class="wrap" id="start"><div class="lead"><div><div class="eyeline">CIVIL DAY ATLAS / 1.2.0</div><h1>Data and methods</h1><p>Download the data behind each study or read the research notes offline.</p></div></div><div class="docs"><a href="notes/REPRODUCE.html">Reproduction guide</a><a href="notes/RIGHTS.html">Rights and attribution</a><a href="../CITATION.cff">Citation</a><a href="../SHA256SUMS">SHA-256</a></div><section class="resource" id="study-1"><span class="idtag">STUDY 01</span><h2>Day explorer</h2><p>Inspect the length of a local day and find skipped or repeated hours.</p><div class="docs"><a href="Explore.html">Open study</a><a href="notes/STUDY.html">Research note</a><a href="notes/DATA.html">Methods</a><a href="atlas.sqlite">SQLite</a><a href="tables/exceptions.csv">CSV</a><a href="../replication/claims.sql">Queries</a></div></section><section class="resource" id="study-2"><span class="idtag">STUDY 02</span><h2>Rule revisions</h2><p>Follow changes to past dates across 33 editions of the IANA database.</p><div class="docs"><a href="Revisions.html">Open study</a><a href="notes/REVISIONS.html">Research note</a><a href="notes/HISTORY-DATA.html">Methods</a><a href="history/revisions.sqlite">SQLite</a><a href="history/steps.csv">CSV</a><a href="../replication/revisions.sql">Queries</a></div></section><section class="resource" id="study-3"><span class="idtag">STUDY 03</span><h2>Sampling lab</h2><p>Change the observation interval and see which readings stay in the day.</p><div class="docs"><a href="Lab.html">Open study</a><a href="notes/LAB.html">Research note</a><a href="notes/LAB-DATA.html">Methods</a><a href="lab/lab.sqlite">SQLite</a><a href="lab/summary.csv">CSV</a><a href="../replication/lab.sql">Queries</a></div></section><section class="resource" id="study-4"><span class="idtag">STUDY 04</span><h2>Temperature records</h2><p>Compare daily averages calculated from the same station readings.</p><div class="docs"><a href="Weather.html">Open study</a><a href="notes/WEATHER.html">Research note</a><a href="notes/WEATHER-DATA.html">Methods</a><a href="weather/weather.sqlite">SQLite</a><a href="weather/contrasts.csv">CSV</a><a href="../replication/weather.sql">Queries</a></div></section><section class="resource" id="study-5"><span class="idtag">STUDY 05</span><h2>Coverage and precision</h2><p>Test how missing readings, rounding and archive choice affect comparisons.</p><div class="docs"><a href="Coverage.html">Open study</a><a href="notes/COVERAGE.html">Research note</a><a href="notes/COVERAGE-DATA.html">Methods</a><a href="coverage/coverage.sqlite">SQLite</a><a href="coverage/panel.csv">CSV</a><a href="../replication/coverage.sql">Queries</a></div></section><section class="resource" id="study-6"><span class="idtag">STUDY 06</span><h2>Historical archive</h2><p>Trace 219 rule editions and examine when historical changes reverse.</p><div class="docs"><a href="Archive.html">Open study</a><a href="notes/DEPTH.html">Research note</a><a href="notes/DEPTH-DATA.html">Methods</a><a href="depth/depth.sqlite">SQLite</a><a href="depth/horizons.csv">CSV</a><a href="../replication/depth.sql">Queries</a></div></section><section class="resource" id="study-7"><span class="idtag">STUDY 07</span><h2>Physical measurements</h2><p>Compare rainfall, solar energy and pressure under different calendars.</p><div class="docs"><a href="Measures.html">Open study</a><a href="notes/PHYSICAL.html">Research note</a><a href="notes/PHYSICAL-DATA.html">Methods</a><a href="physical/physical.sqlite">SQLite</a><a href="physical/main.csv">CSV</a><a href="../replication/physical.sql">Queries</a></div></section><section class="resource" id="study-8"><span class="idtag">STUDY 08</span><h2>Sampling and inference</h2><p>Inspect probability weights and intervals for a sample of 117 zone-years.</p><div class="docs"><a href="Inference.html">Open study</a><a href="notes/INFERENCE.html">Research note</a><a href="notes/INFERENCE-DATA.html">Methods</a><a href="inference/inference.sqlite">SQLite</a><a href="inference/estimates.csv">CSV</a><a href="../replication/inference.sql">Queries</a><a href="inference/Tables.html">Research tables</a><a href="inference/Tables.tex">LaTeX</a></div></section><section class="resource" id="study-9"><span class="idtag">STUDY 09</span><h2>Replication benchmarks</h2><p>Check the original totals and compare 42 previously unused time zones.</p><div class="docs"><a href="Benchmarks.html">Open study</a><a href="notes/BENCHMARKS.html">Research note</a><a href="notes/BENCHMARK-DATA.html">Methods</a><a href="benchmark/benchmark.sqlite">SQLite</a><a href="benchmark/paired.csv">CSV</a><a href="../replication/benchmark.sql">Queries</a><a href="../benchmarks/protocol.md">Protocol</a><a href="../benchmarks/sources.json">Manifest</a><a href="benchmark/events.csv">Events</a></div></section><section class="resource" id="rights"><h2>Source credits and licensing</h2><p>Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a>, NASA Langley POWER and Meteostat and its providers. Separate terms apply to some source layers. Preserve notices when reusing files.</p><div class="docs"><a href="notes/RIGHTS.html">Full rights register</a><a href="../LICENSE">MIT licence</a><a href="../observations/NOTICE.md">Study 04 notice</a><a href="../coverage/NOTICE.md">Study 05 notice</a><a href="../depth/NOTICE.md">Study 06 notice</a><a href="../physical/NOTICE.md">Study 07 notice</a><a href="../inference/NOTICE.md">Study 08 notice</a><a href="../benchmarks/NOTICE.md">Study 09 notice</a></div></section></main><footer class="wrap kd-foot"><span class="kd-by">Built by <a href="https://korayoner.dev/koray-oner/">Koray Öner</a></span><span>Civil Day Atlas 1.2.0 · works offline</span><a href="Resources.html#rights">Rights and credits</a><a href="https://oss.korayoner.dev/">More projects</a><a class="top-link" href="#start">Back to top ↑</a></footer><script></script><script>(()=>{
+const menu=document.querySelector("#switcher"),root=document.documentElement,t=document.querySelector("#theme");
+function sync(){t.textContent=root.dataset.theme==="dark"?"☀":"◐";t.setAttribute("aria-label",root.dataset.theme==="dark"?"Use light theme":"Use dark theme")}
+let saved=null;try{saved=localStorage.getItem("cda-mode")}catch{}
+root.dataset.theme=saved==="dark"||saved==="light"?saved:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
+sync();
+t.onclick=()=>{root.dataset.theme=root.dataset.theme==="dark"?"light":"dark";sync();try{localStorage.setItem("cda-mode",root.dataset.theme)}catch{}};
+document.addEventListener("click",e=>{if(!menu.contains(e.target))menu.open=false});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&menu.open){menu.open=false;menu.querySelector("summary").focus()}});
+const q=new URLSearchParams(location.search),z=q.get("zone"),d=q.get("date");
+if(location.pathname.endsWith("Explore.html")&&z&&d&&typeof inspect==="function"&&Object.hasOwn(atlas,z)&&/^\d{4}-\d\d-\d\d$/.test(d)&&d>=start&&d<=end&&Number.isFinite(Date.parse(d))&&new Date(d).toISOString().slice(0,10)===d)inspect(z,d);
+})();
+</script></body></html>
+<!--MIT License
+
+Copyright (c) 2026 Koray Öner
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+Unless specified below, all files in the tz code and data (including
+this LICENSE file) are in the public domain.
+
+If the files date.c, newstrftime.3, and strftime.c are present, they
+contain material derived from BSD and use the BSD 3-clause license.
+-->

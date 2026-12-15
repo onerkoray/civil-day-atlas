@@ -1,0 +1,1 @@
+PASS 110,670 paired trials, 396,000 profile-origin combinations, 40 exact summaries, four bounds and CSV/SQLite agreement

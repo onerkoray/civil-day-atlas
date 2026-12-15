@@ -1,0 +1,893 @@
+{
+  "2020a": {
+    "members": {
+      "africa": "154a1c246b0ce46a7759bf54616acfa6e7ac429ede7b751dc5bc385f1c25b191",
+      "antarctica": "6505ed57ba309242230a82e800ad50937cb7eba8252c85ae1d13ea5a9a5697ba",
+      "asia": "6525a2749378cd38b9a28fba0119c96944279978e2bccb01a0f0529f4a3fc8de",
+      "australasia": "8c20876ef867c4d2d166fb22179dec7f21af796423be24ffa33ea139cb75e85f",
+      "europe": "1303004c06ce680ee41e14a79efdcd7e038220547776dade52ac41c3414de994",
+      "northamerica": "774a751cac43e7a4929b8792a2bceceb73fa9f1dac82bf18e1f5830ebdbd3f9b",
+      "southamerica": "39ebf6edabc03bd0ff6b4eb0b21c271e41697be0e016169f49a0f7fdb3512554",
+      "etcetera": "65d6a08d408f6d8f1b6f424f5f3a615cad3f27d15ad6914f26702fd173324bb0",
+      "backward": "f657f42972c3d48883b74b490c0c1b60f87a649b8d9917c360a02822b02e6af7",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "6e08fdc885ef7f267d08f3d04fb645a4f81c8d7068b9a71344821eecac63ff08",
+      "zone1970.tab": "d23af26ce4fe8b8c7bda465910956a850ddede07c5466d1b746cdcc5249466db"
+    },
+    "rules": {
+      "africa": "c98f4428babdf6fb51d1d476889a37e3a575e37b5d0018978a13a497cbb086a4",
+      "antarctica": "0c026a0fdac73ee704fcfa1fc65527e31a9ebe2c383a9771710358561699af65",
+      "asia": "b13d45e9f24b8f930053fc03441ee34d43d819bc42fb211db9b103ef6d121369",
+      "australasia": "c9067dfc2b561cfd11b01ee75517b5112f5bdc52aae9cac71153f4f19469e6be",
+      "europe": "3c02bdd1d737d8cda873d7f27e62689702bcc1417944acfc6e62ec7d6e434e6e",
+      "northamerica": "b27186a639a6d426908e4f26ee17223199efaac2b6a17caf77006743d089a1a6",
+      "southamerica": "5e47e87886c71b390dbfff8a3a7dca388354188aef873c9e35f3ee934c49ee27",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "b25ff9003260e6ee2eb3ed3f8844fa033d86b7faea77e7b52c903cd57e7a0e40"
+    }
+  },
+  "2020b": {
+    "members": {
+      "africa": "cd75cedf838176039112749b8aaa6c8113093ec86cb71ce73c324e0732d70ccb",
+      "antarctica": "3146acc77fc0dcad23591c8b7cd708d71e21e13fd1e8db880b761e708720066d",
+      "asia": "70fa0117e4d189b28c968768d1ed6559fd919f6d3e677c9e7e0b6481a74fc20a",
+      "australasia": "1d99157c42bd965e95cec014c35d9153f5cec364dd1bc23e16855e083192af2a",
+      "europe": "597bb4ba29b6fb0ca09af9d44fd20f45427f82c4a59a7ab58b0e3a29434d7944",
+      "northamerica": "5de524c51ef99310d75454d5d00b863a2a3c082e1da15d3c3bf889b397f30e3c",
+      "southamerica": "a3ac8a2d2cc9dbf417c8ee84ee381dd564d6f60d743ffd230c000da0112ed450",
+      "etcetera": "65d6a08d408f6d8f1b6f424f5f3a615cad3f27d15ad6914f26702fd173324bb0",
+      "backward": "f657f42972c3d48883b74b490c0c1b60f87a649b8d9917c360a02822b02e6af7",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "fedb6437e5adcad5f0ce0260dde52cb1863c31caa16688d6ff172c58df2dc2e7",
+      "zone1970.tab": "d23af26ce4fe8b8c7bda465910956a850ddede07c5466d1b746cdcc5249466db"
+    },
+    "rules": {
+      "africa": "2bf84bb417a9aa1601c160580f03fe6cd617535be20d6042ff2d0f3644d1648a",
+      "antarctica": "9df3ec9aa53391cb121a7768a34d7b2fc0ad378a1f58e607fac6977c1f76dbbe",
+      "asia": "b13d45e9f24b8f930053fc03441ee34d43d819bc42fb211db9b103ef6d121369",
+      "australasia": "d7c54340b9c6a3764ba0cdb4e16a5aa0d798aff2f202e0e398967fe4a1dbef92",
+      "europe": "1864336033d4e4588d037b8200b05f04d9275d8dc2748b2a55a81803b61b978d",
+      "northamerica": "b4bb970ca55780a6a8a279d6992985b0cf8ba46fc7a9637a91eacaf3e4390e22",
+      "southamerica": "5e47e87886c71b390dbfff8a3a7dca388354188aef873c9e35f3ee934c49ee27",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "b25ff9003260e6ee2eb3ed3f8844fa033d86b7faea77e7b52c903cd57e7a0e40"
+    }
+  },
+  "2020c": {
+    "members": {
+      "africa": "cd75cedf838176039112749b8aaa6c8113093ec86cb71ce73c324e0732d70ccb",
+      "antarctica": "3146acc77fc0dcad23591c8b7cd708d71e21e13fd1e8db880b761e708720066d",
+      "asia": "70fa0117e4d189b28c968768d1ed6559fd919f6d3e677c9e7e0b6481a74fc20a",
+      "australasia": "7f7d09afc351a80f88f404e4a711ddbfc3fcc3debc84dc4a914ef405346296a5",
+      "europe": "3170503afa0955090d275e92444d6d66b933d48bac53017bb2804043c32c1448",
+      "northamerica": "5de524c51ef99310d75454d5d00b863a2a3c082e1da15d3c3bf889b397f30e3c",
+      "southamerica": "a3ac8a2d2cc9dbf417c8ee84ee381dd564d6f60d743ffd230c000da0112ed450",
+      "etcetera": "65d6a08d408f6d8f1b6f424f5f3a615cad3f27d15ad6914f26702fd173324bb0",
+      "backward": "f657f42972c3d48883b74b490c0c1b60f87a649b8d9917c360a02822b02e6af7",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "9f13d1026d7edb26f0b6035a1d1de249b989f8e0084dc5a2de57dd02a783f33e",
+      "zone1970.tab": "d23af26ce4fe8b8c7bda465910956a850ddede07c5466d1b746cdcc5249466db"
+    },
+    "rules": {
+      "africa": "2bf84bb417a9aa1601c160580f03fe6cd617535be20d6042ff2d0f3644d1648a",
+      "antarctica": "9df3ec9aa53391cb121a7768a34d7b2fc0ad378a1f58e607fac6977c1f76dbbe",
+      "asia": "b13d45e9f24b8f930053fc03441ee34d43d819bc42fb211db9b103ef6d121369",
+      "australasia": "cc085b4c496ac028ed007bfae6f6187de5b833475ef431162f454c1ad0a3beae",
+      "europe": "1864336033d4e4588d037b8200b05f04d9275d8dc2748b2a55a81803b61b978d",
+      "northamerica": "b4bb970ca55780a6a8a279d6992985b0cf8ba46fc7a9637a91eacaf3e4390e22",
+      "southamerica": "5e47e87886c71b390dbfff8a3a7dca388354188aef873c9e35f3ee934c49ee27",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "b25ff9003260e6ee2eb3ed3f8844fa033d86b7faea77e7b52c903cd57e7a0e40"
+    }
+  },
+  "2020d": {
+    "members": {
+      "africa": "cd75cedf838176039112749b8aaa6c8113093ec86cb71ce73c324e0732d70ccb",
+      "antarctica": "3146acc77fc0dcad23591c8b7cd708d71e21e13fd1e8db880b761e708720066d",
+      "asia": "2e207cb7ab42e74e0f48df9121dc8ccf13cda74cdd01f08d3404bd7f4744872b",
+      "australasia": "7f7d09afc351a80f88f404e4a711ddbfc3fcc3debc84dc4a914ef405346296a5",
+      "europe": "d0bb0cafce48e09995666f4fd9e8e0ec39989c3d8a964758b59dcf8b5de83b57",
+      "northamerica": "5de524c51ef99310d75454d5d00b863a2a3c082e1da15d3c3bf889b397f30e3c",
+      "southamerica": "a3ac8a2d2cc9dbf417c8ee84ee381dd564d6f60d743ffd230c000da0112ed450",
+      "etcetera": "65d6a08d408f6d8f1b6f424f5f3a615cad3f27d15ad6914f26702fd173324bb0",
+      "backward": "f657f42972c3d48883b74b490c0c1b60f87a649b8d9917c360a02822b02e6af7",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "2a2e6ca40ced719d6ff89815a15d453571640ba439e488a55e18fc53c91ae2a8",
+      "zone1970.tab": "d23af26ce4fe8b8c7bda465910956a850ddede07c5466d1b746cdcc5249466db"
+    },
+    "rules": {
+      "africa": "2bf84bb417a9aa1601c160580f03fe6cd617535be20d6042ff2d0f3644d1648a",
+      "antarctica": "9df3ec9aa53391cb121a7768a34d7b2fc0ad378a1f58e607fac6977c1f76dbbe",
+      "asia": "19a742467b777f6eca091adc81d0a4dcec48b09bd12e503ac9180ac53865e363",
+      "australasia": "cc085b4c496ac028ed007bfae6f6187de5b833475ef431162f454c1ad0a3beae",
+      "europe": "1864336033d4e4588d037b8200b05f04d9275d8dc2748b2a55a81803b61b978d",
+      "northamerica": "b4bb970ca55780a6a8a279d6992985b0cf8ba46fc7a9637a91eacaf3e4390e22",
+      "southamerica": "5e47e87886c71b390dbfff8a3a7dca388354188aef873c9e35f3ee934c49ee27",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "b25ff9003260e6ee2eb3ed3f8844fa033d86b7faea77e7b52c903cd57e7a0e40"
+    }
+  },
+  "2020e": {
+    "members": {
+      "africa": "33338314275d1f72c5e07c6577c903f6d0b5d38111302f7f1f3afb01aa88c146",
+      "antarctica": "3146acc77fc0dcad23591c8b7cd708d71e21e13fd1e8db880b761e708720066d",
+      "asia": "a82683f443abe891767f13d7eb0886221355735fdd7b6819abf4d6fbc74a5310",
+      "australasia": "0effe1af470e386e2dcae7adccdcd2a9bb36e3a3547975df8c6754ef54d4be48",
+      "europe": "82727294412923c084858063067927ea52f47bbfd18204bdc9048587b83edea1",
+      "northamerica": "a26a25dce0c0a6b13f8e16c18118c3ff466dd1adb58a679d495e40e537720c20",
+      "southamerica": "a3ac8a2d2cc9dbf417c8ee84ee381dd564d6f60d743ffd230c000da0112ed450",
+      "etcetera": "e3a117b3e8f9d70012ce4782681836c018055f1fd0ab7b3246ecdd49c7707105",
+      "backward": "ea92224455b9ab19a12e8b98c119acf2a3e7105803b4fb89edc969e9dd5c8394",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "ad842c57013f6bb14a8f7c221bd1c9921473323063893c7f3eefb2abf7b574a4",
+      "zone1970.tab": "1019220a999e8a8ef71105c297b4fd9461414f5f4d27058fc3cb6a9027344112"
+    },
+    "rules": {
+      "africa": "00ef3859b7503e5cd694af6677353e2948f13df23155a1068ebc6841e938654c",
+      "antarctica": "9df3ec9aa53391cb121a7768a34d7b2fc0ad378a1f58e607fac6977c1f76dbbe",
+      "asia": "414fa99e6e907e7958e82d468942ea94a1fe7b4e884b89523d7fde4e089de4f0",
+      "australasia": "99bb84e807d974e7b8eec37458432204048fccdc5e0118add70ff5ba1f5f0653",
+      "europe": "d9c534b4b80621eec646318845e888b49ec02a1a7e959172138ec45233941feb",
+      "northamerica": "b2d1991e1b67fa899cebd4c2a7a2fe86699b28de4e4cc1ac3c428d887e265ab2",
+      "southamerica": "5e47e87886c71b390dbfff8a3a7dca388354188aef873c9e35f3ee934c49ee27",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "e74795565b87a6e6ca1e16f528270fd7b92b3e61547c388388c725329476cf37"
+    }
+  },
+  "2020f": {
+    "members": {
+      "africa": "33338314275d1f72c5e07c6577c903f6d0b5d38111302f7f1f3afb01aa88c146",
+      "antarctica": "3146acc77fc0dcad23591c8b7cd708d71e21e13fd1e8db880b761e708720066d",
+      "asia": "a82683f443abe891767f13d7eb0886221355735fdd7b6819abf4d6fbc74a5310",
+      "australasia": "0effe1af470e386e2dcae7adccdcd2a9bb36e3a3547975df8c6754ef54d4be48",
+      "europe": "82727294412923c084858063067927ea52f47bbfd18204bdc9048587b83edea1",
+      "northamerica": "a26a25dce0c0a6b13f8e16c18118c3ff466dd1adb58a679d495e40e537720c20",
+      "southamerica": "a3ac8a2d2cc9dbf417c8ee84ee381dd564d6f60d743ffd230c000da0112ed450",
+      "etcetera": "e3a117b3e8f9d70012ce4782681836c018055f1fd0ab7b3246ecdd49c7707105",
+      "backward": "ea92224455b9ab19a12e8b98c119acf2a3e7105803b4fb89edc969e9dd5c8394",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "32d882ebd30d61f76e69bf3b2b89fa391b4a16150cbd0c743ea408ad4e8e224b",
+      "zone1970.tab": "1019220a999e8a8ef71105c297b4fd9461414f5f4d27058fc3cb6a9027344112"
+    },
+    "rules": {
+      "africa": "00ef3859b7503e5cd694af6677353e2948f13df23155a1068ebc6841e938654c",
+      "antarctica": "9df3ec9aa53391cb121a7768a34d7b2fc0ad378a1f58e607fac6977c1f76dbbe",
+      "asia": "414fa99e6e907e7958e82d468942ea94a1fe7b4e884b89523d7fde4e089de4f0",
+      "australasia": "99bb84e807d974e7b8eec37458432204048fccdc5e0118add70ff5ba1f5f0653",
+      "europe": "d9c534b4b80621eec646318845e888b49ec02a1a7e959172138ec45233941feb",
+      "northamerica": "b2d1991e1b67fa899cebd4c2a7a2fe86699b28de4e4cc1ac3c428d887e265ab2",
+      "southamerica": "5e47e87886c71b390dbfff8a3a7dca388354188aef873c9e35f3ee934c49ee27",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "e74795565b87a6e6ca1e16f528270fd7b92b3e61547c388388c725329476cf37"
+    }
+  },
+  "2021a": {
+    "members": {
+      "africa": "c4125acf3343b03435b184cb30fa1957789a0693570efda4ef76fba90734259c",
+      "antarctica": "3146acc77fc0dcad23591c8b7cd708d71e21e13fd1e8db880b761e708720066d",
+      "asia": "a82683f443abe891767f13d7eb0886221355735fdd7b6819abf4d6fbc74a5310",
+      "australasia": "0effe1af470e386e2dcae7adccdcd2a9bb36e3a3547975df8c6754ef54d4be48",
+      "europe": "82727294412923c084858063067927ea52f47bbfd18204bdc9048587b83edea1",
+      "northamerica": "a26a25dce0c0a6b13f8e16c18118c3ff466dd1adb58a679d495e40e537720c20",
+      "southamerica": "a3ac8a2d2cc9dbf417c8ee84ee381dd564d6f60d743ffd230c000da0112ed450",
+      "etcetera": "e3a117b3e8f9d70012ce4782681836c018055f1fd0ab7b3246ecdd49c7707105",
+      "backward": "ea92224455b9ab19a12e8b98c119acf2a3e7105803b4fb89edc969e9dd5c8394",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "1fe923264fcf3fa9caa0e8419e6008b90c8cc73c1996535322d3d5eb8ebd30e3",
+      "zone1970.tab": "1019220a999e8a8ef71105c297b4fd9461414f5f4d27058fc3cb6a9027344112"
+    },
+    "rules": {
+      "africa": "d05580f518ddb14d295d556ea5e3bdaea5c890cdf3ab294fa5e46b1c278f902a",
+      "antarctica": "9df3ec9aa53391cb121a7768a34d7b2fc0ad378a1f58e607fac6977c1f76dbbe",
+      "asia": "414fa99e6e907e7958e82d468942ea94a1fe7b4e884b89523d7fde4e089de4f0",
+      "australasia": "99bb84e807d974e7b8eec37458432204048fccdc5e0118add70ff5ba1f5f0653",
+      "europe": "d9c534b4b80621eec646318845e888b49ec02a1a7e959172138ec45233941feb",
+      "northamerica": "b2d1991e1b67fa899cebd4c2a7a2fe86699b28de4e4cc1ac3c428d887e265ab2",
+      "southamerica": "5e47e87886c71b390dbfff8a3a7dca388354188aef873c9e35f3ee934c49ee27",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "e74795565b87a6e6ca1e16f528270fd7b92b3e61547c388388c725329476cf37"
+    }
+  },
+  "2021b": {
+    "members": {
+      "africa": "e747ea75c35471ddef8111618242a92467de4985ec30d328102a7fc26b3fc3e7",
+      "antarctica": "176eea689b5857ff0bf056fec9e15c6d82789d4553d0a5d4f9b9b063cca9520b",
+      "asia": "012a1a02259061a9ac0a92ebfe97a5224b7f471f5fe8cd3e0381be21acee1bce",
+      "australasia": "1d37833bb050a1017e69689498936d25e878065e1ff1ef3a7a9193348bbd91d8",
+      "europe": "03421eb2e160ffb6cb056d6fa825cb271f315d8b92ea03c490aaf391c1b87b31",
+      "northamerica": "2eb97bcc89e6b4de1e7c0c76ffa15f05152903b14b7b9d6bc7f6c1dce5b4e637",
+      "southamerica": "e4b84a8f9e1fb06291a5e3a1e0c8fbe390c9091d747526b4dbf3a26bac2c26ec",
+      "etcetera": "e3a117b3e8f9d70012ce4782681836c018055f1fd0ab7b3246ecdd49c7707105",
+      "backward": "9ed72893f119e7b2cde9af479e7125bfc9d7a1e8596bc37847e5b2299c9d4f28",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "59defac251d9d0c5a25c7084cdaea25aa179460ee58e9ac1537c7eef8cdb19a4",
+      "zone1970.tab": "525991e907e3b2a7740e44f3404c425864de39f6ed3f4aee0417c8e3f30a2902"
+    },
+    "rules": {
+      "africa": "323ec2c0858aab0d6bd5f1e80e302a234dd4bd3baf3b0e29d4710d288c725fed",
+      "antarctica": "0baa06699cfedb15342cfdad867342c8de6e1f5e163e0059ae5e2257ff2bb73a",
+      "asia": "17bd9d7d1337918438bf59d08f4fdaed961f0b9fa57a27f29444a1d853363e52",
+      "australasia": "9f2459d4084890083665914a1e85ea71e0a79478ad40ee973b24d2843e6dcd1b",
+      "europe": "4c97a9f7bb2f3f462ae79a726589a8ea7d644f76df76b32511f3dd485c9b6ea0",
+      "northamerica": "196cda1348b4d44f8ce7b82c235ee2afea22a9edc3038a3b80956fc73f76203f",
+      "southamerica": "8078cd4f2f67e31e69a3ce32ce1c68a41a22ec2489e381f3fb5ce5663a8a60ab",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "a23a7908cb3f3aa94735494f6842378abb6099ee7883680a4a6e8b74304d140f"
+    }
+  },
+  "2021c": {
+    "members": {
+      "africa": "a6320358b715005cd99a1baf5a1bee45c012e87da0c315779d45f3b24ee792c2",
+      "antarctica": "176eea689b5857ff0bf056fec9e15c6d82789d4553d0a5d4f9b9b063cca9520b",
+      "asia": "ffa9752b2317f66526ee2d402a5fcccb3de3374be8ac527bf1c726490da1addd",
+      "australasia": "b3e5e1f04972eeaa025a101db9b65c2b983ae3d5cb817e9932dd50d8425970d3",
+      "europe": "5c91a203cf1e50823a3d835b292cb20fb4f7006663b5eb39861949e9973cf324",
+      "northamerica": "38c8614efe11f4976b021f652aa98d4dddacf8adb7b297fc1b60e0957fbb4c9a",
+      "southamerica": "cc31391497c3a77b95632c413e0fe24d0e6c6a808466983bbaf06db6f155a0a1",
+      "etcetera": "e3a117b3e8f9d70012ce4782681836c018055f1fd0ab7b3246ecdd49c7707105",
+      "backward": "4be6adfae2cf6bd6adad83b71b78f8bf4309030cb77973be14e4dd395cef92cc",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "915bb7a7f886b89934f44c881759dd794fb2328ba374194576184cd1375d1260",
+      "zone1970.tab": "525991e907e3b2a7740e44f3404c425864de39f6ed3f4aee0417c8e3f30a2902"
+    },
+    "rules": {
+      "africa": "0d54dbf7ddcb690d8a6d8ab5436ca003699443ad1ffc629f680b1400cd5aad10",
+      "antarctica": "0baa06699cfedb15342cfdad867342c8de6e1f5e163e0059ae5e2257ff2bb73a",
+      "asia": "32ddddd7f6213b5b94fe80541ce5bce29a24a0f7b6ef984457538edf226327ca",
+      "australasia": "c3fe2ec4db538647d108a53de916e450caf071d8d9dee6970026d3a4ba7d77ce",
+      "europe": "be073c58a75c6285a309b2ac7af5bb3cd676d788bd9775f6317bb2685d82b307",
+      "northamerica": "46f5f1cab6970e07dcd3df442bd08822b31156e053bc30c54c54e860df794db9",
+      "southamerica": "8078cd4f2f67e31e69a3ce32ce1c68a41a22ec2489e381f3fb5ce5663a8a60ab",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "c42c0642bed725498c69554bddc318039487d78a74c4f240547a70a6ce869f4c"
+    }
+  },
+  "2021d": {
+    "members": {
+      "africa": "a6320358b715005cd99a1baf5a1bee45c012e87da0c315779d45f3b24ee792c2",
+      "antarctica": "176eea689b5857ff0bf056fec9e15c6d82789d4553d0a5d4f9b9b063cca9520b",
+      "asia": "ffa9752b2317f66526ee2d402a5fcccb3de3374be8ac527bf1c726490da1addd",
+      "australasia": "8db1268dccb4ae4c44337b06001d5b6c999f9d9cc53b6f945410158104018d3f",
+      "europe": "80a19b21e8d111032d32100fd605065bf262b433244cf8d708639cccc3277dc0",
+      "northamerica": "d437af6e13a996b8b9cf12e8cd93d05c4222fb2485570daa97a8d89095e8d411",
+      "southamerica": "cc31391497c3a77b95632c413e0fe24d0e6c6a808466983bbaf06db6f155a0a1",
+      "etcetera": "e3a117b3e8f9d70012ce4782681836c018055f1fd0ab7b3246ecdd49c7707105",
+      "backward": "4be6adfae2cf6bd6adad83b71b78f8bf4309030cb77973be14e4dd395cef92cc",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "858930705ec7a1eda5079b3eacfe4e99fb4d4c50e1f3d82106729f1d798035b9",
+      "zone1970.tab": "525991e907e3b2a7740e44f3404c425864de39f6ed3f4aee0417c8e3f30a2902"
+    },
+    "rules": {
+      "africa": "0d54dbf7ddcb690d8a6d8ab5436ca003699443ad1ffc629f680b1400cd5aad10",
+      "antarctica": "0baa06699cfedb15342cfdad867342c8de6e1f5e163e0059ae5e2257ff2bb73a",
+      "asia": "32ddddd7f6213b5b94fe80541ce5bce29a24a0f7b6ef984457538edf226327ca",
+      "australasia": "56459ef9bb5d80d23a8476a10c54ddce68184144fd966f63e125ce88e1a820ea",
+      "europe": "be073c58a75c6285a309b2ac7af5bb3cd676d788bd9775f6317bb2685d82b307",
+      "northamerica": "46f5f1cab6970e07dcd3df442bd08822b31156e053bc30c54c54e860df794db9",
+      "southamerica": "8078cd4f2f67e31e69a3ce32ce1c68a41a22ec2489e381f3fb5ce5663a8a60ab",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "c42c0642bed725498c69554bddc318039487d78a74c4f240547a70a6ce869f4c"
+    }
+  },
+  "2021e": {
+    "members": {
+      "africa": "a6320358b715005cd99a1baf5a1bee45c012e87da0c315779d45f3b24ee792c2",
+      "antarctica": "176eea689b5857ff0bf056fec9e15c6d82789d4553d0a5d4f9b9b063cca9520b",
+      "asia": "e7aebcb06fa2e3f0a2f38812bb1d2644aa529c927c6588e6549aa7b071b93642",
+      "australasia": "8db1268dccb4ae4c44337b06001d5b6c999f9d9cc53b6f945410158104018d3f",
+      "europe": "80a19b21e8d111032d32100fd605065bf262b433244cf8d708639cccc3277dc0",
+      "northamerica": "d437af6e13a996b8b9cf12e8cd93d05c4222fb2485570daa97a8d89095e8d411",
+      "southamerica": "cc31391497c3a77b95632c413e0fe24d0e6c6a808466983bbaf06db6f155a0a1",
+      "etcetera": "e3a117b3e8f9d70012ce4782681836c018055f1fd0ab7b3246ecdd49c7707105",
+      "backward": "4be6adfae2cf6bd6adad83b71b78f8bf4309030cb77973be14e4dd395cef92cc",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "7d3e9e74b30fcc98e2e1c847f59d798dc0c7a6bd406ca8645cd6bc3ceffa89f2",
+      "zone1970.tab": "525991e907e3b2a7740e44f3404c425864de39f6ed3f4aee0417c8e3f30a2902"
+    },
+    "rules": {
+      "africa": "0d54dbf7ddcb690d8a6d8ab5436ca003699443ad1ffc629f680b1400cd5aad10",
+      "antarctica": "0baa06699cfedb15342cfdad867342c8de6e1f5e163e0059ae5e2257ff2bb73a",
+      "asia": "2ac81f07c371d5248b7bbab6b569e3f4d18181165897b12f1ac0162a2bd8cfcb",
+      "australasia": "56459ef9bb5d80d23a8476a10c54ddce68184144fd966f63e125ce88e1a820ea",
+      "europe": "be073c58a75c6285a309b2ac7af5bb3cd676d788bd9775f6317bb2685d82b307",
+      "northamerica": "46f5f1cab6970e07dcd3df442bd08822b31156e053bc30c54c54e860df794db9",
+      "southamerica": "8078cd4f2f67e31e69a3ce32ce1c68a41a22ec2489e381f3fb5ce5663a8a60ab",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "c42c0642bed725498c69554bddc318039487d78a74c4f240547a70a6ce869f4c"
+    }
+  },
+  "2022a": {
+    "members": {
+      "africa": "7caf4f410aa4871bfa687cad703b62e580f56f51d110126b287749342097a3d7",
+      "antarctica": "176eea689b5857ff0bf056fec9e15c6d82789d4553d0a5d4f9b9b063cca9520b",
+      "asia": "153e46c1e9206a3d4eef8c32e569f89eb4155c4ec0adc2da32751f53415dad37",
+      "australasia": "8db1268dccb4ae4c44337b06001d5b6c999f9d9cc53b6f945410158104018d3f",
+      "europe": "75618e9bf0a366709e0bddd4928d06fb11843c14179e62a9fae07b11d621e660",
+      "northamerica": "d437af6e13a996b8b9cf12e8cd93d05c4222fb2485570daa97a8d89095e8d411",
+      "southamerica": "345115ab6184c7b3e70e5153744c3a8695e51ccd52baecaae1b73a71fb918349",
+      "etcetera": "e3a117b3e8f9d70012ce4782681836c018055f1fd0ab7b3246ecdd49c7707105",
+      "backward": "4be6adfae2cf6bd6adad83b71b78f8bf4309030cb77973be14e4dd395cef92cc",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "cf3a0498e09639f18f5b923c2a33b64b6dd82c14149562fc43287ef75e59f40f",
+      "zone1970.tab": "525991e907e3b2a7740e44f3404c425864de39f6ed3f4aee0417c8e3f30a2902"
+    },
+    "rules": {
+      "africa": "0d54dbf7ddcb690d8a6d8ab5436ca003699443ad1ffc629f680b1400cd5aad10",
+      "antarctica": "0baa06699cfedb15342cfdad867342c8de6e1f5e163e0059ae5e2257ff2bb73a",
+      "asia": "a63197e2b32391f5cd41e8d2b68f7389f630abc63321afc6a72e81be6b8fb0dc",
+      "australasia": "56459ef9bb5d80d23a8476a10c54ddce68184144fd966f63e125ce88e1a820ea",
+      "europe": "0291777af74892dd45f166bfc77982f77fbe7a89cc52236c3afd72aa75f86502",
+      "northamerica": "46f5f1cab6970e07dcd3df442bd08822b31156e053bc30c54c54e860df794db9",
+      "southamerica": "df4c59ecb5b6b5501058b817745d5be2fcffd5fbe0647b44c1ec39effbc369eb",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "c42c0642bed725498c69554bddc318039487d78a74c4f240547a70a6ce869f4c"
+    }
+  },
+  "2022b": {
+    "members": {
+      "africa": "d907b9b1173f0bc8e0d5c63e9dd94e42ca913dd85033ac7229f71371ea56170d",
+      "antarctica": "a675d6e82ff5d086ad5544c126c25eb14755ccdc0145ff6dd192979d803d7535",
+      "asia": "9ef764566e804f0287a8818638e15ad8f90a681c14f96a88ed9650fe78a6a94b",
+      "australasia": "4d52e0f6eef55929b0339c2ac9d914085560d5efa99ad7e69e5e741837643f7a",
+      "europe": "c362c4bf11186cf3a1f5e0488e3f7c926cda1347deb548ed4c93175e818d39af",
+      "northamerica": "08ca8b45dcc2abe7383470ebaa372eb1b79e81fe7fd556e42f6e995967e289c6",
+      "southamerica": "fb69cbfa39e705e75fea059e7a5a7aa807894e7272347b26972bfdd8f7437097",
+      "etcetera": "4212f561fac0103952a7b69e862ace977574ade85e7a81e2f84892a711688a12",
+      "backward": "72843362b5db72068fb55262c13921e317c565c76164dd8a0bb074a1050b1780",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "ec7328c118111127f0cb5f91aaa3302e16f775d8f2993ae9ad3fc9db5ecd5d6f",
+      "zone1970.tab": "d93d10491c0b8778e9c9dbee7848a8ffe80a39fe3e2230085995e91edf9b1d67"
+    },
+    "rules": {
+      "africa": "81ff61045428f2c3a3845f6e058a948735ef709e480e4d5397b5713890eedfc9",
+      "antarctica": "ff1f71100d0fc325221113fa95cffaee2c15dbe26fe7586e2dbb66a563519ffb",
+      "asia": "24f7ae7aa43156ad6b744e85b74b02ca4abd41594658db30b9ba15b1d802cd53",
+      "australasia": "66371ce20d6fa166210d979fe099f2088a1db93fde2b00be907d55f333551ad6",
+      "europe": "18a2ace3b1623cd2e3a1a26b431dac40883d0fd08bca0a58c936128526b2b6a4",
+      "northamerica": "d6dd6c37f5f6ae0f506dd0114ab032a0d46998104b840f8ba65f0020a2b75103",
+      "southamerica": "c12caaf5500c129dbedcd2fbae2503b89018125cbe7a184435348dc972b57bb9",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "08b8cfa0cad321a1e46554829ce9063dd6e151b7097babf8943f014aa6935329"
+    }
+  },
+  "2022c": {
+    "members": {
+      "africa": "d907b9b1173f0bc8e0d5c63e9dd94e42ca913dd85033ac7229f71371ea56170d",
+      "antarctica": "a675d6e82ff5d086ad5544c126c25eb14755ccdc0145ff6dd192979d803d7535",
+      "asia": "102c4426135b35144bca361af8dc628c7eb3e57b0f567476e337598c8b0481b1",
+      "australasia": "4d52e0f6eef55929b0339c2ac9d914085560d5efa99ad7e69e5e741837643f7a",
+      "europe": "c362c4bf11186cf3a1f5e0488e3f7c926cda1347deb548ed4c93175e818d39af",
+      "northamerica": "08ca8b45dcc2abe7383470ebaa372eb1b79e81fe7fd556e42f6e995967e289c6",
+      "southamerica": "fb69cbfa39e705e75fea059e7a5a7aa807894e7272347b26972bfdd8f7437097",
+      "etcetera": "4212f561fac0103952a7b69e862ace977574ade85e7a81e2f84892a711688a12",
+      "backward": "72843362b5db72068fb55262c13921e317c565c76164dd8a0bb074a1050b1780",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "28938973b99143e7d25b5caa7aab3ad4abc4c06f792a608f70ec3b2e5f06a91c",
+      "zone1970.tab": "c3488407777e3f0f51a51482365cb25fd2226e58e490f7300c7c8e5f83d61186"
+    },
+    "rules": {
+      "africa": "81ff61045428f2c3a3845f6e058a948735ef709e480e4d5397b5713890eedfc9",
+      "antarctica": "ff1f71100d0fc325221113fa95cffaee2c15dbe26fe7586e2dbb66a563519ffb",
+      "asia": "24f7ae7aa43156ad6b744e85b74b02ca4abd41594658db30b9ba15b1d802cd53",
+      "australasia": "66371ce20d6fa166210d979fe099f2088a1db93fde2b00be907d55f333551ad6",
+      "europe": "18a2ace3b1623cd2e3a1a26b431dac40883d0fd08bca0a58c936128526b2b6a4",
+      "northamerica": "d6dd6c37f5f6ae0f506dd0114ab032a0d46998104b840f8ba65f0020a2b75103",
+      "southamerica": "c12caaf5500c129dbedcd2fbae2503b89018125cbe7a184435348dc972b57bb9",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "08b8cfa0cad321a1e46554829ce9063dd6e151b7097babf8943f014aa6935329"
+    }
+  },
+  "2022d": {
+    "members": {
+      "africa": "d907b9b1173f0bc8e0d5c63e9dd94e42ca913dd85033ac7229f71371ea56170d",
+      "antarctica": "a675d6e82ff5d086ad5544c126c25eb14755ccdc0145ff6dd192979d803d7535",
+      "asia": "e142b4294b1877b81a7da2bf0d409c63bdb53f04c4e03c68af5dd1976a7770a1",
+      "australasia": "4d52e0f6eef55929b0339c2ac9d914085560d5efa99ad7e69e5e741837643f7a",
+      "europe": "4d49b9d47aa84646e9616a2e2c9804b7c6bc6c46e05918e0e434aedf5d17097f",
+      "northamerica": "08ca8b45dcc2abe7383470ebaa372eb1b79e81fe7fd556e42f6e995967e289c6",
+      "southamerica": "aae66aa8a8ab4b2697ca9eaaa86373f97c8a3d095a49503e2bb9701adcbaaad4",
+      "etcetera": "4212f561fac0103952a7b69e862ace977574ade85e7a81e2f84892a711688a12",
+      "backward": "5b9f18ad3f14d0dd7ff18ea2fa96bc7eff4689472a1a1fe31087069256c0c506",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "0de0ff44a883dce7d41d9f3ea48368ac06d6fd2ef5a7f68243e0b80f5d2fbbb6",
+      "zone1970.tab": "7264edb3d2993f40a1aaeeed85f4b699068a8601a767528be640c934de9c02a4"
+    },
+    "rules": {
+      "africa": "81ff61045428f2c3a3845f6e058a948735ef709e480e4d5397b5713890eedfc9",
+      "antarctica": "ff1f71100d0fc325221113fa95cffaee2c15dbe26fe7586e2dbb66a563519ffb",
+      "asia": "786f093725886b0a05622ace870929408a96ecbd565f952d4d6ba9a6c82812de",
+      "australasia": "66371ce20d6fa166210d979fe099f2088a1db93fde2b00be907d55f333551ad6",
+      "europe": "98e29b2c424ea85a1ba5d35e3d5ed5866ecce2eccec60c381a4addd510882e04",
+      "northamerica": "d6dd6c37f5f6ae0f506dd0114ab032a0d46998104b840f8ba65f0020a2b75103",
+      "southamerica": "c12caaf5500c129dbedcd2fbae2503b89018125cbe7a184435348dc972b57bb9",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "7fcfbaeff7196b1eeadd3a93671457efef8cbd4988da525a0147878a7cea19b9"
+    }
+  },
+  "2022e": {
+    "members": {
+      "africa": "d907b9b1173f0bc8e0d5c63e9dd94e42ca913dd85033ac7229f71371ea56170d",
+      "antarctica": "a675d6e82ff5d086ad5544c126c25eb14755ccdc0145ff6dd192979d803d7535",
+      "asia": "b434dc65343af0fc1fc5aed122b262f564fe2bf21a6712bde2be858b437450f8",
+      "australasia": "4d52e0f6eef55929b0339c2ac9d914085560d5efa99ad7e69e5e741837643f7a",
+      "europe": "1fa3ddb42deafefc990f93b6c826d99adfa4f9752026a3929dc10756f7503c9c",
+      "northamerica": "6c8d47c2898c7a0a918b419e731593b61dc8b98ac4bfd75bb84dc62032be4631",
+      "southamerica": "aae66aa8a8ab4b2697ca9eaaa86373f97c8a3d095a49503e2bb9701adcbaaad4",
+      "etcetera": "4212f561fac0103952a7b69e862ace977574ade85e7a81e2f84892a711688a12",
+      "backward": "5b9f18ad3f14d0dd7ff18ea2fa96bc7eff4689472a1a1fe31087069256c0c506",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "b648e8aec886d5fbbe5bc4196d11ebea8e2d7e93293ef889f95d962743b45066",
+      "zone1970.tab": "7264edb3d2993f40a1aaeeed85f4b699068a8601a767528be640c934de9c02a4"
+    },
+    "rules": {
+      "africa": "81ff61045428f2c3a3845f6e058a948735ef709e480e4d5397b5713890eedfc9",
+      "antarctica": "ff1f71100d0fc325221113fa95cffaee2c15dbe26fe7586e2dbb66a563519ffb",
+      "asia": "b6c1027c7ed42b6e51e00e272b0756f41ede12701f49496bceb6d3c8d8e44fc4",
+      "australasia": "66371ce20d6fa166210d979fe099f2088a1db93fde2b00be907d55f333551ad6",
+      "europe": "f9b90d17e8924c8d140640aedc9f10aa3bde9871b855df667a228407e9173eb4",
+      "northamerica": "a95e28d0c27e0ee098dd26316daca57e43415a97a7df5510f48804e3054f57ef",
+      "southamerica": "c12caaf5500c129dbedcd2fbae2503b89018125cbe7a184435348dc972b57bb9",
+      "etcetera": "476585791ca9cc3e9b35bad2d8b5be795f995603f00444ab319a36f1be6735c2",
+      "backward": "7fcfbaeff7196b1eeadd3a93671457efef8cbd4988da525a0147878a7cea19b9"
+    }
+  },
+  "2022f": {
+    "members": {
+      "africa": "aefb3df50989824fd370175597b6c4efe886f081f4f672503b0a83dac151cff7",
+      "antarctica": "f722408b4329ddcf34e31caeee0abb973eeda9ed68bd8c844cac3b1375c85d1b",
+      "asia": "815ea52ce19c9ca0e7cdf5e539ea5d96a0132c73d9ffbd73c37fe37fe0813cf2",
+      "australasia": "05c3a6e3dd92fcc7b83668039dd610dcdfe1f5d90eb3a46432586968764148e6",
+      "europe": "68e6ed27152c27a370127f9b7a0b91a431690dcdbc8eaf3d9f82c6cf4c05437d",
+      "northamerica": "98fefd9994d6af4420d323f67dedab5247658f71876de93f9fc8b4bb4c4301f7",
+      "southamerica": "80a27058772c384de49a7076d571bf7bcc54592a47e97c1747307ef928b99674",
+      "etcetera": "2480cebb7195778e08b17102e1f3164a29f841f5b2bcd2bc947c21a66a277e38",
+      "backward": "68cc2683dde7bc4413d6051fa0b2083c5d957b2de2a0a5146008fd4899a1da99",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "c424b6b70f3d1e37212b63d08d4eda2efe9f18a6f80fc38992f6a6b245b07dd7",
+      "zone1970.tab": "88afc57104a9ad8feade48cf10d66cb2011519f9968554496ed09c832e7bb1c8"
+    },
+    "rules": {
+      "africa": "74e1ebfbc34372fed35948fbad1fc04e1eb0406ce416c9574ce6b3eb32461ecc",
+      "antarctica": "ff1f71100d0fc325221113fa95cffaee2c15dbe26fe7586e2dbb66a563519ffb",
+      "asia": "7fbd4d9a0e7734742370d467ea2e6a5ad1969b4fa92261e9fc27e31e87edfbc7",
+      "australasia": "42e9627cb9306c7938f0cf685ccbd7acb686db25a5c9418e05f1d117962f06fa",
+      "europe": "f2f0f53d6d6387525dcc2e6b9c3884b5a838b7afc5dad0e48fba2a6643fa20a6",
+      "northamerica": "c8c9259780f2ceb79130cefa9d3e4017469657196954049439359f2dd1a4c14f",
+      "southamerica": "c12caaf5500c129dbedcd2fbae2503b89018125cbe7a184435348dc972b57bb9",
+      "etcetera": "6fcfc15c0c69e4f7e9e660a6f9535dd4d10390e5a503a83469e7dbb19372b135",
+      "backward": "5c155272965967688169575f6b2f6e3bc256688240f4196c4acd18d30cb80d3f"
+    }
+  },
+  "2022g": {
+    "members": {
+      "africa": "7b191ae1e1000b58235fd7994892b3cb76e49f17a34b186b8b01920d785590ef",
+      "antarctica": "f722408b4329ddcf34e31caeee0abb973eeda9ed68bd8c844cac3b1375c85d1b",
+      "asia": "ed10f1d1b8adde213c8f941887849c7fce68de99d8e40e38c2ffe213a4fbfb35",
+      "australasia": "05c3a6e3dd92fcc7b83668039dd610dcdfe1f5d90eb3a46432586968764148e6",
+      "europe": "dc4aecded143f28f2d416533fe220e574fbd7d98dd98f70690b298999099019d",
+      "northamerica": "dee7b9458569ae7d2a0168b26aac07191f9e72b4da176cef6551362235f98f71",
+      "southamerica": "974c63f306f7402b700b387790b2fc23221ae5ca87396513c57a3e3a4c7736c9",
+      "etcetera": "2480cebb7195778e08b17102e1f3164a29f841f5b2bcd2bc947c21a66a277e38",
+      "backward": "b6b54caa3ecbf332b01ea8bc78327deee4b4c2f0c72855181deec9c97fdedd0e",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "6b4a68810691cf87385f5f3f41c2b6898c37ebda908fbe57c0629db579945449",
+      "zone1970.tab": "ab9b9081eda374e40cdc94254ef8e18575c4160c8c054a7a5d28fdcda8be66ed"
+    },
+    "rules": {
+      "africa": "74e1ebfbc34372fed35948fbad1fc04e1eb0406ce416c9574ce6b3eb32461ecc",
+      "antarctica": "ff1f71100d0fc325221113fa95cffaee2c15dbe26fe7586e2dbb66a563519ffb",
+      "asia": "bb108ced1d29f9eedff3edaa391aaf54bfd671bcdeef7927280db81c5252aad4",
+      "australasia": "42e9627cb9306c7938f0cf685ccbd7acb686db25a5c9418e05f1d117962f06fa",
+      "europe": "baf052fbe53b942ccba04ab6c5b26386ed123339ea4cedef845b42b30a6aed74",
+      "northamerica": "d1ce69edb49fd44dc13b619fe2ebe3a06a43b1f2bae1335d3110d6c7778c4569",
+      "southamerica": "1bb50babf838fa2a2ed1e4b79c0e111868a9c0cb52300d0df67564e592476c06",
+      "etcetera": "6fcfc15c0c69e4f7e9e660a6f9535dd4d10390e5a503a83469e7dbb19372b135",
+      "backward": "96e001f15887eaa0612673f9103874fafcd26e69bfe97b89d2a73acc856cf0db"
+    }
+  },
+  "2023a": {
+    "members": {
+      "africa": "d70a8b08df77aae0f24f6215b97af632e29fe6016f353074e007e9471f1d5fc7",
+      "antarctica": "7defe28f25260d575568bfbac312b48a2227c571e836dcb72e3aacb4e78d31ce",
+      "asia": "0c331137521d6272e8b52075d78140aa5dcf9d0da7c7f5a7de310388b8eb142a",
+      "australasia": "6e4c85b6b87ed154dca4c9def445d745a49efe3ab42805a612a29d11f06f856b",
+      "europe": "9624f9815d5f2e131a94c50f8e37949c06c652f3308913d9fe4002d5a9b7320b",
+      "northamerica": "d78a5fd0a2f1544a5049cbdf00942aca9d45df50aa95e9497c6780689e755242",
+      "southamerica": "4e24f66eaab0541050e32f4deae04fea07d4e5f51f99fb6e01b345efe54f8007",
+      "etcetera": "2480cebb7195778e08b17102e1f3164a29f841f5b2bcd2bc947c21a66a277e38",
+      "backward": "c1d95d9ae7a3129bd11e0ef30f2871f972eb4696c0b9f61518811db760cca32d",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "f1327eea53344f6b640bfa80b75166b918178374ffb322a4e860fc5bd8ec2a21",
+      "zone1970.tab": "40a88170ccc25148c5ea3d2e3a58afd8615f0dcd9549b92d9b38597fdeefea2d"
+    },
+    "rules": {
+      "africa": "08dbdb96e3adb9cfdbdac829f30ede81ae02a7b3c3cbe85442385f6bc0988455",
+      "antarctica": "ff1f71100d0fc325221113fa95cffaee2c15dbe26fe7586e2dbb66a563519ffb",
+      "asia": "2dc9e14a82b2a323cbdb3de11e7937d6a8a9661c55d12113fe5b667302fe94ea",
+      "australasia": "42e9627cb9306c7938f0cf685ccbd7acb686db25a5c9418e05f1d117962f06fa",
+      "europe": "a6c87bcf6fa5e6afa25c093ebf51aaf738f1e11bc21779d75dfe0204fa411e58",
+      "northamerica": "39e5a79f19393ff6802a1012e0833bfe788d64b1ba4c9a12bf7f7db802419f11",
+      "southamerica": "1bb50babf838fa2a2ed1e4b79c0e111868a9c0cb52300d0df67564e592476c06",
+      "etcetera": "6fcfc15c0c69e4f7e9e660a6f9535dd4d10390e5a503a83469e7dbb19372b135",
+      "backward": "a52e960ffa6209198749bdfdfabbb4003f8b777966a531aeb90abd69db1f76a9"
+    }
+  },
+  "2023b": {
+    "members": {
+      "africa": "d70a8b08df77aae0f24f6215b97af632e29fe6016f353074e007e9471f1d5fc7",
+      "antarctica": "7defe28f25260d575568bfbac312b48a2227c571e836dcb72e3aacb4e78d31ce",
+      "asia": "b848dddf22bf768b10c63232f811139ea18d4b98f6274ef9020bd476281fac1a",
+      "australasia": "6e4c85b6b87ed154dca4c9def445d745a49efe3ab42805a612a29d11f06f856b",
+      "europe": "9624f9815d5f2e131a94c50f8e37949c06c652f3308913d9fe4002d5a9b7320b",
+      "northamerica": "d78a5fd0a2f1544a5049cbdf00942aca9d45df50aa95e9497c6780689e755242",
+      "southamerica": "4e24f66eaab0541050e32f4deae04fea07d4e5f51f99fb6e01b345efe54f8007",
+      "etcetera": "2480cebb7195778e08b17102e1f3164a29f841f5b2bcd2bc947c21a66a277e38",
+      "backward": "c1d95d9ae7a3129bd11e0ef30f2871f972eb4696c0b9f61518811db760cca32d",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "573ebde6ae659f61d168cb5d78b9987e55926dfa8d8898c02b2d4783c457066d",
+      "zone1970.tab": "40a88170ccc25148c5ea3d2e3a58afd8615f0dcd9549b92d9b38597fdeefea2d"
+    },
+    "rules": {
+      "africa": "08dbdb96e3adb9cfdbdac829f30ede81ae02a7b3c3cbe85442385f6bc0988455",
+      "antarctica": "ff1f71100d0fc325221113fa95cffaee2c15dbe26fe7586e2dbb66a563519ffb",
+      "asia": "5dcad0a0e7ae15912f9fbeaeb69f7770aae72086c965b6a88f37b85e9990d1d9",
+      "australasia": "42e9627cb9306c7938f0cf685ccbd7acb686db25a5c9418e05f1d117962f06fa",
+      "europe": "a6c87bcf6fa5e6afa25c093ebf51aaf738f1e11bc21779d75dfe0204fa411e58",
+      "northamerica": "39e5a79f19393ff6802a1012e0833bfe788d64b1ba4c9a12bf7f7db802419f11",
+      "southamerica": "1bb50babf838fa2a2ed1e4b79c0e111868a9c0cb52300d0df67564e592476c06",
+      "etcetera": "6fcfc15c0c69e4f7e9e660a6f9535dd4d10390e5a503a83469e7dbb19372b135",
+      "backward": "a52e960ffa6209198749bdfdfabbb4003f8b777966a531aeb90abd69db1f76a9"
+    }
+  },
+  "2023c": {
+    "members": {
+      "africa": "d70a8b08df77aae0f24f6215b97af632e29fe6016f353074e007e9471f1d5fc7",
+      "antarctica": "7defe28f25260d575568bfbac312b48a2227c571e836dcb72e3aacb4e78d31ce",
+      "asia": "a12f01bfb197b049fd9126356e48e6da4f2dd0a391d046d78b7818a06bb2e53e",
+      "australasia": "6e4c85b6b87ed154dca4c9def445d745a49efe3ab42805a612a29d11f06f856b",
+      "europe": "9624f9815d5f2e131a94c50f8e37949c06c652f3308913d9fe4002d5a9b7320b",
+      "northamerica": "d78a5fd0a2f1544a5049cbdf00942aca9d45df50aa95e9497c6780689e755242",
+      "southamerica": "4e24f66eaab0541050e32f4deae04fea07d4e5f51f99fb6e01b345efe54f8007",
+      "etcetera": "2480cebb7195778e08b17102e1f3164a29f841f5b2bcd2bc947c21a66a277e38",
+      "backward": "c1d95d9ae7a3129bd11e0ef30f2871f972eb4696c0b9f61518811db760cca32d",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "a4d3b2959ee8635d264f95ff67576a3db9653ccdb16241e2bdab3298461c7c6b",
+      "zone1970.tab": "40a88170ccc25148c5ea3d2e3a58afd8615f0dcd9549b92d9b38597fdeefea2d"
+    },
+    "rules": {
+      "africa": "08dbdb96e3adb9cfdbdac829f30ede81ae02a7b3c3cbe85442385f6bc0988455",
+      "antarctica": "ff1f71100d0fc325221113fa95cffaee2c15dbe26fe7586e2dbb66a563519ffb",
+      "asia": "2dc9e14a82b2a323cbdb3de11e7937d6a8a9661c55d12113fe5b667302fe94ea",
+      "australasia": "42e9627cb9306c7938f0cf685ccbd7acb686db25a5c9418e05f1d117962f06fa",
+      "europe": "a6c87bcf6fa5e6afa25c093ebf51aaf738f1e11bc21779d75dfe0204fa411e58",
+      "northamerica": "39e5a79f19393ff6802a1012e0833bfe788d64b1ba4c9a12bf7f7db802419f11",
+      "southamerica": "1bb50babf838fa2a2ed1e4b79c0e111868a9c0cb52300d0df67564e592476c06",
+      "etcetera": "6fcfc15c0c69e4f7e9e660a6f9535dd4d10390e5a503a83469e7dbb19372b135",
+      "backward": "a52e960ffa6209198749bdfdfabbb4003f8b777966a531aeb90abd69db1f76a9"
+    }
+  },
+  "2023d": {
+    "members": {
+      "africa": "49430d539404056d6368da11f559a72f766eda6882f7e812a86bab263a48907b",
+      "antarctica": "3226b844e9b7a35cedff813d20aba5fc07fcd6f0eea268e998f409bcb813868a",
+      "asia": "7cc7bc9ed59665c1d02d11a3650ec10e4b34e8a317835c8fc4209db66f065fd7",
+      "australasia": "089222b11c2b8172087d037f8804790eaf8b36f3f55fd5bdeec3ee8881c2ffa1",
+      "europe": "b60d60968c089d0d0f001bae62d34d64b634dde1a509f2f80abd8863a2ca9a31",
+      "northamerica": "2e55846cfe31f812a2c57350d151958d7e0f1471a8b994d60a31edd1e997d0c1",
+      "southamerica": "99bae2693054eade8e48ec1b9f333173c87b0f8664dc1cf597ab57aa19c44ad0",
+      "etcetera": "2480cebb7195778e08b17102e1f3164a29f841f5b2bcd2bc947c21a66a277e38",
+      "backward": "b9514f28331955274fb293d0b2922212d62b4426d1adf6dc1b271864abf327cc",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "61dabb3bc7b45d00b34740fb59b8b5d99aabc38c021c563bae6f0a4ed4a6a5ad",
+      "zone1970.tab": "14912bbcbf70820a0596e3b659c7989fc650fa703d034ef72ee6f5c763f3838d"
+    },
+    "rules": {
+      "africa": "08dbdb96e3adb9cfdbdac829f30ede81ae02a7b3c3cbe85442385f6bc0988455",
+      "antarctica": "fdc42549bbf4f5614a7825630dcf6c6215be4cb1f5d47f87aa1e1ff80cbe2503",
+      "asia": "17b5eea985a1d14e3a4f9a1bb002b196f15917c02bcc355ff99a0dfafc5c21f4",
+      "australasia": "42e9627cb9306c7938f0cf685ccbd7acb686db25a5c9418e05f1d117962f06fa",
+      "europe": "52945a0a8aec6f3dea09c87cbdec7401d33d32b74a89994d798b8758db15f815",
+      "northamerica": "39e5a79f19393ff6802a1012e0833bfe788d64b1ba4c9a12bf7f7db802419f11",
+      "southamerica": "1bb50babf838fa2a2ed1e4b79c0e111868a9c0cb52300d0df67564e592476c06",
+      "etcetera": "6fcfc15c0c69e4f7e9e660a6f9535dd4d10390e5a503a83469e7dbb19372b135",
+      "backward": "e43a75de408069b45ee17547937fa282c7168825b6da2e5db4da314b403de91e"
+    }
+  },
+  "2024a": {
+    "members": {
+      "africa": "d3ca90ea6e5171f2125eb81c53f4dc62d52c1c9189fd020774fdfff9b0e21c40",
+      "antarctica": "3226b844e9b7a35cedff813d20aba5fc07fcd6f0eea268e998f409bcb813868a",
+      "asia": "5ee9bf22ce72cbd3da504be8a7332e87d9afab6b69a657121d885d91ef000d92",
+      "australasia": "0d9b025e15e375c456cff94f7163cce7d308929baab3ab2b6037facd24d42359",
+      "europe": "cc7ced8b5713eaa780937839764daff17bbe9a226c289b709d1afd80d247e0ef",
+      "northamerica": "f1e040f23c69f60e222a6784e9ab27fd5a45daedb3d8814145a7e52e962892ff",
+      "southamerica": "a10c7c13a735f657d1238d9832c4ce260b1c740dbae09d9a57fdece8cbe5b901",
+      "etcetera": "cfd38ef4f0f6b0ba138c8e9b3c7d946c7422d490fd214ccf2cd737dc2cb603cb",
+      "backward": "b9514f28331955274fb293d0b2922212d62b4426d1adf6dc1b271864abf327cc",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "aa3b54f6207dfb5994cfdce63cfedc80a691ca46947b8c6820dd7c941b2e024d",
+      "zone1970.tab": "14912bbcbf70820a0596e3b659c7989fc650fa703d034ef72ee6f5c763f3838d"
+    },
+    "rules": {
+      "africa": "14f6e1d6bfb2530eed05492c370cf9351c4784a7968ab162333434348396da39",
+      "antarctica": "fdc42549bbf4f5614a7825630dcf6c6215be4cb1f5d47f87aa1e1ff80cbe2503",
+      "asia": "7c01b7a5ef2459e7571969fcbc0de5d7492bfa3c242527dc3805fa179626dee8",
+      "australasia": "6468818dc9f0803bfab1ec291e60730eb1c84f09ab140b253507e429cf036ea0",
+      "europe": "52945a0a8aec6f3dea09c87cbdec7401d33d32b74a89994d798b8758db15f815",
+      "northamerica": "529400fe8cfaa80923410606776a3701a8cfb8a4f14a5ca002378970ab34b9a5",
+      "southamerica": "0f595062a0ca38c54774a68bb39b32ee5107aaf2f692b592bd170b0c5d44301c",
+      "etcetera": "6fcfc15c0c69e4f7e9e660a6f9535dd4d10390e5a503a83469e7dbb19372b135",
+      "backward": "e43a75de408069b45ee17547937fa282c7168825b6da2e5db4da314b403de91e"
+    }
+  },
+  "2024b": {
+    "members": {
+      "africa": "40e411950ede9d132c53377d1255d55eae78ddc1184f04f790ead09278b69d32",
+      "antarctica": "f62c93a9cd8a23268d1dfb4da377d0b3824b5b063b0d12255a9316663de306b9",
+      "asia": "dc394c8f4bf1c3887607fd3a821436cc63eea77b69add022c1e7a2761e779211",
+      "australasia": "079829ab93c85d0f17be980d02486fdb4981a747ee958a9c9ba6f90636df5c12",
+      "europe": "651f8eb389ca18288d021a38e9c2fab318c9a030cc97d70bc16463476f196263",
+      "northamerica": "b0fa5c59ba04117569fffaeb43301e0157db0829b52bd1003481a2aab6778d09",
+      "southamerica": "a9b6ded284e1d1ce401e90078da9ace8037aba6feaef2a6a02fa6d9b2bf19f1b",
+      "etcetera": "3d3730de3865f92987c2340f2341aaacd3b4f8d74d08546878c898fe07c96288",
+      "backward": "d2f4c8953f204982ddf4dc0c2debf41b2464de376dad7d546d0fc70f889fa706",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "4ed7147b9402288d348fb724eb91631ba61f25ba903643ac81389dc3b7680192",
+      "zone1970.tab": "dc034720222dac2d22535bd240030a6573756baf2ca33062cbd0078bd646a281"
+    },
+    "rules": {
+      "africa": "3d93f5d38e4ca499e6183890a2d04cad3717ed569922fe3f4f960646d7198e9f",
+      "antarctica": "0f656756069fe7507bb68c7081bc1a06278500095da4a721df7d20c4c3f508cb",
+      "asia": "f1b3aea618e7bcb951909ecb7be4802a20093d77ddb366596ff686946ab08187",
+      "australasia": "1bcb5e3c17879e0866cc4544d9c5632d6cf1d8c0dc20fbf5844822a1d286eb0b",
+      "europe": "e640828429d895fac7585d5a5862d3dd049a1b92aebf61f0fd51a35c687c56aa",
+      "northamerica": "80571af5c5cc640fb5b081eec870d0f63768869c717e1aa852ad5d2159ad2df3",
+      "southamerica": "5af9ca37eab1754879b38afc82b0257cc02dc83f7ccb59b90f99f95085787eed",
+      "etcetera": "8d8c52756087f2eba53f78310e496eeab7045387b41f6409f6ee147202f22036",
+      "backward": "ae59a146ac2dac3306d04f771fabea0f1c662c7b053396af159196c411c8a977"
+    }
+  },
+  "2025a": {
+    "members": {
+      "africa": "40e411950ede9d132c53377d1255d55eae78ddc1184f04f790ead09278b69d32",
+      "antarctica": "c9b24697993845edccfadf806fe883c2a04c7c5189e597b2b50d01af8e8cba71",
+      "asia": "cc7932c70a717a7bb5aacdcc63080c995c799c3a2379ba1a79c145a4648d27e9",
+      "australasia": "d5cac9647eda54e639524689fdf8459a7da67e3d9a9acaecefd0c3507dd256fd",
+      "europe": "a33695f21dff308ba3e900244a083450331d8aa215a641f612eb218e49b272d9",
+      "northamerica": "bb441456077da404a1997a50abfee95ac11937d9c28278cfe36f85277227c1f1",
+      "southamerica": "4b93c7dc2cb9e4f37538c6e8f829cfd4261119f7e69c437172499a4fe85fdd4a",
+      "etcetera": "e158fbdb05e3a0f2b5b6b6bce0cffd480305ec10d8b0769c959c30af6726d2b6",
+      "backward": "d2f4c8953f204982ddf4dc0c2debf41b2464de376dad7d546d0fc70f889fa706",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "e7cc9a1ba8c2f93f893f4e9998b519e5de7a31d38426649360edeb9045c71ee8",
+      "zone1970.tab": "9e7e19e846a2221d367af8c4f5015ee3b2185e06cc23c18ee45149d23093d1dd"
+    },
+    "rules": {
+      "africa": "3d93f5d38e4ca499e6183890a2d04cad3717ed569922fe3f4f960646d7198e9f",
+      "antarctica": "0f656756069fe7507bb68c7081bc1a06278500095da4a721df7d20c4c3f508cb",
+      "asia": "a0bc1400436874a5f9d8b217f399d83958bbbafb525d5a8971dd865848988851",
+      "australasia": "1bcb5e3c17879e0866cc4544d9c5632d6cf1d8c0dc20fbf5844822a1d286eb0b",
+      "europe": "e640828429d895fac7585d5a5862d3dd049a1b92aebf61f0fd51a35c687c56aa",
+      "northamerica": "cda20c8afb857922a5d08c3255a52774a87cc9e99ef7ab2a8b816a977c0a8491",
+      "southamerica": "ccf541b245f98af95c0ee9d71f0698847fb69e4ea0935a8f5ff84b26d01b384d",
+      "etcetera": "8d8c52756087f2eba53f78310e496eeab7045387b41f6409f6ee147202f22036",
+      "backward": "ae59a146ac2dac3306d04f771fabea0f1c662c7b053396af159196c411c8a977"
+    }
+  },
+  "2025b": {
+    "members": {
+      "africa": "40e411950ede9d132c53377d1255d55eae78ddc1184f04f790ead09278b69d32",
+      "antarctica": "c9b24697993845edccfadf806fe883c2a04c7c5189e597b2b50d01af8e8cba71",
+      "asia": "9a8b7e640cb0692b9e50b9126f599bf89360a2f9ed9e54b722f3e5b6f631b419",
+      "australasia": "d5cac9647eda54e639524689fdf8459a7da67e3d9a9acaecefd0c3507dd256fd",
+      "europe": "a33695f21dff308ba3e900244a083450331d8aa215a641f612eb218e49b272d9",
+      "northamerica": "382bc1672c47ca0c8e2cf303a34cb9da689c9bca0e0c3d7f5cde884c05cb49f4",
+      "southamerica": "57cc4ee3dc4bd575f126ba76f284a9ee67330c6fbb7576792eda27f41451ff22",
+      "etcetera": "e158fbdb05e3a0f2b5b6b6bce0cffd480305ec10d8b0769c959c30af6726d2b6",
+      "backward": "d2f4c8953f204982ddf4dc0c2debf41b2464de376dad7d546d0fc70f889fa706",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "b530df54d5cfea980730309c4aba9af3e410d9fab0d4b1fd16c59158cbd02a05",
+      "zone1970.tab": "57194e43b001b8f832987b21b82953d997aeeaebeb53a8520140bc12d7d8cfcc"
+    },
+    "rules": {
+      "africa": "3d93f5d38e4ca499e6183890a2d04cad3717ed569922fe3f4f960646d7198e9f",
+      "antarctica": "0f656756069fe7507bb68c7081bc1a06278500095da4a721df7d20c4c3f508cb",
+      "asia": "ac900e9fece81a586dbef4b186904aa60a0a5f1c8dd2e459cb23bf9736841088",
+      "australasia": "1bcb5e3c17879e0866cc4544d9c5632d6cf1d8c0dc20fbf5844822a1d286eb0b",
+      "europe": "e640828429d895fac7585d5a5862d3dd049a1b92aebf61f0fd51a35c687c56aa",
+      "northamerica": "cda20c8afb857922a5d08c3255a52774a87cc9e99ef7ab2a8b816a977c0a8491",
+      "southamerica": "9e9b9bbc18524d1dbf2016dd1669e81f2e9e47f35dacb8e01a5f36bbca22c068",
+      "etcetera": "8d8c52756087f2eba53f78310e496eeab7045387b41f6409f6ee147202f22036",
+      "backward": "ae59a146ac2dac3306d04f771fabea0f1c662c7b053396af159196c411c8a977"
+    }
+  },
+  "2025c": {
+    "members": {
+      "africa": "c19940072a9e79d57ad844fc9f676f2067e5fada6708f3bf9a1cd4de34c8eeb7",
+      "antarctica": "e410ad71c9450828c592d21419301d41ac79ce50159fd0ac2d6c5031cb6bdfe6",
+      "asia": "cd12fe2bd64a02d808fd34abb92f08f19e5da20133a1c6c347d11171c00d9e1c",
+      "australasia": "e60bee81387d105dc2a31eef7defd0d0061322abd65c7a21c3bbcbb96e7c2d6b",
+      "europe": "fb73f6b5a694e174af9f47feb95b2f5b5edb169b16a9e7212e5069183266d50f",
+      "northamerica": "44706515a63546cde04a54f1dafcb254298f1a7c569ad1d106a88988d9c187cd",
+      "southamerica": "c6e17ee367c6d7c1ab613444641538bca6d11818d46feb96e565e98c45238a2b",
+      "etcetera": "e158fbdb05e3a0f2b5b6b6bce0cffd480305ec10d8b0769c959c30af6726d2b6",
+      "backward": "d2f4c8953f204982ddf4dc0c2debf41b2464de376dad7d546d0fc70f889fa706",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "89db5dd3eb7803fde35d5bb1dd9a9718ebcf01c9a38d7005bb8a0318bb46e01e",
+      "zone1970.tab": "e9d9fe30942a880f756b73f649667d8647a1ecf2131149445d9cc24c65e4ee8f"
+    },
+    "rules": {
+      "africa": "3d93f5d38e4ca499e6183890a2d04cad3717ed569922fe3f4f960646d7198e9f",
+      "antarctica": "0f656756069fe7507bb68c7081bc1a06278500095da4a721df7d20c4c3f508cb",
+      "asia": "ac900e9fece81a586dbef4b186904aa60a0a5f1c8dd2e459cb23bf9736841088",
+      "australasia": "1bcb5e3c17879e0866cc4544d9c5632d6cf1d8c0dc20fbf5844822a1d286eb0b",
+      "europe": "e640828429d895fac7585d5a5862d3dd049a1b92aebf61f0fd51a35c687c56aa",
+      "northamerica": "76cc4bf39a1b2c72847da2fee0ef48d6b684c8f91f0272c822eac1d9afacdef3",
+      "southamerica": "9e9b9bbc18524d1dbf2016dd1669e81f2e9e47f35dacb8e01a5f36bbca22c068",
+      "etcetera": "8d8c52756087f2eba53f78310e496eeab7045387b41f6409f6ee147202f22036",
+      "backward": "ae59a146ac2dac3306d04f771fabea0f1c662c7b053396af159196c411c8a977"
+    }
+  },
+  "2026a": {
+    "members": {
+      "africa": "c19940072a9e79d57ad844fc9f676f2067e5fada6708f3bf9a1cd4de34c8eeb7",
+      "antarctica": "e410ad71c9450828c592d21419301d41ac79ce50159fd0ac2d6c5031cb6bdfe6",
+      "asia": "cd12fe2bd64a02d808fd34abb92f08f19e5da20133a1c6c347d11171c00d9e1c",
+      "australasia": "e60bee81387d105dc2a31eef7defd0d0061322abd65c7a21c3bbcbb96e7c2d6b",
+      "europe": "b9c98254bed0773de5b523837cf996f3e88c93258d9c458ce51e69f77929a6c8",
+      "northamerica": "44706515a63546cde04a54f1dafcb254298f1a7c569ad1d106a88988d9c187cd",
+      "southamerica": "c6e17ee367c6d7c1ab613444641538bca6d11818d46feb96e565e98c45238a2b",
+      "etcetera": "7281f095b42c13c4ae36b8bcba884e81dbb38127221fc1d9805c4dbf852487db",
+      "backward": "d2f4c8953f204982ddf4dc0c2debf41b2464de376dad7d546d0fc70f889fa706",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "7e364905f7ffd4cb7312daeb9ddbd640ccd21c707a35b193e9d90f0673b04997",
+      "zone1970.tab": "e9d9fe30942a880f756b73f649667d8647a1ecf2131149445d9cc24c65e4ee8f"
+    },
+    "rules": {
+      "africa": "3d93f5d38e4ca499e6183890a2d04cad3717ed569922fe3f4f960646d7198e9f",
+      "antarctica": "0f656756069fe7507bb68c7081bc1a06278500095da4a721df7d20c4c3f508cb",
+      "asia": "ac900e9fece81a586dbef4b186904aa60a0a5f1c8dd2e459cb23bf9736841088",
+      "australasia": "1bcb5e3c17879e0866cc4544d9c5632d6cf1d8c0dc20fbf5844822a1d286eb0b",
+      "europe": "e75139826870b6ba167c1f3440da7eb61185e97a469e6c7315229d187370a80d",
+      "northamerica": "76cc4bf39a1b2c72847da2fee0ef48d6b684c8f91f0272c822eac1d9afacdef3",
+      "southamerica": "9e9b9bbc18524d1dbf2016dd1669e81f2e9e47f35dacb8e01a5f36bbca22c068",
+      "etcetera": "8d8c52756087f2eba53f78310e496eeab7045387b41f6409f6ee147202f22036",
+      "backward": "ae59a146ac2dac3306d04f771fabea0f1c662c7b053396af159196c411c8a977"
+    }
+  },
+  "2026b": {
+    "members": {
+      "africa": "c19940072a9e79d57ad844fc9f676f2067e5fada6708f3bf9a1cd4de34c8eeb7",
+      "antarctica": "e410ad71c9450828c592d21419301d41ac79ce50159fd0ac2d6c5031cb6bdfe6",
+      "asia": "cd12fe2bd64a02d808fd34abb92f08f19e5da20133a1c6c347d11171c00d9e1c",
+      "australasia": "e60bee81387d105dc2a31eef7defd0d0061322abd65c7a21c3bbcbb96e7c2d6b",
+      "europe": "b9c98254bed0773de5b523837cf996f3e88c93258d9c458ce51e69f77929a6c8",
+      "northamerica": "30bdcadf734a87b7bfc8a70fa9a76effe149d002da563b945a754f88a2791c57",
+      "southamerica": "c6e17ee367c6d7c1ab613444641538bca6d11818d46feb96e565e98c45238a2b",
+      "etcetera": "7281f095b42c13c4ae36b8bcba884e81dbb38127221fc1d9805c4dbf852487db",
+      "backward": "d2f4c8953f204982ddf4dc0c2debf41b2464de376dad7d546d0fc70f889fa706",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "dc8a0d2d1d6363b8ba91eca99ee1cc4a06fda9a1673c42462ef6ddeb6b28806f",
+      "zone1970.tab": "406555546e685b34eb46c24d826b649dd35e9d202f4c13a3c621ff21eddc1583"
+    },
+    "rules": {
+      "africa": "3d93f5d38e4ca499e6183890a2d04cad3717ed569922fe3f4f960646d7198e9f",
+      "antarctica": "0f656756069fe7507bb68c7081bc1a06278500095da4a721df7d20c4c3f508cb",
+      "asia": "ac900e9fece81a586dbef4b186904aa60a0a5f1c8dd2e459cb23bf9736841088",
+      "australasia": "1bcb5e3c17879e0866cc4544d9c5632d6cf1d8c0dc20fbf5844822a1d286eb0b",
+      "europe": "e75139826870b6ba167c1f3440da7eb61185e97a469e6c7315229d187370a80d",
+      "northamerica": "04f338d331a5bd91704e65a6b1a50d4924284463d5be839e9f59262ea3c22df9",
+      "southamerica": "9e9b9bbc18524d1dbf2016dd1669e81f2e9e47f35dacb8e01a5f36bbca22c068",
+      "etcetera": "8d8c52756087f2eba53f78310e496eeab7045387b41f6409f6ee147202f22036",
+      "backward": "ae59a146ac2dac3306d04f771fabea0f1c662c7b053396af159196c411c8a977"
+    }
+  },
+  "2026c": {
+    "members": {
+      "africa": "f2851d4be4a4925cbdc9d56e10d780bccadb89d6ffb9aed78c3e35f97c200aed",
+      "antarctica": "e410ad71c9450828c592d21419301d41ac79ce50159fd0ac2d6c5031cb6bdfe6",
+      "asia": "cd12fe2bd64a02d808fd34abb92f08f19e5da20133a1c6c347d11171c00d9e1c",
+      "australasia": "846ba455578e3e0f9eb850f05be3cc06d02ff51bbe4b726f755be9dc765f16c9",
+      "europe": "0fef17177d871af93188f2985e6034029bfd83e43d2a1c3838e4320712dba7c1",
+      "northamerica": "4046b382ee56e287a5ea0cfddae67297badcf9c8fb6b6e2ee8086898c847e147",
+      "southamerica": "c6e17ee367c6d7c1ab613444641538bca6d11818d46feb96e565e98c45238a2b",
+      "etcetera": "7281f095b42c13c4ae36b8bcba884e81dbb38127221fc1d9805c4dbf852487db",
+      "backward": "d2f4c8953f204982ddf4dc0c2debf41b2464de376dad7d546d0fc70f889fa706",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "b8b066b540bc2870e6f1f3cd76f1b0e6c3629b2e3a12f14ba9e47085a1abb781",
+      "zone1970.tab": "77b5e45415fa684fcc42de3421a6b0f15cc9b2c137f258083850346e8f76eea8"
+    },
+    "rules": {
+      "africa": "a7c3b6e643e36f49dc665b251066d13ddc7311538ed3150d1acbbe8bdb8f9b70",
+      "antarctica": "0f656756069fe7507bb68c7081bc1a06278500095da4a721df7d20c4c3f508cb",
+      "asia": "ac900e9fece81a586dbef4b186904aa60a0a5f1c8dd2e459cb23bf9736841088",
+      "australasia": "1bcb5e3c17879e0866cc4544d9c5632d6cf1d8c0dc20fbf5844822a1d286eb0b",
+      "europe": "e75139826870b6ba167c1f3440da7eb61185e97a469e6c7315229d187370a80d",
+      "northamerica": "ee3da7683639d8be44ad4900b25982efdde6df4c6a07578e63cb3f5f06c6ff48",
+      "southamerica": "9e9b9bbc18524d1dbf2016dd1669e81f2e9e47f35dacb8e01a5f36bbca22c068",
+      "etcetera": "8d8c52756087f2eba53f78310e496eeab7045387b41f6409f6ee147202f22036",
+      "backward": "ae59a146ac2dac3306d04f771fabea0f1c662c7b053396af159196c411c8a977"
+    }
+  },
+  "2026d": {
+    "members": {
+      "africa": "f2851d4be4a4925cbdc9d56e10d780bccadb89d6ffb9aed78c3e35f97c200aed",
+      "antarctica": "e410ad71c9450828c592d21419301d41ac79ce50159fd0ac2d6c5031cb6bdfe6",
+      "asia": "02b69728085f6b0c999da70de2f1f9a2d8952b533a450d53bb41e03eb7d0e92e",
+      "australasia": "846ba455578e3e0f9eb850f05be3cc06d02ff51bbe4b726f755be9dc765f16c9",
+      "europe": "0fef17177d871af93188f2985e6034029bfd83e43d2a1c3838e4320712dba7c1",
+      "northamerica": "f9a008b98624f5ccd630341c0c5968809f046854d8319cf3c360ce3277dc4d13",
+      "southamerica": "13be56a242da3c1a4a6d12050e5fd48b1753c8c1dc237cbc2edb40eac636be7f",
+      "etcetera": "7281f095b42c13c4ae36b8bcba884e81dbb38127221fc1d9805c4dbf852487db",
+      "backward": "b8296b9ef1ece72d813878132c0f17e2c52b26af6004eeb9c37d049b64cd9401",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "e5991d2ec7b3c5fbd147d25d2ac1344d70da4bdaaf88e9df51525b9f72fb53f0",
+      "zone1970.tab": "cf7a21adf7153794a684c03e499e882ee119f828ad77a579ed99db26ceeae87b"
+    },
+    "rules": {
+      "africa": "a7c3b6e643e36f49dc665b251066d13ddc7311538ed3150d1acbbe8bdb8f9b70",
+      "antarctica": "0f656756069fe7507bb68c7081bc1a06278500095da4a721df7d20c4c3f508cb",
+      "asia": "4a1f646e024a59bfe3debeb0dd69473a436c59bdb034ea0bf57f1eff522a44a7",
+      "australasia": "1bcb5e3c17879e0866cc4544d9c5632d6cf1d8c0dc20fbf5844822a1d286eb0b",
+      "europe": "e75139826870b6ba167c1f3440da7eb61185e97a469e6c7315229d187370a80d",
+      "northamerica": "495753fb31ed0a48907ac699c73386fda1c422635a6a190fda30433a1904cdc6",
+      "southamerica": "3ad8c93d6d53abca1e482d9b35631a58b3afacb6976f61112a96a3c76f70a7ba",
+      "etcetera": "8d8c52756087f2eba53f78310e496eeab7045387b41f6409f6ee147202f22036",
+      "backward": "254ba63ab6a3fbe4cab9f74820809c46bc6beb2af871543952541a656e706544"
+    }
+  },
+  "2026e": {
+    "members": {
+      "africa": "f2851d4be4a4925cbdc9d56e10d780bccadb89d6ffb9aed78c3e35f97c200aed",
+      "antarctica": "e410ad71c9450828c592d21419301d41ac79ce50159fd0ac2d6c5031cb6bdfe6",
+      "asia": "02b69728085f6b0c999da70de2f1f9a2d8952b533a450d53bb41e03eb7d0e92e",
+      "australasia": "846ba455578e3e0f9eb850f05be3cc06d02ff51bbe4b726f755be9dc765f16c9",
+      "europe": "fec11bf6c6bd0619a8777bbdaa2ecd184fde291cb4b97efa87d334c7145ba3c2",
+      "northamerica": "c0c5da0dc337444d80709cf9f8d8011719b789df160ce107a5c38c90e73dc54c",
+      "southamerica": "13be56a242da3c1a4a6d12050e5fd48b1753c8c1dc237cbc2edb40eac636be7f",
+      "etcetera": "7281f095b42c13c4ae36b8bcba884e81dbb38127221fc1d9805c4dbf852487db",
+      "backward": "b8296b9ef1ece72d813878132c0f17e2c52b26af6004eeb9c37d049b64cd9401",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "af35b79aa1b21f258217dc39db156c783db83fd78afd095c5426061993877063",
+      "zone1970.tab": "5f23781702bf51408ff1581daa109ab3b9257fb433b1554e579d92172892c0cf"
+    },
+    "rules": {
+      "africa": "a7c3b6e643e36f49dc665b251066d13ddc7311538ed3150d1acbbe8bdb8f9b70",
+      "antarctica": "0f656756069fe7507bb68c7081bc1a06278500095da4a721df7d20c4c3f508cb",
+      "asia": "4a1f646e024a59bfe3debeb0dd69473a436c59bdb034ea0bf57f1eff522a44a7",
+      "australasia": "1bcb5e3c17879e0866cc4544d9c5632d6cf1d8c0dc20fbf5844822a1d286eb0b",
+      "europe": "9ef8319945655533cb53a6fdd0744ce13ec1e3d6bc00de09323b14c1e3366059",
+      "northamerica": "21b5bfdab4e02c386eb0c6678b3b8778cf01da3f030805dea27205d878c99d0b",
+      "southamerica": "3ad8c93d6d53abca1e482d9b35631a58b3afacb6976f61112a96a3c76f70a7ba",
+      "etcetera": "8d8c52756087f2eba53f78310e496eeab7045387b41f6409f6ee147202f22036",
+      "backward": "254ba63ab6a3fbe4cab9f74820809c46bc6beb2af871543952541a656e706544"
+    }
+  },
+  "2026f": {
+    "members": {
+      "africa": "f2851d4be4a4925cbdc9d56e10d780bccadb89d6ffb9aed78c3e35f97c200aed",
+      "antarctica": "e410ad71c9450828c592d21419301d41ac79ce50159fd0ac2d6c5031cb6bdfe6",
+      "asia": "02b69728085f6b0c999da70de2f1f9a2d8952b533a450d53bb41e03eb7d0e92e",
+      "australasia": "846ba455578e3e0f9eb850f05be3cc06d02ff51bbe4b726f755be9dc765f16c9",
+      "europe": "fec11bf6c6bd0619a8777bbdaa2ecd184fde291cb4b97efa87d334c7145ba3c2",
+      "northamerica": "da7366f6e0862ed15cb787dd056dca3a255df2ec50d19ff0a9f54eeb1562083a",
+      "southamerica": "df4f2ae71a6980a76038f51bfc4cdaaca9af5ba8799df0b5bc73283db68c8cd6",
+      "etcetera": "7281f095b42c13c4ae36b8bcba884e81dbb38127221fc1d9805c4dbf852487db",
+      "backward": "b8296b9ef1ece72d813878132c0f17e2c52b26af6004eeb9c37d049b64cd9401",
+      "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+      "version": "9f9a9e6bfd18cd6a0a4d65764931072577edcbb731981a068ef52bba6615b1de",
+      "zone1970.tab": "5f23781702bf51408ff1581daa109ab3b9257fb433b1554e579d92172892c0cf"
+    },
+    "rules": {
+      "africa": "a7c3b6e643e36f49dc665b251066d13ddc7311538ed3150d1acbbe8bdb8f9b70",
+      "antarctica": "0f656756069fe7507bb68c7081bc1a06278500095da4a721df7d20c4c3f508cb",
+      "asia": "4a1f646e024a59bfe3debeb0dd69473a436c59bdb034ea0bf57f1eff522a44a7",
+      "australasia": "1bcb5e3c17879e0866cc4544d9c5632d6cf1d8c0dc20fbf5844822a1d286eb0b",
+      "europe": "9ef8319945655533cb53a6fdd0744ce13ec1e3d6bc00de09323b14c1e3366059",
+      "northamerica": "314202df2a94fd5a7ba15bed05656125f4a731c9523f23ab09390f82e2e365cb",
+      "southamerica": "bad8951dc65b8faa397a5bcdcb4b4a818bdc822a06d90b7b7cce030ba890a693",
+      "etcetera": "8d8c52756087f2eba53f78310e496eeab7045387b41f6409f6ee147202f22036",
+      "backward": "254ba63ab6a3fbe4cab9f74820809c46bc6beb2af871543952541a656e706544"
+    }
+  }
+}

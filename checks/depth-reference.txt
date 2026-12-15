@@ -1,0 +1,4 @@
+75 flagged edition-zone-probe rows across 9 identifiers. 0 bounded reader disagreements.
+COMPLETE 219 slim zic builds, 88,570 keys, 1,786 binary-profile pairs, 291,120 offset and uncertainty probes
+Offset accessor discrepancies at ambiguous local times: 0. Use UTC to wall projection directly.
+Tests use ZoneInfo on source-derived slim data. Probe set includes starts, midpoints, last seconds and mask edges. The source and zic implementation are shared.

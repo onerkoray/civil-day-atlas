@@ -1,0 +1,9 @@
+# Weather attribution and redistribution
+
+Source: [Meteostat](https://meteostat.net/) and its data providers, specifically the [US National Oceanic and Atmospheric Administration, National Centers for Environmental Information](https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database) for the retained ISD Lite observations. Station metadata comes from Meteostat. The source inventory also identifies excluded Deutsche Wetterdienst MOSMIX and reanalysis records. No model temperatures are included.
+
+Meteostat redistributed the [hourly station dumps](https://meteostat.net/docs/data/timeseries/hourly) and [station directory](https://meteostat.net/docs/data/weather-stations) under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). See [Meteostat licensing](https://meteostat.net/docs/license), [terms](https://meteostat.net/docs/terms) and [license text](https://creativecommons.org/licenses/by/4.0/legalcode.en). Retrieved 14 December 2026. The exact URLs and SHA-256 fingerprints are in [sources.json](../../observations/sources.json).
+
+Civil Day Atlas selected columns, stations and hours, screened provider labels, encoded temperatures in tenths of a degree Celsius, assigned study zones, paired release windows and computed descriptive statistics. Retain attribution, the licence URL and a description of changes when sharing. The project distributes the weather data, adapted tables and empirical data embedded in Weather.html under CC BY 4.0 for applicable rights. No endorsement by any provider is implied. No warranty is offered. This is a research subset with no operational or safety purpose.
+
+The project code remains under MIT. The separate calendar, revision and synthetic datasets retain their own terms. See [the complete review](../../docs/RIGHTS.md).

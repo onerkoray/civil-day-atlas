@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Civil Day Atlas · 1970–2025</title>
+<style>__STYLE__</style></head>
+<body><header><div class="wrap top"><a class="logo" href="#start"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#14171d"/><circle cx="16" cy="16" r="9" fill="none" stroke="#8b919a" stroke-width="2.4" stroke-dasharray="49.5 7.05" transform="rotate(-90 16 16)"/><path d="M16 10v6l4.5 3" fill="none" stroke="#7d93f0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12.6" cy="7.7" r="2" fill="#c88626"/></svg><span>Civil Day Atlas</span><small>how long a local day lasts</small></a>
+<nav><a href="#browse">Explore data</a><a href="Revisions.html">Revisions</a><a href="Lab.html">Lab</a><a href="Weather.html">Weather</a><a href="Coverage.html">Coverage</a><a href="Archive.html">Archive</a><a href="Measures.html">Measures</a><a href="Inference.html">Inference</a><button id="theme" aria-label="Switch theme">◐</button></nav></div></header>
+<main class="wrap" id="start">
+<div class="lead"><div><div class="kicker">Civil time research &nbsp; / &nbsp; 1970–2025</div>
+<h1>How long was a local day?</h1><p>Trace clock changes in 312 time zones and see how they affect daily measurements.</p></div>
+<div class="stamp">IANA 2026f &nbsp;·&nbsp; v1.2.0</div></div>
+<section id="inspect">
+<div id="controls"><label>Time zone<select id="zone"></select></label><label>Local date<input id="date" type="date" min="1970-01-01" max="2025-12-31" required></label><div class="step"><button id="prev" aria-label="Previous date">←</button><button id="next" aria-label="Next date">→</button></div>
+<button id="save">Export day ↓</button></div>
+<div id="day" aria-live="polite"></div>
+<div class="presets"><span>Cases</span><div id="examples"></div></div></section>
+<section id="browse"><div class="sectionTitle"><div><div class="kicker">Global index · fixed UTC grid</div><h2>Days outside 24 hours</h2></div>
+<button id="export">Export selection ↓</button></div>
+<div id="stats"></div>
+<div class="filters"><label>Region<select id="area"></select></label><label>Year<select id="year"></select></label><label>Day or sampling pattern<select id="kind"><option value="all">All exceptions</option><option value="short">Shorter, positive duration</option><option value="long">Longer than 24 hours</option><option value="skip">Skipped date</option><option value="split">Two separate intervals</option><option value="hidden">24 ticks on a non-24-hour day</option><option value="hour">Hourly mismatch</option><option value="quarter">15-minute mismatch</option></select></label></div>
+<div class="scroll"><table><thead><tr><th>Time zone</th><th>Local date</th><th>Duration</th><th>UTC components</th><th>Hourly ticks</th><th>15-min ticks</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="pager"><span id="range"></span><div class="step"><button id="back">Previous</button><button id="forward">Next</button></div></div>
+</section>
+<section id="methods"><div class="kicker">Methods & sources</div><h2>Reading the evidence</h2>
+<div class="notes"><div><h3>What counts as one day?</h3><p>A local date includes every UTC instant carrying that calendar label. Its time intervals can be disjoint, or the date can be absent. Duration uses POSIX seconds and ignores leap seconds. Intervals include the start and exclude the end.</p></div>
+<div><h3>What counts as a tick?</h3><p>The baseline grid samples every UTC hour or quarter-hour. The slider shifts both grids by the same number of seconds. Index totals and selection exports use the baseline. A count of 24 hourly observations can hide a change in duration. Actual sampling schedules can differ. Fixed denominator error compares a rate computed using 24 hours with a rate computed using elapsed hours.</p></div>
+<div><h3>Which places are included?</h3><p>All 312 representative identifiers in IANA zone1970.tab. Regions group identifiers by prefix. Counts give equal weight to zone-dates. They do not measure populations or independent policy changes.</p></div>
+<div><h3>What is excluded?</h3><p>We omit 15,630 zone-dates where the source marks local time as unspecified or a boundary may be affected. The remaining 6,366,018 zone-dates include five skipped dates. Historical offsets can change in later editions.</p></div></div>
+<p class="source">Derived from the <a href="https://www.iana.org/time-zones">IANA Time Zone Database</a> · <a href="https://data.iana.org/time-zones/tzdb-2026f/LICENSE">2026f source notice</a> · <a href="https://www.rfc-editor.org/rfc/rfc9636.html">RFC 9636</a>. This independent project has no institutional endorsement.</p>
+</section>
+</main>
+<footer class="wrap"><span>Koray Öner &nbsp; / &nbsp; Civil Day Atlas</span><a href="#start">Back to top ↑</a></footer>
+<script>const [summary,atlas]=__DATA__;
+__APP__</script></body></html>

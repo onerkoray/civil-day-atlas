@@ -1,0 +1,145 @@
+cohort,site,region,zone,product,metric,aligned,n,changed,definite,wet_switch,mae
+extension,26038,Europe,Europe/Tallinn,era5,precip,1,211,36,36,2,0.06066350710900474
+extension,26038,Europe,Europe/Tallinn,era5,pressure,1,211,209,209,,0.16101287863177416
+extension,26038,Europe,Europe/Tallinn,era5,solar,1,211,0,0,,0.0
+extension,26038,Europe,Europe/Tallinn,power,precip,1,211,97,97,1,0.08350710900473934
+extension,26038,Europe,Europe/Tallinn,power,pressure,1,211,210,210,,0.16428212789339927
+extension,26038,Europe,Europe/Tallinn,power,solar,1,211,0,0,,0.0
+extension,26730,Europe,Europe/Vilnius,era5,precip,1,218,55,55,1,0.13119266055045872
+extension,26730,Europe,Europe/Vilnius,era5,pressure,1,218,217,217,,0.15961959845765192
+extension,26730,Europe,Europe/Vilnius,era5,solar,1,218,0,0,,0.0
+extension,26730,Europe,Europe/Vilnius,power,precip,1,218,139,139,5,0.09807339449541284
+extension,26730,Europe,Europe/Vilnius,power,pressure,1,218,215,215,,0.16329221513096662
+extension,26730,Europe,Europe/Vilnius,power,solar,1,218,0,0,,0.0
+linked,27612,Europe,Europe/Moscow,era5,precip,1,66,15,15,0,0.05151515151515152
+linked,27612,Europe,Europe/Moscow,era5,pressure,1,66,66,66,,0.1849747474747475
+linked,27612,Europe,Europe/Moscow,era5,solar,1,66,0,0,,0.0
+linked,27612,Europe,Europe/Moscow,power,precip,1,66,39,39,0,0.047424242424242424
+linked,27612,Europe,Europe/Moscow,power,pressure,1,66,63,63,,0.1842550505050505
+linked,27612,Europe,Europe/Moscow,power,solar,1,66,0,0,,0.0
+linked,34560,Europe,Europe/Volgograd,era5,precip,1,64,10,10,0,0.065625
+linked,34560,Europe,Europe/Volgograd,era5,pressure,1,64,64,64,,0.19877151268115942
+linked,34560,Europe,Europe/Volgograd,era5,solar,1,64,0,0,,0.0
+linked,34560,Europe,Europe/Volgograd,power,precip,1,64,36,36,2,0.1075
+linked,34560,Europe,Europe/Volgograd,power,pressure,1,64,63,63,,0.20571218297101448
+linked,34560,Europe,Europe/Volgograd,power,solar,1,64,0,0,,0.0
+extension,41923,Asia,Asia/Dhaka,era5,precip,1,195,69,69,0,0.23076923076923078
+extension,41923,Asia,Asia/Dhaka,era5,pressure,1,195,189,189,,0.04019323671497585
+extension,41923,Asia,Asia/Dhaka,era5,solar,1,195,0,0,,0.0
+extension,41923,Asia,Asia/Dhaka,power,precip,1,195,111,111,1,0.2235897435897436
+extension,41923,Asia,Asia/Dhaka,power,pressure,1,195,190,190,,0.042123745819398
+extension,41923,Asia,Asia/Dhaka,power,solar,1,195,0,0,,0.0
+extension,43466,Asia,Asia/Colombo,era5,precip,0,363,169,0,0,0.1721763085399449
+extension,43466,Asia,Asia/Colombo,era5,pressure,0,363,346,346,,0.0313475665748393
+extension,43466,Asia,Asia/Colombo,era5,solar,0,363,0,0,,0.0
+extension,43466,Asia,Asia/Colombo,power,precip,0,363,296,0,1,0.06958677685950414
+extension,43466,Asia,Asia/Colombo,power,pressure,0,363,346,346,,0.02964876033057851
+extension,43466,Asia,Asia/Colombo,power,solar,0,363,0,0,,0.0
+linked,47058,Asia,Asia/Pyongyang,era5,precip,0,241,38,0,2,0.15103734439834024
+linked,47058,Asia,Asia/Pyongyang,era5,pressure,0,241,237,237,,0.11791448674003248
+linked,47058,Asia,Asia/Pyongyang,era5,solar,0,241,0,0,,0.0
+linked,47058,Asia,Asia/Pyongyang,power,precip,0,241,108,0,2,0.11759336099585062
+linked,47058,Asia,Asia/Pyongyang,power,pressure,0,241,236,236,,0.11623519153286427
+linked,47058,Asia,Asia/Pyongyang,power,solar,0,241,0,0,,0.0
+linked,60156,Africa,Africa/Casablanca,era5,precip,1,815,59,59,5,0.041226993865030676
+linked,60156,Africa,Africa/Casablanca,era5,pressure,1,815,798,798,,0.07457451764915089
+linked,60156,Africa,Africa/Casablanca,era5,solar,1,815,0,0,,0.0
+linked,60156,Africa,Africa/Casablanca,power,precip,1,815,204,204,4,0.04007361963190185
+linked,60156,Africa,Africa/Casablanca,power,pressure,1,815,806,806,,0.07792584689250467
+linked,60156,Africa,Africa/Casablanca,power,solar,1,815,0,0,,0.0
+extension,60715,Africa,Africa/Tunis,era5,precip,1,218,14,14,2,0.060550458715596334
+extension,60715,Africa,Africa/Tunis,era5,pressure,1,218,216,216,,0.08354617072197845
+extension,60715,Africa,Africa/Tunis,era5,solar,1,218,0,0,,0.0
+extension,60715,Africa,Africa/Tunis,power,precip,1,218,52,52,3,0.08779816513761468
+extension,60715,Africa,Africa/Tunis,power,pressure,1,218,212,212,,0.08659287328812658
+extension,60715,Africa,Africa/Tunis,power,solar,1,218,0,0,,0.0
+extension,61990,Africa,Indian/Mauritius,era5,precip,1,87,55,55,2,0.25517241379310346
+extension,61990,Africa,Indian/Mauritius,era5,pressure,1,87,81,81,,0.040810344827586206
+extension,61990,Africa,Indian/Mauritius,era5,solar,1,87,0,0,,0.0
+extension,61990,Africa,Indian/Mauritius,power,precip,1,87,73,73,1,0.1135632183908046
+extension,61990,Africa,Indian/Mauritius,power,pressure,1,87,86,86,,0.043988505747126434
+extension,61990,Africa,Indian/Mauritius,power,solar,1,87,0,0,,0.0
+linked,62010,Africa,Africa/Tripoli,era5,precip,1,285,35,35,2,0.045263157894736845
+linked,62010,Africa,Africa/Tripoli,era5,pressure,1,285,280,280,,0.1375506992117976
+linked,62010,Africa,Africa/Tripoli,era5,solar,1,285,0,0,,0.0
+linked,62010,Africa,Africa/Tripoli,power,precip,1,285,67,67,5,0.07698245614035089
+linked,62010,Africa,Africa/Tripoli,power,pressure,1,285,282,282,,0.1365287312484109
+linked,62010,Africa,Africa/Tripoli,power,solar,1,285,0,0,,0.0
+linked,62366,Africa,Africa/Cairo,era5,precip,1,563,0,0,0,0.0
+linked,62366,Africa,Africa/Cairo,era5,pressure,1,563,552,552,,0.05623785620511237
+linked,62366,Africa,Africa/Cairo,era5,solar,1,563,0,0,,0.0
+linked,62366,Africa,Africa/Cairo,power,precip,1,563,2,2,0,0.0003197158081705151
+linked,62366,Africa,Africa/Cairo,power,pressure,1,563,550,550,,0.05628465518572862
+linked,62366,Africa,Africa/Cairo,power,solar,1,563,0,0,,0.0
+linked,62721,Africa,Africa/Khartoum,era5,precip,1,424,19,19,4,0.03490566037735849
+linked,62721,Africa,Africa/Khartoum,era5,pressure,1,424,419,419,,0.04160220125786163
+linked,62721,Africa,Africa/Khartoum,era5,solar,1,424,0,0,,0.0
+linked,62721,Africa,Africa/Khartoum,power,precip,1,424,42,42,0,0.020849056603773584
+linked,62721,Africa,Africa/Khartoum,power,pressure,1,424,411,411,,0.036806603773584905
+linked,62721,Africa,Africa/Khartoum,power,solar,1,424,0,0,,0.0
+linked,76595,North America,America/Cancun,era5,precip,1,131,8,8,1,0.012213740458015267
+linked,76595,North America,America/Cancun,era5,pressure,1,131,125,125,,0.07072419515433123
+linked,76595,North America,America/Cancun,era5,solar,1,131,0,0,,0.0
+linked,76595,North America,America/Cancun,power,precip,1,131,85,85,1,0.14419847328244276
+linked,76595,North America,America/Cancun,power,pressure,1,131,130,130,,0.07017496404469521
+linked,76595,North America,America/Cancun,power,solar,1,131,0,0,,0.0
+extension,78409,North America,America/Port-au-Prince,era5,precip,1,210,76,76,4,0.1419047619047619
+extension,78409,North America,America/Port-au-Prince,era5,pressure,1,210,202,202,,0.03712791580400276
+extension,78409,North America,America/Port-au-Prince,era5,solar,1,210,0,0,,0.0
+extension,78409,North America,America/Port-au-Prince,power,precip,1,210,191,191,4,0.10866666666666666
+extension,78409,North America,America/Port-au-Prince,power,pressure,1,210,204,204,,0.040555314009661836
+extension,78409,North America,America/Port-au-Prince,power,solar,1,210,0,0,,0.0
+extension,78641,North America,America/Guatemala,era5,precip,1,154,33,33,0,0.1090909090909091
+extension,78641,North America,America/Guatemala,era5,pressure,1,154,148,148,,0.029659326181065312
+extension,78641,North America,America/Guatemala,era5,solar,1,154,0,0,,0.0
+extension,78641,North America,America/Guatemala,power,precip,1,154,146,146,1,0.25857142857142856
+extension,78641,North America,America/Guatemala,power,pressure,1,154,149,149,,0.028281761716544326
+extension,78641,North America,America/Guatemala,power,solar,1,154,0,0,,0.0
+linked,80415,South America,America/Caracas,era5,precip,0,244,27,0,0,0.03647540983606558
+linked,80415,South America,America/Caracas,era5,pressure,0,244,234,234,,0.025578373722974578
+linked,80415,South America,America/Caracas,era5,solar,0,244,0,0,,0.0
+linked,80415,South America,America/Caracas,power,precip,0,244,211,0,1,0.06315573770491803
+linked,80415,South America,America/Caracas,power,pressure,0,244,235,235,,0.028906806842480398
+linked,80415,South America,America/Caracas,power,solar,0,244,0,0,,0.0
+extension,82917,South America,America/Rio_Branco,era5,precip,1,363,79,79,2,0.15619834710743802
+extension,82917,South America,America/Rio_Branco,era5,pressure,1,363,351,351,,0.043422865013774105
+extension,82917,South America,America/Rio_Branco,era5,solar,1,363,0,0,,0.0
+extension,82917,South America,America/Rio_Branco,power,precip,1,363,252,252,3,0.22592286501377412
+extension,82917,South America,America/Rio_Branco,power,pressure,1,363,346,346,,0.0384297520661157
+extension,82917,South America,America/Rio_Branco,power,solar,1,363,0,0,,0.0
+linked,83780,South America,America/Sao_Paulo,era5,precip,1,72,12,12,0,0.08888888888888889
+linked,83780,South America,America/Sao_Paulo,era5,pressure,1,72,72,72,,0.06630183172302738
+linked,83780,South America,America/Sao_Paulo,era5,solar,1,72,0,0,,0.0
+linked,83780,South America,America/Sao_Paulo,power,precip,1,72,53,53,1,0.3720833333333333
+linked,83780,South America,America/Sao_Paulo,power,pressure,1,72,72,72,,0.073840076489533
+linked,83780,South America,America/Sao_Paulo,power,solar,1,72,0,0,,0.0
+extension,86580,South America,America/Montevideo,era5,precip,1,168,12,12,2,0.15357142857142858
+extension,86580,South America,America/Montevideo,era5,pressure,1,168,168,168,,0.13978787094547965
+extension,86580,South America,America/Montevideo,era5,solar,1,168,0,0,,0.0
+extension,86580,South America,America/Montevideo,power,precip,1,168,64,64,1,0.30023809523809525
+extension,86580,South America,America/Montevideo,power,pressure,1,168,164,164,,0.14243702553485163
+extension,86580,South America,America/Montevideo,power,solar,1,168,0,0,,0.0
+linked,91680,Oceania,Pacific/Fiji,era5,precip,1,8,4,4,0,0.475
+linked,91680,Oceania,Pacific/Fiji,era5,pressure,1,8,8,8,,0.0490625
+linked,91680,Oceania,Pacific/Fiji,era5,solar,1,8,0,0,,0.0
+linked,91680,Oceania,Pacific/Fiji,power,precip,1,8,7,7,0,0.62
+linked,91680,Oceania,Pacific/Fiji,power,pressure,1,8,8,8,,0.058854166666666666
+linked,91680,Oceania,Pacific/Fiji,power,solar,1,8,0,0,,0.0
+linked,91759,Oceania,Pacific/Apia,era5,precip,1,188,125,125,1,0.4308510638297872
+linked,91759,Oceania,Pacific/Apia,era5,pressure,1,188,181,181,,0.03868304810360777
+linked,91759,Oceania,Pacific/Apia,era5,solar,1,188,0,0,,0.0
+linked,91759,Oceania,Pacific/Apia,power,precip,1,188,150,150,0,0.21904255319148935
+linked,91759,Oceania,Pacific/Apia,power,pressure,1,188,177,177,,0.03881687480727721
+linked,91759,Oceania,Pacific/Apia,power,solar,1,188,0,0,,0.0
+extension,93987,Oceania,Pacific/Chatham,era5,precip,0,30,5,0,0,0.12000000000000001
+extension,93987,Oceania,Pacific/Chatham,era5,pressure,0,30,30,30,,0.15857222222222223
+extension,93987,Oceania,Pacific/Chatham,era5,solar,0,30,0,0,,0.0
+extension,93987,Oceania,Pacific/Chatham,power,precip,0,30,21,0,0,0.112
+extension,93987,Oceania,Pacific/Chatham,power,pressure,0,30,30,30,,0.1561891304347826
+extension,93987,Oceania,Pacific/Chatham,power,solar,0,30,0,0,,0.0
+extension,94610,Oceania,Australia/Perth,era5,precip,1,147,5,5,0,0.0217687074829932
+extension,94610,Oceania,Australia/Perth,era5,pressure,1,147,147,147,,0.11247436655821749
+extension,94610,Oceania,Australia/Perth,era5,solar,1,147,0,0,,0.0
+extension,94610,Oceania,Australia/Perth,power,precip,1,147,24,24,0,0.028095238095238093
+extension,94610,Oceania,Australia/Perth,power,pressure,1,147,144,144,,0.11415562456866805
+extension,94610,Oceania,Australia/Perth,power,solar,1,147,0,0,,0.0

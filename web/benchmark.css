@@ -1,0 +1,15 @@
+.credit{font-size:13px;margin:0 0 14px;color:var(--muted)}
+#numbers strong{font-size:25px}#numbers div{min-width:0}
+#chart .measure{display:grid;grid-template-columns:120px 1fr 74px;gap:10px;align-items:center;font-size:13px;padding:3px 0}
+#chart .track{position:relative;height:12px;border-radius:3px;background:var(--wash)}
+#chart .track span{display:block;height:100%;background:var(--fill);border-radius:3px}
+#chart .track .green{background:var(--teal)}
+#chart .track .ref{position:absolute;top:-4px;height:20px;background:var(--warm);opacity:.25}
+#chart .track .mark{position:absolute;height:22px;top:-5px;transform:translateX(-50%);width:3px;background:var(--teal)}
+#chart .axis{display:flex;justify-content:space-between;margin:0 84px 0 130px;color:var(--muted);font:11px var(--mono)}
+#chart .marks{display:flex;flex-wrap:wrap;gap:3px}
+#chart .marks span{width:9px;height:13px;background:var(--fill);border-radius:2px}
+#chart .marks.p span{background:var(--teal)}#chart .marks.both span{background:var(--warm)}
+#rows td.up,#rows td.down{background:var(--wash);font-weight:650;color:var(--teal)}#rows td.down{color:var(--warm)}
+#mode{max-width:100%}#controls5 label{min-width:0}
+@media(max-width:540px){#numbers strong{font-size:17px}#chart .measure{grid-template-columns:74px minmax(48px,1fr) 51px;font-size:11px;gap:6px}#chart .axis{margin:0 57px 0 80px}#callout b{font-size:12px}#tabs button{padding:0 7px}#tabs{gap:5px}#chart .marks span{width:6px;height:9px}#chart code{font-size:10px}#limit{overflow-wrap:anywhere}}

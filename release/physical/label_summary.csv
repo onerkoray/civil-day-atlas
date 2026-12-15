@@ -1,0 +1,5 @@
+cohort,metric,n,decision_flips,direction_flips,wet_flips,mean_gap
+extension,precip,1971,202,225,23,0.09700659563673261
+extension,solar,1971,0,0,,0.0
+linked,precip,2616,89,100,21,0.03746177370030581
+linked,solar,2616,0,0,,0.0

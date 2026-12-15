@@ -1,0 +1,12 @@
+/target/
+__pycache__/
+/.venv/
+/.ruff_cache/
+/build/
+/python/dist/
+*.egg-info/
+/python/build/
+/.mypy_cache/
+
+/dist/
+/.vercel/

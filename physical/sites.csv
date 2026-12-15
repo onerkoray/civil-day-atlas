@@ -1,0 +1,40 @@
+cohort,site,name,region,zone,year,lat,lon
+linked,27612,Moskva,Europe,Europe/Moscow,2014,55.8333,37.6167
+linked,34560,Volgograd,Europe,Europe/Volgograd,2018,48.7833,44.3667
+linked,47058,Pyongyang,Asia,Asia/Pyongyang,2018,39.0333,125.7833
+linked,60156,Nouasseur,Africa,Africa/Casablanca,2010,33.3667,-7.5833
+linked,60156,Nouasseur,Africa,Africa/Casablanca,2011,33.3667,-7.5833
+linked,60156,Nouasseur,Africa,Africa/Casablanca,2012,33.3667,-7.5833
+linked,60156,Nouasseur,Africa,Africa/Casablanca,2013,33.3667,-7.5833
+linked,60156,Nouasseur,Africa,Africa/Casablanca,2014,33.3667,-7.5833
+linked,60156,Nouasseur,Africa,Africa/Casablanca,2015,33.3667,-7.5833
+linked,60156,Nouasseur,Africa,Africa/Casablanca,2016,33.3667,-7.5833
+linked,60156,Nouasseur,Africa,Africa/Casablanca,2018,33.3667,-7.5833
+linked,60156,Nouasseur,Africa,Africa/Casablanca,2019,33.3667,-7.5833
+linked,62010,Tripoli Inter-National Airport,Africa,Africa/Tripoli,2012,32.6667,13.15
+linked,62010,Tripoli Inter-National Airport,Africa,Africa/Tripoli,2013,32.6667,13.15
+linked,62010,Tripoli Inter-National Airport,Africa,Africa/Tripoli,2014,32.6667,13.15
+linked,62366,Cairo International Airport,Africa,Africa/Cairo,2010,30.1333,31.4
+linked,62366,Cairo International Airport,Africa,Africa/Cairo,2011,30.1333,31.4
+linked,62366,Cairo International Airport,Africa,Africa/Cairo,2012,30.1333,31.4
+linked,62366,Cairo International Airport,Africa,Africa/Cairo,2014,30.1333,31.4
+linked,62366,Cairo International Airport,Africa,Africa/Cairo,2016,30.1333,31.4
+linked,62721,Khartoum,Africa,Africa/Khartoum,2017,15.6,32.55
+linked,62721,Khartoum,Africa,Africa/Khartoum,2018,15.6,32.55
+linked,76595,Cancun,North America,America/Cancun,2015,21.0333,-87.4167
+linked,80415,Caracas / Maiquetia Aerop. Intl. Simon Bolivar,South America,America/Caracas,2016,10.6,-66.9833
+linked,83780,Sao Paulo/Congonhas Aeroporto,South America,America/Sao_Paulo,2019,-23.6167,-46.65
+linked,91680,Nandi,Oceania,Pacific/Fiji,2018,-17.75,177.45
+linked,91759,Faleolo Intl / Apia,Oceania,Pacific/Apia,2011,-13.8167,-172.0
+extension,60715,Tunis-Carthage,Africa,Africa/Tunis,2006,36.8333,10.2333
+extension,61990,Plaisance Mauritius,Africa,Indian/Mauritius,2009,-20.4333,57.6667
+extension,78641,Guatemala Aeropuertola Aurora,North America,America/Guatemala,2006,14.5833,-90.5167
+extension,78409,Cap-Haitien,North America,America/Port-au-Prince,2005,19.75,-72.1833
+extension,86580,Carrasco,South America,America/Montevideo,2005,-34.8333,-56.0
+extension,82917,Rio Branco,South America,America/Rio_Branco,2009,-10.0,-67.8
+extension,43466,Colombo,Asia,Asia/Colombo,2007,6.9,79.8667
+extension,41923,Dhaka,Asia,Asia/Dhaka,2009,23.7667,90.3833
+extension,26038,Tallin / Harku,Europe,Europe/Tallinn,2002,59.3833,24.5833
+extension,26730,Vilnius,Europe,Europe/Vilnius,2004,54.6333,25.1
+extension,94610,Perth Airport,Oceania,Australia/Perth,2007,-31.9,116.0
+extension,93987,Chatham Islands Aws,Oceania,Pacific/Chatham,2008,-43.95,-176.5667

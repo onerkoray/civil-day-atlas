@@ -1,0 +1,30 @@
+eligible | matched | ever_changed | ever_duration | membership_only | net_changed | returned
+5591080 | 307 | 22841 | 231 | 22610 | 22840 | 1
+
+steps | active | changes | duration | same_length | hourly_count_changed
+32 | 12 | 22843 | 232 | 22611 | 231
+
+first | latest | always | ever
+100 | 101 | 100 | 101
+
+zone | start_date | version | old_s | new_s | old_ticks | new_ticks
+Asia/Tehran | 1977-10-20 | 2022b | 86400 | 88200 | 24 | 24
+Asia/Tehran | 1979-05-27 | 2022b | 86400 | 82800 | 24 | 23
+Asia/Tehran | 1979-05-27 | 2026d | 82800 | 86400 | 23 | 24
+
+previous | version | matched | eligible | changed | duration | outside_roster
+2021e | 2022a | 338 | 6157202 | 22 | 22 | 18
+2022f | 2022g | 311 | 5664128 | 8927 | 100 | 1478
+2020a | 2026f | 308 | 5609066 | 40826 | 230 | 17986
+
+zone | eligible | changed | duration
+Antarctica/Vostok | 17986 | 17986 | 0
+
+previous | version | zone | start_date | until_date | n_dates | old_window | new_window
+2024a | 2024b | America/Cancun | 1983-01-04 | 1996-04-07 | 4842 | 18000:104400 | 21600:108000
+2021a | 2021b | Pacific/Niue | 1970-01-01 | 1978-10-01 | 3195 | 41400:127800 | 39600:126000
+2021a | 2021b | America/Guyana | 1991-01-01 | 1992-03-29 | 453 | 14400:100800 | 10800:97200
+
+zone | editions | windows
+Asia/Tehran | 33 | 2
+

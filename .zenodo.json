@@ -1,0 +1,12 @@
+{
+  "title": "Civil Day Atlas. Local date duration, sampling coverage and historical revisions",
+  "upload_type": "dataset",
+  "description": "<p>Exact duration, wall-clock gaps and repeats, UTC intervals and sample counts for every local date in 312 IANA time zone identifiers, 1970–2025, with revisions across 219 tz database editions, the civilday Python package and nine studies on observed and reanalysed weather data. Offline readers included.</p>",
+  "creators": [{"name": "Öner, Koray"}],
+  "version": "1.2.0",
+  "publication_date": "2026-12-15",
+  "language": "eng",
+  "keywords": ["civil time", "time zones", "tzdata", "daily aggregation", "measurement error", "time series", "precipitation", "temperature"],
+  "notes": "Code and documentation MIT. Calendar, revision and synthetic data CC0 1.0. Weather data and empirical results of studies 04–09 CC BY 4.0 with the source notices in observations/, coverage/, depth/, physical/, inference/ and benchmarks/. Direct Canadian observations: Open Government Licence – Canada.",
+  "license": "cc-by-4.0"
+}

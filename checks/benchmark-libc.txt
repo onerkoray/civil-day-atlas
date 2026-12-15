@@ -1,0 +1,2 @@
+42272064
+PASS glibc localtime_r on 146,778 edition-dates and 42,272,064 quarter-hour labels

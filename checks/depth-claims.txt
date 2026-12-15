@@ -1,0 +1,107 @@
+status | identifiers
+eligible | 319
+incomplete | 149
+
+stable_identifiers | affected | ever_revised | endpoints | reverted | revisions
+319 | 93 | 59840 | 53731 | 6109 | 65982
+
+transitions | active | changes | same_length | different_length
+218 | 57 | 65982 | 65000 | 982
+
+zone | ever | endpoint | returned | changes
+America/Cancun | 5809 | 374 | 5435 | 11248
+America/Cuiaba | 126 | 0 | 126 | 252
+Asia/Aqtau | 859 | 744 | 115 | 977
+Asia/Aqtobe | 315 | 200 | 115 | 430
+Asia/Almaty | 131 | 16 | 115 | 246
+Pacific/Easter | 239 | 168 | 71 | 320
+
+n | early | later | early_only | both | later_only
+2460129 | 77764 | 14797 | 62968 | 14796 | 1
+
+year | zone | start_date | until_date | days | early_window | late_window | reference_window
+2002 | Asia/Karachi | 2002-10-06 | 2002-10-07 | 1 | -18000:68400 | -21600:-21540|-18000:68400 | -18000:68400
+
+prefix | identifier_years | tested | early_diff | late_diff
+Africa | 918 | 335273 | 5168 | 271
+America | 2252 | 822475 | 18123 | 14
+Antarctica | 170 | 62088 | 10694 | 7336
+Arctic | 18 | 6574 | 0 | 0
+Asia | 1269 | 463466 | 29819 | 4254
+Atlantic | 173 | 63183 | 456 | 0
+Australia | 191 | 69757 | 384 | 0
+Europe | 915 | 334178 | 5036 | 0
+Indian | 198 | 72314 | 669 | 0
+Pacific | 632 | 230821 | 7415 | 2922
+
+zone | residual
+Antarctica/Vostok | 6209
+Asia/Urumqi | 3652
+Pacific/Fakaofo | 2922
+Antarctica/Macquarie | 1105
+Asia/Qyzylorda | 305
+Africa/El_Aaiun | 271
+
+zone | early | targeted | complete | changed
+Africa/Cairo | 563 | 563 | 493 | 470
+Africa/Casablanca | 818 | 815 | 0 | 0
+Africa/Khartoum | 427 | 424 | 231 | 184
+Africa/Tripoli | 289 | 285 | 20 | 18
+America/Cancun | 132 | 131 | 0 | 0
+America/Caracas | 245 | 244 | 103 | 53
+America/Sao_Paulo | 73 | 72 | 67 | 50
+Asia/Pyongyang | 242 | 241 | 0 | 0
+Europe/Moscow | 67 | 66 | 0 | 0
+Europe/Volgograd | 65 | 64 | 64 | 53
+Pacific/Apia | 191 | 188 | 10 | 4
+Pacific/Fiji | 8 | 8 | 8 | 7
+
+step_h | targeted | complete | changed
+1 | 3101 | 996 | 839
+3 | 3101 | 1463 | 799
+6 | 3101 | 1570 | 0
+
+complete | changed
+744 | 672
+
+step_h | origin_h | n | grids | changed | mae_c
+1 | 0 | 996 | 996 | 839 | 0.05716057709097258
+3 | 0 | 996 | 724 | 654 | 0.11821153662268119
+3 | 1 | 996 | 133 | 74 | 0.01518574297188755
+3 | 2 | 996 | 139 | 110 | 0.0380530056734876
+6 | 0 | 996 | 0 | 0 | 0.0
+6 | 1 | 996 | 0 | 0 | 0.0
+6 | 2 | 996 | 131 | 103 | 0.07396251673360107
+6 | 3 | 996 | 724 | 654 | 0.23678714859437752
+6 | 4 | 996 | 133 | 74 | 0.0303714859437751
+6 | 5 | 996 | 8 | 7 | 0.0019076305220883532
+
+zone | probes | first_flag | last_flag
+America/Havana | 18 | 2004g | 2006n
+America/Iqaluit | 7 | 2000a | 2000g
+America/Merida | 4 | 2000e | 2000h
+America/Monterrey | 4 | 2000e | 2000h
+America/Pangnirtung | 7 | 2000a | 2000g
+America/Thule | 11 | 2000a | 2001c
+Asia/Amman | 8 | 2012h | 2013e
+Atlantic/Stanley | 9 | 2011f | 2011n
+Pacific/Fiji | 7 | 2000a | 2000g
+
+sample | identifiers | ever | endpoint | returned | changes | tested | early_diff | late_diff | complete | changed
+all | 319 | 59840 | 53731 | 6109 | 65982 | 2460129 | 77764 | 14797 | 996 | 839
+unflagged | 313 | 57981 | 51872 | 6109 | 64123 | 2407537 | 75456 | 14777 | 988 | 832
+
+zone | start_date | end_date | publisher | expected_min | observed_min | agrees
+Africa/Cairo | 2014-06-24 | 2014-06-29 | Microsoft | -60 | -60 | 1
+Africa/Casablanca | 2018-05-12 | 2018-05-14 | Microsoft | -60 | -60 | 1
+Africa/Khartoum | 2017-10-30 | 2017-11-02 | Time and Date | -60 | -60 | 1
+Africa/Khartoum | 2017-11-10 | 2017-11-12 | Microsoft | -60 | 0 | 0
+America/Cancun | 2015-04-04 | 2015-04-06 | Microsoft | 60 | 0 | 0
+America/Caracas | 2016-04-30 | 2016-05-02 | Microsoft | 30 | 30 | 1
+America/Sao_Paulo | 2019-10-01 | 2019-12-01 | Brazil MME | 0 | 0 | 1
+Asia/Pyongyang | 2018-05-03 | 2018-05-06 | Microsoft | 30 | 30 | 1
+Europe/Moscow | 2014-10-25 | 2014-10-27 | Microsoft | -60 | -60 | 1
+Europe/Volgograd | 2018-10-27 | 2018-10-29 | Microsoft | 60 | 60 | 1
+Pacific/Apia | 2011-12-29 | 2011-12-31 | Samoa MCIL | 1440 | 1440 | 1
+Pacific/Fiji | 2018-11-02 | 2018-11-05 | Government of Fiji | 60 | 60 | 1
+

@@ -1,0 +1,25 @@
+{
+  "zone": "America/St_Johns",
+  "period_s": 3600,
+  "rows": [
+    {
+      "date": "1988-10-29",
+      "observed": 26,
+      "aligned": 26,
+      "compatible_origins": 3540,
+      "seconds": 93540,
+      "status": "split"
+    },
+    {
+      "date": "1988-10-30",
+      "observed": 25,
+      "aligned": 24,
+      "compatible_origins": 60,
+      "seconds": 86460,
+      "status": "split"
+    }
+  ],
+  "individually_possible": true,
+  "shared_origins": 0,
+  "aligned_compatible": false
+}

@@ -1,0 +1,2305 @@
+[
+  {
+    "file": "power-27612-2014.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=37.6167&latitude=55.8333&start=20140101&end=20141231&format=JSON&time-standard=UTC",
+    "sha256": "ab6a61af8839ee281d69f18d3d7ad75a24c7c67924d1d8d011cf9fa0fd2673aa",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20140101",
+      "end": "20141231"
+    },
+    "messages": [],
+    "response_lat": 55.833,
+    "response_lon": 37.617,
+    "response_elevation": 184.06,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "fa02404861387249ad57c9d1276b4f74c1558c48987576978532c349e5b55101"
+  },
+  {
+    "file": "era5-27612-2014.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=55.8333&longitude=37.6167&start_date=2014-01-01&end_date=2014-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "20122973a1486058ed567285ddcca69f08e30d51db3a700de618a651d18f164d",
+    "timezone": "GMT",
+    "response_lat": 55.75,
+    "response_lon": 37.5,
+    "response_elevation": 158.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "ea9a821e997a8590e86861b1386447a62544392f1aeff7936966d41256e8c26f"
+  },
+  {
+    "file": "power-34560-2018.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=44.3667&latitude=48.7833&start=20180101&end=20181231&format=JSON&time-standard=UTC",
+    "sha256": "5169781e4e372911e0c92fa38c4defc505b4e04332e8fddbc6994f1d43c65735",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20180101",
+      "end": "20181231"
+    },
+    "messages": [],
+    "response_lat": 48.783,
+    "response_lon": 44.367,
+    "response_elevation": 82.73,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "0d9f0781b7c49819caf77b2c269ed0f905774ad4c2227c4ec3d74191781bcf57"
+  },
+  {
+    "file": "era5-34560-2018.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=48.7833&longitude=44.3667&start_date=2018-01-01&end_date=2018-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "8343f2e773b6dd8a7f5abb34b7689f3e15fdcc15448238f48b08601c582802c8",
+    "timezone": "GMT",
+    "response_lat": 48.75,
+    "response_lon": 44.25,
+    "response_elevation": 88.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "537b93c940235ed6c7f90a6682a6031493e2eccb77a836a251ad174d219d9b52"
+  },
+  {
+    "file": "power-47058-2018.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=125.7833&latitude=39.0333&start=20180101&end=20181231&format=JSON&time-standard=UTC",
+    "sha256": "55c44622376aba14b6ef9759b1f60c8f47dc7c04e7a3bca13f85a78c39e295d7",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20180101",
+      "end": "20181231"
+    },
+    "messages": [],
+    "response_lat": 39.033,
+    "response_lon": 125.783,
+    "response_elevation": 64.25,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "b0b9408e754a53a160ac379fa41e441006c5ef545496b01dfaf8a06a9292dd60"
+  },
+  {
+    "file": "era5-47058-2018.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.0333&longitude=125.7833&start_date=2018-01-01&end_date=2018-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "60a47db7ed990c01d1d82ca092559e35c1dc960d07a1d1df243c4a3f36a485f2",
+    "timezone": "GMT",
+    "response_lat": 39.0,
+    "response_lon": 125.75,
+    "response_elevation": 57.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "0cd97c1bedd448477baacd9a80533b53a8ef10c081890f396ce590b8ae07426f"
+  },
+  {
+    "file": "power-60156-2010.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-7.5833&latitude=33.3667&start=20100101&end=20101231&format=JSON&time-standard=UTC",
+    "sha256": "b4771eb1ddeca617b558561fc91a028c101eb918c7a43ccd0f43d4fbc532a42a",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20100101",
+      "end": "20101231"
+    },
+    "messages": [],
+    "response_lat": 33.367,
+    "response_lon": -7.583,
+    "response_elevation": 152.91,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "01538564945d418b7c86c0ac0c6c88f5635fe50f185abe5ea8e8db2c38374079"
+  },
+  {
+    "file": "era5-60156-2010.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3667&longitude=-7.5833&start_date=2010-01-01&end_date=2010-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "b78b666c892a53991a4caee27a50860b853e841b7e2bbb27350ec22f50403b25",
+    "timezone": "GMT",
+    "response_lat": 33.25,
+    "response_lon": -7.5,
+    "response_elevation": 274.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "ef12b6f58fc7ffa91c80356bff0ebe23cf2c25896fb5ac162eb37771f8e7efd5"
+  },
+  {
+    "file": "power-60156-2011.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-7.5833&latitude=33.3667&start=20110101&end=20111231&format=JSON&time-standard=UTC",
+    "sha256": "90b32b6fe0715376d64d2a60d32e182f074c94838959428a9acab65cdac625ab",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20110101",
+      "end": "20111231"
+    },
+    "messages": [],
+    "response_lat": 33.367,
+    "response_lon": -7.583,
+    "response_elevation": 152.91,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "f2d1e37ccacd4cbdef6eb9f0530371cb6aa65daf348aaa5cd40cafb54326380b"
+  },
+  {
+    "file": "era5-60156-2011.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3667&longitude=-7.5833&start_date=2011-01-01&end_date=2011-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "ea83027558d90e37235b86132d8abcea5d3c1e979579dbb59655d5a0dacf0298",
+    "timezone": "GMT",
+    "response_lat": 33.25,
+    "response_lon": -7.5,
+    "response_elevation": 274.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "bc339b5f12149b51481f9293c01f89a0e7f3ea9fed8fb870ebb42d2f71d2a23d"
+  },
+  {
+    "file": "power-60156-2012.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-7.5833&latitude=33.3667&start=20120101&end=20121231&format=JSON&time-standard=UTC",
+    "sha256": "82dd372083de4a84fa5a21ba6fe9c39ce6585eb40edf6109f1c0b34763b4b7b4",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20120101",
+      "end": "20121231"
+    },
+    "messages": [],
+    "response_lat": 33.367,
+    "response_lon": -7.583,
+    "response_elevation": 152.91,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "012f95e92d2aa1d74c936156e1928bec3875acae28ab0d5f3d69f9ae78c7654d"
+  },
+  {
+    "file": "era5-60156-2012.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3667&longitude=-7.5833&start_date=2012-01-01&end_date=2012-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "f92d255feb467d517d86d32e79c73bab8538fa9c89f564d8b06cd870ec7ad954",
+    "timezone": "GMT",
+    "response_lat": 33.25,
+    "response_lon": -7.5,
+    "response_elevation": 274.0,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "c3d55ba230a9a52d63f7b6ce45e0d1c2d156dbfc687735147ab69228bc9eda1e"
+  },
+  {
+    "file": "power-60156-2013.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-7.5833&latitude=33.3667&start=20130101&end=20131231&format=JSON&time-standard=UTC",
+    "sha256": "0df229153d4fda42e490175f25e069886c18b80a1df664d69098685ca51892b5",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20130101",
+      "end": "20131231"
+    },
+    "messages": [],
+    "response_lat": 33.367,
+    "response_lon": -7.583,
+    "response_elevation": 152.91,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "661ae780093a64f9017f406e70272ea0f5b74d3313c40da4f0d7cf2b7dc86dea"
+  },
+  {
+    "file": "era5-60156-2013.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3667&longitude=-7.5833&start_date=2013-01-01&end_date=2013-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "88efefb79b6332c5e0938adf9a73d159dcd443f64ec6cdf6eb06856c0787e072",
+    "timezone": "GMT",
+    "response_lat": 33.25,
+    "response_lon": -7.5,
+    "response_elevation": 274.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "eea3af961ceac786f8376c6f1ba30f2948e53b7de4ba5b31d79fb2db39986e06"
+  },
+  {
+    "file": "power-60156-2014.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-7.5833&latitude=33.3667&start=20140101&end=20141231&format=JSON&time-standard=UTC",
+    "sha256": "6f2d4469261ddc207e58798ebc17c82c0e77858aea442e2bf8f3e2ed658bff47",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20140101",
+      "end": "20141231"
+    },
+    "messages": [],
+    "response_lat": 33.367,
+    "response_lon": -7.583,
+    "response_elevation": 152.91,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "fce565cf74737ddfd409e39902b01b1e9d0f52596fd3b9ccd6cb98080124b3d3"
+  },
+  {
+    "file": "era5-60156-2014.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3667&longitude=-7.5833&start_date=2014-01-01&end_date=2014-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "fff19923721771879f7a689b739ea4b4c743e405c6822fd383eefc5da2b5515b",
+    "timezone": "GMT",
+    "response_lat": 33.25,
+    "response_lon": -7.5,
+    "response_elevation": 274.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "c31ab38797f0c5be908fd3c3653b8c7dc89bfb04c457f586331e68d5749f3a23"
+  },
+  {
+    "file": "power-60156-2015.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-7.5833&latitude=33.3667&start=20150101&end=20151231&format=JSON&time-standard=UTC",
+    "sha256": "00c4bd32160d902a19bafc7cc9f7d98f1221043b3ee029496f8679325cce0405",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20150101",
+      "end": "20151231"
+    },
+    "messages": [],
+    "response_lat": 33.367,
+    "response_lon": -7.583,
+    "response_elevation": 152.91,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "21c9f4dea4db3a7a46a4dc0fa20c1d0e9e46a1cde128570f0a8b3902fa75889a"
+  },
+  {
+    "file": "era5-60156-2015.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3667&longitude=-7.5833&start_date=2015-01-01&end_date=2015-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "01d91cd06d21babddbc31bc9d9fc080c30e415a76e2e2412133c8df02fa88087",
+    "timezone": "GMT",
+    "response_lat": 33.25,
+    "response_lon": -7.5,
+    "response_elevation": 274.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "9ae77e792e628a2aa77076a0663ce25f7a60513d87b28ff5a9c111d9e530ae42"
+  },
+  {
+    "file": "power-60156-2016.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-7.5833&latitude=33.3667&start=20160101&end=20161231&format=JSON&time-standard=UTC",
+    "sha256": "79284042246019a784b255d14079af264134cbea13607a6d63d0274f9eccb49d",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20160101",
+      "end": "20161231"
+    },
+    "messages": [],
+    "response_lat": 33.367,
+    "response_lon": -7.583,
+    "response_elevation": 152.91,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "04ebe24f339ef797d8dd7ed16fb47a081eb27e5baa7d24a828f517d9cc52c360"
+  },
+  {
+    "file": "era5-60156-2016.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3667&longitude=-7.5833&start_date=2016-01-01&end_date=2016-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "95fc716d241ab2bb1d34446f793e25360b7df875b129995d729fb0d9f3edf2d3",
+    "timezone": "GMT",
+    "response_lat": 33.25,
+    "response_lon": -7.5,
+    "response_elevation": 274.0,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "8fb9c16384e26943089b1830e75a89eb21c87a8fefdf839f62f92d01a84b4570"
+  },
+  {
+    "file": "power-60156-2018.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-7.5833&latitude=33.3667&start=20180101&end=20181231&format=JSON&time-standard=UTC",
+    "sha256": "97fb489349de681b95cfa31d58cdc207c687aca60a6ed0c3d241774f99eb2958",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20180101",
+      "end": "20181231"
+    },
+    "messages": [],
+    "response_lat": 33.367,
+    "response_lon": -7.583,
+    "response_elevation": 152.91,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "f86ebbc852c8e1492b991b2ea4842076a19bb47c99362637bbff7be79ba7d861"
+  },
+  {
+    "file": "era5-60156-2018.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3667&longitude=-7.5833&start_date=2018-01-01&end_date=2018-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "0b65e10cbd586c8eea0ebb0d7a6edd9852ae1abf6fc6c387cd7ac98f04226ee1",
+    "timezone": "GMT",
+    "response_lat": 33.25,
+    "response_lon": -7.5,
+    "response_elevation": 274.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "166eafd5c09ebbaeb8d8917a61d7bcf74f96d8f60feb3a6f1758f635f701a525"
+  },
+  {
+    "file": "power-60156-2019.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-7.5833&latitude=33.3667&start=20190101&end=20191231&format=JSON&time-standard=UTC",
+    "sha256": "0dd4dba96c4b3745a1028db8010def09ece847879436e00274c7b281ed741f29",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20190101",
+      "end": "20191231"
+    },
+    "messages": [],
+    "response_lat": 33.367,
+    "response_lon": -7.583,
+    "response_elevation": 152.91,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "e2145251c99d58b6e862373803e952a6eef1638c86efc3f9b4ab870c7da372f7"
+  },
+  {
+    "file": "era5-60156-2019.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3667&longitude=-7.5833&start_date=2019-01-01&end_date=2019-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "7c8487c2707da9e5eb9e4cdbefb230995b2a1206ac8a3856b0c0e57843636b78",
+    "timezone": "GMT",
+    "response_lat": 33.25,
+    "response_lon": -7.5,
+    "response_elevation": 274.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "703aa1409d40e3b1574363ba47624aed396736348ef85467700c454445c71152"
+  },
+  {
+    "file": "power-62010-2012.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=13.15&latitude=32.6667&start=20120101&end=20121231&format=JSON&time-standard=UTC",
+    "sha256": "14973f22de77a990f7ef2d7ddf8c6a3091c7e0bd172220982e8a8201fdbc546b",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20120101",
+      "end": "20121231"
+    },
+    "messages": [],
+    "response_lat": 32.667,
+    "response_lon": 13.15,
+    "response_elevation": 182.87,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "397cdb71eeab3c43af18919b9e9af3ba7061f3509a45680ac46e9e07fd813887"
+  },
+  {
+    "file": "era5-62010-2012.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.6667&longitude=13.15&start_date=2012-01-01&end_date=2012-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "e9e538d1fe3bfd960888b05b9b9ab5758774aaf5076f8e2bcac251b898efe515",
+    "timezone": "GMT",
+    "response_lat": 32.75,
+    "response_lon": 13.25,
+    "response_elevation": 53.0,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "f0b9f0695319cd89d9287ae565ef069630912041c1655ddf94fbfb12e5ffa139"
+  },
+  {
+    "file": "power-62010-2013.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=13.15&latitude=32.6667&start=20130101&end=20131231&format=JSON&time-standard=UTC",
+    "sha256": "8c30595652236bff64b3e924ce1d259e66e7ca9b2f1935fe655a8d998563c399",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20130101",
+      "end": "20131231"
+    },
+    "messages": [],
+    "response_lat": 32.667,
+    "response_lon": 13.15,
+    "response_elevation": 182.87,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "b3c75e2e40829dbbb18eb32747fbb5a03027f4bff4f26422f2d5e96e8bf14097"
+  },
+  {
+    "file": "era5-62010-2013.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.6667&longitude=13.15&start_date=2013-01-01&end_date=2013-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "9afdb4c7373a1c36d049d6f7c462d9e65ca6fc193418a3543027f81661873cd4",
+    "timezone": "GMT",
+    "response_lat": 32.75,
+    "response_lon": 13.25,
+    "response_elevation": 53.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "3f753b82184f5ca7519d96fe11a0c6c8674683321d7e359a3e17ed272211582a"
+  },
+  {
+    "file": "power-62010-2014.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=13.15&latitude=32.6667&start=20140101&end=20141231&format=JSON&time-standard=UTC",
+    "sha256": "05b6fb5a38b6ab25ea9dd090dfc5e1f4d46909ea41d86f82dcfd31a6e34fb30d",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20140101",
+      "end": "20141231"
+    },
+    "messages": [],
+    "response_lat": 32.667,
+    "response_lon": 13.15,
+    "response_elevation": 182.87,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "20947109e2fce9195ff0d6cbd9ee6b8425a54e091e550917009646286a95febf"
+  },
+  {
+    "file": "era5-62010-2014.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.6667&longitude=13.15&start_date=2014-01-01&end_date=2014-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "ea20431d7ce7747d74d3aa2f9e30bd2e2d9bf058e065efa50e7b3c3043029715",
+    "timezone": "GMT",
+    "response_lat": 32.75,
+    "response_lon": 13.25,
+    "response_elevation": 53.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "8c1d5e07b6701ab09dce87df2ca346178d30987850762cf70ac943441dd5d3d5"
+  },
+  {
+    "file": "power-62366-2010.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=31.4&latitude=30.1333&start=20100101&end=20101231&format=JSON&time-standard=UTC",
+    "sha256": "90b2525de568f09fc682c228b73aa48c37d667f02762c28bedc19798d7c51d7c",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20100101",
+      "end": "20101231"
+    },
+    "messages": [],
+    "response_lat": 30.133,
+    "response_lon": 31.4,
+    "response_elevation": 135.44,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "5875c3bddf7e12a62118842f5a83dc365aeeaf08dfc7790cc9f95f9f13964c17"
+  },
+  {
+    "file": "era5-62366-2010.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.1333&longitude=31.4&start_date=2010-01-01&end_date=2010-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "17af140aa8944052e8238cfa58b78071e7dc311fdbe1f6d02ee530a93ec18f87",
+    "timezone": "GMT",
+    "response_lat": 30.25,
+    "response_lon": 31.5,
+    "response_elevation": 96.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "a624666764a68b3601439e6f6f4758a17bad26104be7a04f04164749ebcfd356"
+  },
+  {
+    "file": "power-62366-2011.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=31.4&latitude=30.1333&start=20110101&end=20111231&format=JSON&time-standard=UTC",
+    "sha256": "29b8c06d2fd5465c571d045e9d83ece615cb5339d061789b86cfa33039cc4ef9",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20110101",
+      "end": "20111231"
+    },
+    "messages": [],
+    "response_lat": 30.133,
+    "response_lon": 31.4,
+    "response_elevation": 135.44,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "7a9fe32d7c35a2ccb260825806bd11dcd2b90470fde36fe15c2b33cca825c0d5"
+  },
+  {
+    "file": "era5-62366-2011.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.1333&longitude=31.4&start_date=2011-01-01&end_date=2011-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "f3e613151ce46434ea4e8babeb37c2063d46cc13dc9b39703bf7e5b9bd0ffd32",
+    "timezone": "GMT",
+    "response_lat": 30.25,
+    "response_lon": 31.5,
+    "response_elevation": 96.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "300b20eacb23a3af5de03f8f83626070d3fb86e60a63a3aab29e2eaa096983e0"
+  },
+  {
+    "file": "power-62366-2012.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=31.4&latitude=30.1333&start=20120101&end=20121231&format=JSON&time-standard=UTC",
+    "sha256": "6a0390942596361e715e4eeef6b510a77b77f0ad5762e21c7b3de92599ac8349",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20120101",
+      "end": "20121231"
+    },
+    "messages": [],
+    "response_lat": 30.133,
+    "response_lon": 31.4,
+    "response_elevation": 135.44,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "44662bfd22e76a430a988a60581d2e0b7094301cc55c4afc947c7fcbd00c8326"
+  },
+  {
+    "file": "era5-62366-2012.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.1333&longitude=31.4&start_date=2012-01-01&end_date=2012-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "d358349de4c47cc69c305781d60be7437e512238d8f8f723934f6beddf4e04c2",
+    "timezone": "GMT",
+    "response_lat": 30.25,
+    "response_lon": 31.5,
+    "response_elevation": 96.0,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "782717be8e7b0a00c066538faaab3375df3d4460d436aefb9039abdcdf5e0f9d"
+  },
+  {
+    "file": "power-62366-2014.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=31.4&latitude=30.1333&start=20140101&end=20141231&format=JSON&time-standard=UTC",
+    "sha256": "84c9c9e17249ae5a9ef69d4bd175e0d37c65f7fb86744359698875b3e842a89e",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20140101",
+      "end": "20141231"
+    },
+    "messages": [],
+    "response_lat": 30.133,
+    "response_lon": 31.4,
+    "response_elevation": 135.44,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "a05a94b7ab5803e3ec6a05520b090f84cea18182baa89e7b36d1d9a404b2de31"
+  },
+  {
+    "file": "era5-62366-2014.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.1333&longitude=31.4&start_date=2014-01-01&end_date=2014-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "94d35d4641f71aebb557a3a45418d952eb22ac9652fc9a919b9509ce5c63c1a8",
+    "timezone": "GMT",
+    "response_lat": 30.25,
+    "response_lon": 31.5,
+    "response_elevation": 96.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "72b14636b48951c153496b86c662821587cfb5acc71937749965d1626c60e05b"
+  },
+  {
+    "file": "power-62366-2016.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=31.4&latitude=30.1333&start=20160101&end=20161231&format=JSON&time-standard=UTC",
+    "sha256": "b5cf625f1b751c782fd8eb11983998cfa34a3be4fdf8a4defab43b6190c13067",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20160101",
+      "end": "20161231"
+    },
+    "messages": [],
+    "response_lat": 30.133,
+    "response_lon": 31.4,
+    "response_elevation": 135.44,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "d49aebc397b21379c284135f214c6f413e9e5651f61f58d4b17bafa00a18887c"
+  },
+  {
+    "file": "era5-62366-2016.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.1333&longitude=31.4&start_date=2016-01-01&end_date=2016-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "aced27b1f1afb19bfdabd8cd98e9603ec487e73bdbaa2e66b2adbae81e8b2b25",
+    "timezone": "GMT",
+    "response_lat": 30.25,
+    "response_lon": 31.5,
+    "response_elevation": 96.0,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "c28b4bf2f5d098142ef6548400b33c0d76ad388c9c8aa5631a9823c7a9cf719a"
+  },
+  {
+    "file": "power-62721-2017.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=32.55&latitude=15.6&start=20170101&end=20171231&format=JSON&time-standard=UTC",
+    "sha256": "96d00e1a290859e141bf038f3dfa75b13e7b47232b11cbdcb7e96da3bf00b6a4",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20170101",
+      "end": "20171231"
+    },
+    "messages": [],
+    "response_lat": 15.6,
+    "response_lon": 32.55,
+    "response_elevation": 407.76,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "2e825a3a8059369904854cbe12c6ce9c81a39c94e19aaeb765ca548c64c0ba10"
+  },
+  {
+    "file": "era5-62721-2017.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=15.6&longitude=32.55&start_date=2017-01-01&end_date=2017-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "d47354bbf86cd702d697f63d7e1384452d20e0f4508c317b359a140b4bee8d17",
+    "timezone": "GMT",
+    "response_lat": 15.5,
+    "response_lon": 32.5,
+    "response_elevation": 398.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "065a376a73e06d9c20947bd41e008c350695362a48a1d4610cae788ea26f306c"
+  },
+  {
+    "file": "power-62721-2018.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=32.55&latitude=15.6&start=20180101&end=20181231&format=JSON&time-standard=UTC",
+    "sha256": "caafbd91304a36687ef38206db006603a719f177363a2d98a048cc8c182b984a",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20180101",
+      "end": "20181231"
+    },
+    "messages": [],
+    "response_lat": 15.6,
+    "response_lon": 32.55,
+    "response_elevation": 407.76,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "702199564a15fbae90420367fe20c90705eba9910a4fcbebdd2add73cf3ae093"
+  },
+  {
+    "file": "era5-62721-2018.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=15.6&longitude=32.55&start_date=2018-01-01&end_date=2018-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "ee665a63fea1196873721a682d17bcf900b29b30733e57e92d4f5504677e7fa5",
+    "timezone": "GMT",
+    "response_lat": 15.5,
+    "response_lon": 32.5,
+    "response_elevation": 398.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "d9a298fb38d90caffcdb5a25e4676fbdd3891e92f25d0626e7d7ccd165df44d5"
+  },
+  {
+    "file": "power-76595-2015.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-87.4167&latitude=21.0333&start=20150101&end=20151231&format=JSON&time-standard=UTC",
+    "sha256": "496c68edb9f6dbe4a61de94e68dce8988984f9c579ee85af57feebc05fb92b99",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20150101",
+      "end": "20151231"
+    },
+    "messages": [],
+    "response_lat": 21.033,
+    "response_lon": -87.417,
+    "response_elevation": 16.61,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "e58367ceafc7bf98e16c2328283bb1c37048dae5634d6ea1deb15ef8f9ff42cd"
+  },
+  {
+    "file": "era5-76595-2015.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0333&longitude=-87.4167&start_date=2015-01-01&end_date=2015-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "304eec6108bb752d4bcc055e2f51f8b107933dd95ea8d8f3ab32e61f79fa5fb9",
+    "timezone": "GMT",
+    "response_lat": 21.0,
+    "response_lon": -87.5,
+    "response_elevation": 20.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "e4399175a9a69a1ea2b13d4aa482412d8eb9087c61b80678af97bec32c57b686"
+  },
+  {
+    "file": "power-80415-2016.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-66.9833&latitude=10.6&start=20160101&end=20161231&format=JSON&time-standard=UTC",
+    "sha256": "09d4633346a79cfdd883f689107d1419694bf2dd83eeb06a62d57138d5b1df98",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20160101",
+      "end": "20161231"
+    },
+    "messages": [],
+    "response_lat": 10.6,
+    "response_lon": -66.983,
+    "response_elevation": 581.07,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "e6958b6470ee7d759f21d0992009c168bc25c512ff6d8debaaf6ae7a4a000a24"
+  },
+  {
+    "file": "era5-80415-2016.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=10.6&longitude=-66.9833&start_date=2016-01-01&end_date=2016-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "f521a7c383cc758878d6082333c6e0f9edb54690192ce6fdd9520b75ad3fa171",
+    "timezone": "GMT",
+    "response_lat": 10.5,
+    "response_lon": -67.0,
+    "response_elevation": 728.0,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "0a6cf83ab3037e8509464148bb20b8f99c4ff45a3fa9d77af3e63904510d068a"
+  },
+  {
+    "file": "power-83780-2019.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-46.65&latitude=-23.6167&start=20190101&end=20191231&format=JSON&time-standard=UTC",
+    "sha256": "d3b60d1979a17a917fd3fafb2746d782bdd01fb04b97e55d41d0b9cf798b9415",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20190101",
+      "end": "20191231"
+    },
+    "messages": [],
+    "response_lat": -23.617,
+    "response_lon": -46.65,
+    "response_elevation": 790.19,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "6edb71031e8e1304ed3afaa416aab993aaa6c032525b161064345d438d1cf0e4"
+  },
+  {
+    "file": "era5-83780-2019.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.6167&longitude=-46.65&start_date=2019-01-01&end_date=2019-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "2f0c761534a01ae47fe23ca41903f34d0273b62c410320ac955f6b6a825295eb",
+    "timezone": "GMT",
+    "response_lat": -23.5,
+    "response_lon": -46.75,
+    "response_elevation": 790.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "9fcd941935d5bb438b8ea155c86addbd6331bc3e802742767b0e9fa66facddaf"
+  },
+  {
+    "file": "power-91680-2018.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=177.45&latitude=-17.75&start=20180101&end=20181231&format=JSON&time-standard=UTC",
+    "sha256": "798ab0988cd3f98ca4a08c933e7484627d4a85583bf9a2a32deaabf0bbc2e9e1",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20180101",
+      "end": "20181231"
+    },
+    "messages": [],
+    "response_lat": -17.75,
+    "response_lon": 177.45,
+    "response_elevation": 81.94,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "c474b5b5aeade615ed0ebd8d9275aa8fb60fcd11ad5b873b1bcd3876e7e59a51"
+  },
+  {
+    "file": "era5-91680-2018.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-17.75&longitude=177.45&start_date=2018-01-01&end_date=2018-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "c6a57ba220fdfb803fff8ac1910cdbb97807788ed39edf3b1b37cd841d958795",
+    "timezone": "GMT",
+    "response_lat": -17.75,
+    "response_lon": 177.5,
+    "response_elevation": 113.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "527151511aac222acb30961c7e97612ee458a115d4b190003266d8db54b35960"
+  },
+  {
+    "file": "power-91759-2011.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-172.0&latitude=-13.8167&start=20110101&end=20111231&format=JSON&time-standard=UTC",
+    "sha256": "305022d12c13daf15e0cf130940cda4ea4b70d552e0bd1e39cbefdc9cda353a1",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20110101",
+      "end": "20111231"
+    },
+    "messages": [],
+    "response_lat": -13.817,
+    "response_lon": -172.0,
+    "response_elevation": 62.99,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "9a18c6b04649b452b62e60d998e32ef24a9e4230d080c514a5f9c9fd343296a2"
+  },
+  {
+    "file": "era5-91759-2011.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-13.8167&longitude=-172.0&start_date=2011-01-01&end_date=2011-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "c80be87fa6fa0cda4d9fb90fc1bbd2f18500e08c795f964ed526382f11af9698",
+    "timezone": "GMT",
+    "response_lat": -13.75,
+    "response_lon": -172.0,
+    "response_elevation": 0.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "ae05d8277f8607340b08430f8b3de096f4b7c7904aaceca41863bf1fcbef3125"
+  },
+  {
+    "file": "power-60715-2006.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=10.2333&latitude=36.8333&start=20060101&end=20061231&format=JSON&time-standard=UTC",
+    "sha256": "679065985ad5e13fb41f1dfadb68ea55d010479f53d87dfea4889baef8a04d8e",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20060101",
+      "end": "20061231"
+    },
+    "messages": [],
+    "response_lat": 36.833,
+    "response_lon": 10.233,
+    "response_elevation": 54.49,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "ee4d6e2ceb7a33629e3b34e2de4a6b43bb276d159c99cd480bb38f66724062c8"
+  },
+  {
+    "file": "era5-60715-2006.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.8333&longitude=10.2333&start_date=2006-01-01&end_date=2006-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "303a38c5980b859cebff162a57c9653d611144888fe8dd429fce746f83b776df",
+    "timezone": "GMT",
+    "response_lat": 36.75,
+    "response_lon": 10.25,
+    "response_elevation": 67.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "eb14eea2ce5d5c8d986e8b0bceb0ba90b60e69607e2e50f83c453b3066ebab4a"
+  },
+  {
+    "file": "power-61990-2009.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=57.6667&latitude=-20.4333&start=20090101&end=20091231&format=JSON&time-standard=UTC",
+    "sha256": "75e5f51535b7e516c6d06cff011920742bb075e5dea214f966817a6eb53e73ac",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20090101",
+      "end": "20091231"
+    },
+    "messages": [],
+    "response_lat": -20.433,
+    "response_lon": 57.667,
+    "response_elevation": 82.74,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "bc8fe7e759a456678d98c99435bfce996d32eb912218a38e1456f920066de3c5"
+  },
+  {
+    "file": "era5-61990-2009.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.4333&longitude=57.6667&start_date=2009-01-01&end_date=2009-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "02defacf74a6c9e202383d0847cd91d81626e6164225bc4797110df3a1d4b2c7",
+    "timezone": "GMT",
+    "response_lat": -20.5,
+    "response_lon": 57.75,
+    "response_elevation": 0.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "8c2b48252b2aaa0e8d593597f68c232197754bc2462d7b506e944146766e2b70"
+  },
+  {
+    "file": "power-78641-2006.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-90.5167&latitude=14.5833&start=20060101&end=20061231&format=JSON&time-standard=UTC",
+    "sha256": "86485aca727277edc0978ec796e9a2366ccca2a66b7bc5be3cb08ab29d21e288",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20060101",
+      "end": "20061231"
+    },
+    "messages": [],
+    "response_lat": 14.583,
+    "response_lon": -90.517,
+    "response_elevation": 1156.37,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "886729613409af259008674b535661c8a25e979c3596b3015ebb86f546b8ac44"
+  },
+  {
+    "file": "era5-78641-2006.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=14.5833&longitude=-90.5167&start_date=2006-01-01&end_date=2006-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "4c6e671ca7c3240ad382864a642f50fe344c556d2c2d8734f9f53016efc5bbe1",
+    "timezone": "GMT",
+    "response_lat": 14.5,
+    "response_lon": -90.5,
+    "response_elevation": 1531.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "53bdbf38681b177700d1da2d49512f6781752223c1e875fad36492b02003ad13"
+  },
+  {
+    "file": "power-78409-2005.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-72.1833&latitude=19.75&start=20050101&end=20051231&format=JSON&time-standard=UTC",
+    "sha256": "d2052f0bb4fe483f06b305c6d2436624acdf112121eb0b9578f74af4890c162b",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20050101",
+      "end": "20051231"
+    },
+    "messages": [],
+    "response_lat": 19.75,
+    "response_lon": -72.183,
+    "response_elevation": 7.28,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "7c5138b2b557a07835747600b50e855ff56e48560eedf26d6600ce104fe67c50"
+  },
+  {
+    "file": "era5-78409-2005.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=19.75&longitude=-72.1833&start_date=2005-01-01&end_date=2005-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "7078d3e201c6f8f94640f543e1a7058c4218fc39bf7958b4fc18cd666941c784",
+    "timezone": "GMT",
+    "response_lat": 19.75,
+    "response_lon": -72.25,
+    "response_elevation": 0.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "5f0919edc0da8bed7c7e01efa3c335819e71b23e7ff4d8045a69f29d49bcb9e8"
+  },
+  {
+    "file": "power-86580-2005.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-56.0&latitude=-34.8333&start=20050101&end=20051231&format=JSON&time-standard=UTC",
+    "sha256": "1c7106c73d9350afe4fe02391a041115319ec9afc3c475448d685abb12f6f91a",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20050101",
+      "end": "20051231"
+    },
+    "messages": [],
+    "response_lat": -34.833,
+    "response_lon": -56.0,
+    "response_elevation": 9.87,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "4f9657d741cb7dfd500ca739b7e02dc51c5e0617ea8ad5992a8d687b64e9dbc5"
+  },
+  {
+    "file": "era5-86580-2005.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-34.8333&longitude=-56.0&start_date=2005-01-01&end_date=2005-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "6d91a265e61fb9f01b1e02650265d12c11745a4262e6592a3182915bc49e3b1b",
+    "timezone": "GMT",
+    "response_lat": -34.75,
+    "response_lon": -56.0,
+    "response_elevation": 27.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "954053234dfa5bc3adeda8efb9cac44b2f3841de863fdbde7cb92616fc0fe4db"
+  },
+  {
+    "file": "power-82917-2009.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-67.8&latitude=-10.0&start=20090101&end=20091231&format=JSON&time-standard=UTC",
+    "sha256": "7ca9e4794fd9e15ac9a37e27e319c53d286572ccaf22e597cabde9d6692e7368",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20090101",
+      "end": "20091231"
+    },
+    "messages": [],
+    "response_lat": -10.0,
+    "response_lon": -67.8,
+    "response_elevation": 172.84,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "82d4abc698764d4d6b121bc49d3eb08c45bcab29a5fb824a9717b6af2e92a0da"
+  },
+  {
+    "file": "era5-82917-2009.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-10.0&longitude=-67.8&start_date=2009-01-01&end_date=2009-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "dfc0650b96edf5b1599b2ee8c10178273ff0b90609f37868d2e238dc51258e55",
+    "timezone": "GMT",
+    "response_lat": -10.0,
+    "response_lon": -67.75,
+    "response_elevation": 165.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "2ea30b8f987e903f55875c6ffe96eaedf07014a32e4778cc3218a712dcede057"
+  },
+  {
+    "file": "power-43466-2007.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=79.8667&latitude=6.9&start=20070101&end=20071231&format=JSON&time-standard=UTC",
+    "sha256": "6eef5678c06eda2502e3175c9b3c1b6998d054e5358029940a9e5ad21742c3bc",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20070101",
+      "end": "20071231"
+    },
+    "messages": [],
+    "response_lat": 6.9,
+    "response_lon": 79.867,
+    "response_elevation": 123.66,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "93032ee323ba80401bfe3662abfca4314625cdc9aab3786155534bd1cd4782c9"
+  },
+  {
+    "file": "era5-43466-2007.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=6.9&longitude=79.8667&start_date=2007-01-01&end_date=2007-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "1c26d06b5c59a948e73bc1a3f7e41e32648c79ea764be85956add9b68b85c41f",
+    "timezone": "GMT",
+    "response_lat": 7.0,
+    "response_lon": 79.75,
+    "response_elevation": 0.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "7b6e7f28c7f6475ce1226033c90dfc9c9e71596a687431354cf80c7e94882be9"
+  },
+  {
+    "file": "power-41923-2009.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=90.3833&latitude=23.7667&start=20090101&end=20091231&format=JSON&time-standard=UTC",
+    "sha256": "bad8d4c754011d1d4f919e4368f6f57974b9740a1641773698b89d0cea08fc85",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20090101",
+      "end": "20091231"
+    },
+    "messages": [],
+    "response_lat": 23.767,
+    "response_lon": 90.383,
+    "response_elevation": 10.06,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "34904f54fce3441430942e87a7a098179f52768c7cacb67e2d94f546f214260f"
+  },
+  {
+    "file": "era5-41923-2009.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=23.7667&longitude=90.3833&start_date=2009-01-01&end_date=2009-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "718c32a2135092641c4752930668c94e25d13c0a6ee41de5c6c3635802636180",
+    "timezone": "GMT",
+    "response_lat": 23.75,
+    "response_lon": 90.5,
+    "response_elevation": 8.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "8d7a610c20c26c310f8a7c7c0e08e126fc6dc49131ee2b0c7ad7094af23db67c"
+  },
+  {
+    "file": "power-26038-2002.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=24.5833&latitude=59.3833&start=20020101&end=20021231&format=JSON&time-standard=UTC",
+    "sha256": "5294299f604a300ed7f0aa8d975ff2ee47db14c8b60149326e397b60888c22ea",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20020101",
+      "end": "20021231"
+    },
+    "messages": [],
+    "response_lat": 59.383,
+    "response_lon": 24.583,
+    "response_elevation": 15.25,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "f2076de5db3082e675766189c773b305425fde97318095104f7c6a34dcad9e05"
+  },
+  {
+    "file": "era5-26038-2002.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=59.3833&longitude=24.5833&start_date=2002-01-01&end_date=2002-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "aafc623d0c33117d5bea19469459d16015794a62d6a77b95edfa7bd6fb314d42",
+    "timezone": "GMT",
+    "response_lat": 59.5,
+    "response_lon": 24.5,
+    "response_elevation": 0.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "0062f4d8a9e118f9c25e435de3c6feab48a6ad01e56a5e5d9d3c4c476f722702"
+  },
+  {
+    "file": "power-26730-2004.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=25.1&latitude=54.6333&start=20040101&end=20041231&format=JSON&time-standard=UTC",
+    "sha256": "c04907ebc404b29a8978acc460ec4901927b231b52cd95246ce0234e1bf0d01c",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20040101",
+      "end": "20041231"
+    },
+    "messages": [],
+    "response_lat": 54.633,
+    "response_lon": 25.1,
+    "response_elevation": 152.46,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "0b491e67c3d2c69b71e8343e8c3aa294e6d1d5ac967db5d339771b374c913dfb"
+  },
+  {
+    "file": "era5-26730-2004.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=54.6333&longitude=25.1&start_date=2004-01-01&end_date=2004-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "4d5f63919624e1ec4bd785662266c505e9152d12784fd174742a5dd6cca0eaa9",
+    "timezone": "GMT",
+    "response_lat": 54.75,
+    "response_lon": 25.0,
+    "response_elevation": 144.0,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "c31ab44c2ca83361d394882025fa8689226618f6c82e7c426fd746b6d08d702e"
+  },
+  {
+    "file": "power-94610-2007.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=116.0&latitude=-31.9&start=20070101&end=20071231&format=JSON&time-standard=UTC",
+    "sha256": "214132967b689f6d7f5dadb2bdc6e3e29be151749d6ead19de18255f6a3351a9",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20070101",
+      "end": "20071231"
+    },
+    "messages": [],
+    "response_lat": -31.9,
+    "response_lon": 116.0,
+    "response_elevation": 213.52,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "1e43f282b543caf57e5673f5d05e006c5b89f9304c8863912e323060cbaad2fe"
+  },
+  {
+    "file": "era5-94610-2007.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.9&longitude=116.0&start_date=2007-01-01&end_date=2007-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "2ee222aee6e6334c3184581ee9ed747cab1065d075dee915db6b78d36b6282bb",
+    "timezone": "GMT",
+    "response_lat": -32.0,
+    "response_lon": 116.0,
+    "response_elevation": 142.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "c95fb7b95295db9efba11256867c4b8a1909ca6ccb48e4d232abb5fa4948920d"
+  },
+  {
+    "file": "power-93987-2008.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-176.5667&latitude=-43.95&start=20080101&end=20081231&format=JSON&time-standard=UTC",
+    "sha256": "09736215bc60c1f019779b9de64291360acfb91f7dd721a1c07cf8504776692f",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20080101",
+      "end": "20081231"
+    },
+    "messages": [],
+    "response_lat": -43.95,
+    "response_lon": -176.567,
+    "response_elevation": 9.62,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "b23c32ac7132db8231d2c7b3d17a9e042df4cfe5acf26aa6b911625dea3c5861"
+  },
+  {
+    "file": "era5-93987-2008.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-43.95&longitude=-176.5667&start_date=2008-01-01&end_date=2008-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "bcef1dde7c6c0cc4c72c7ca76bb78ecd0b9d7aa775aa58deb75946dad151ba7a",
+    "timezone": "GMT",
+    "response_lat": -44.0,
+    "response_lon": -176.5,
+    "response_elevation": 0.0,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "2d041a0c35a34e0640bfdae311a9822ae166253ab902fd1381e5aae0cc5ed7e8"
+  },
+  {
+    "file": "power-43466-2006.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=79.8667&latitude=6.9&start=20060101&end=20061231&format=JSON&time-standard=UTC",
+    "sha256": "e7cfad79e69196e9ed7380f11091c390881b474da15d7fc077f826d66e9064cc",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20060101",
+      "end": "20061231"
+    },
+    "messages": [],
+    "response_lat": 6.9,
+    "response_lon": 79.867,
+    "response_elevation": 123.66,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "4f9db5ffc7931c6af82a02dd629bbc60894c720cb8d9caa49571b960f3982a12"
+  },
+  {
+    "file": "era5-43466-2006.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=6.9&longitude=79.8667&start_date=2006-01-01&end_date=2006-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "5c33c5a6bb078682c8cc902a704a8679a81f5d437a47fce83fb59b435f52fc92",
+    "timezone": "GMT",
+    "response_lat": 7.0,
+    "response_lon": 79.75,
+    "response_elevation": 0.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "0d42665fcf89e508552781193168d65cbda74b9e16ce4931609b6dbdd670f0bf"
+  },
+  {
+    "file": "power-60156-2020.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-7.5833&latitude=33.3667&start=20200101&end=20201231&format=JSON&time-standard=UTC",
+    "sha256": "b5fdaffcc25fbc036ece3076f7dee268e192c40ea606f8256b5b09b4f0685812",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20200101",
+      "end": "20201231"
+    },
+    "messages": [],
+    "response_lat": 33.367,
+    "response_lon": -7.583,
+    "response_elevation": 152.91,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "32643ca9008b06d80d9b012bc8f87638c4e7f4b2da2f9d2eed74b166d64373d6"
+  },
+  {
+    "file": "era5-60156-2020.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=33.3667&longitude=-7.5833&start_date=2020-01-01&end_date=2020-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "edce3751627e526e91a7c5180d62a94d081a6e5b8ecd9026999f16579c989053",
+    "timezone": "GMT",
+    "response_lat": 33.25,
+    "response_lon": -7.5,
+    "response_elevation": 274.0,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "347bbb5b173260d77f7cfb69f62d99f2497694bcb2f76f5341bb3d1a7c458962"
+  },
+  {
+    "file": "power-61990-2008.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=57.6667&latitude=-20.4333&start=20080101&end=20081231&format=JSON&time-standard=UTC",
+    "sha256": "7cd5fac1270f4bab621a3ea38c861839ce69d9ec0d5cf1ad922688058a23e4d5",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20080101",
+      "end": "20081231"
+    },
+    "messages": [],
+    "response_lat": -20.433,
+    "response_lon": 57.667,
+    "response_elevation": 82.74,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "883333ea94277ddb50a8d8db3e1158fa60b36dfcd45ca9d1d14a8ba6b30df752"
+  },
+  {
+    "file": "era5-61990-2008.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.4333&longitude=57.6667&start_date=2008-01-01&end_date=2008-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "e03b849338f06dfa4b5f54d1f2036ed7282459fe162d8bb82fbaae6a3e254e96",
+    "timezone": "GMT",
+    "response_lat": -20.5,
+    "response_lon": 57.75,
+    "response_elevation": 0.0,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "6f0508c684a91b54dcdd846de5a7af90e5bf23b1f5c70443aa5286a1d9d57294"
+  },
+  {
+    "file": "power-76595-2016.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-87.4167&latitude=21.0333&start=20160101&end=20161231&format=JSON&time-standard=UTC",
+    "sha256": "473867a1a22ce238b7e867a03e1989d010935993b8c666dba655af559366533b",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20160101",
+      "end": "20161231"
+    },
+    "messages": [],
+    "response_lat": 21.033,
+    "response_lon": -87.417,
+    "response_elevation": 16.61,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "a051c1afaff6a2a9578da9a4259fe116af6d637e0911680a7c286b108edbd470"
+  },
+  {
+    "file": "era5-76595-2016.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=21.0333&longitude=-87.4167&start_date=2016-01-01&end_date=2016-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "7c91e5740ae448a3b3a7da6fc088449fc97f1e339b03ec194a51f35b929501d6",
+    "timezone": "GMT",
+    "response_lat": 21.0,
+    "response_lon": -87.5,
+    "response_elevation": 20.0,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "d02006143d4eee1bd0fcc8fff11667e48bb92decf2c338e41a2c66248c9c5cd3"
+  },
+  {
+    "file": "power-80415-2017.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-66.9833&latitude=10.6&start=20170101&end=20171231&format=JSON&time-standard=UTC",
+    "sha256": "bbee6e0bf64c9e89db3ad220554c7608aec778e0aac9f223db0c7a19dc07f81b",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20170101",
+      "end": "20171231"
+    },
+    "messages": [],
+    "response_lat": 10.6,
+    "response_lon": -66.983,
+    "response_elevation": 581.07,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "8ee94911cce8d27de97be4bc855e45c72737d7ea6d4d76f0336e66e52e073fda"
+  },
+  {
+    "file": "era5-80415-2017.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=10.6&longitude=-66.9833&start_date=2017-01-01&end_date=2017-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "65794726e222559454d92bc9f4406773f3bb91bd931dbd568ae93f6743c0588c",
+    "timezone": "GMT",
+    "response_lat": 10.5,
+    "response_lon": -67.0,
+    "response_elevation": 728.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "008e2e9e9ab924d97ccc59dbaafb9e1c0480ba156c2e109a7ae85e0274ad3c0b"
+  },
+  {
+    "file": "power-82917-2010.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-67.8&latitude=-10.0&start=20100101&end=20101231&format=JSON&time-standard=UTC",
+    "sha256": "708fc61f4e1ce8d8eb52185256d3c5e44f96841424986b641bfeb07bee8c2937",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20100101",
+      "end": "20101231"
+    },
+    "messages": [],
+    "response_lat": -10.0,
+    "response_lon": -67.8,
+    "response_elevation": 172.84,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "f989772a1a5298d6981132131e35a63ca616b292d9c4d690531c2b5bf79e1fb8"
+  },
+  {
+    "file": "era5-82917-2010.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-10.0&longitude=-67.8&start_date=2010-01-01&end_date=2010-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "2e43a1c5d51905dd01b3a2c2a67c67afce87bcf4a48d325f8e0b1ceccf0decf0",
+    "timezone": "GMT",
+    "response_lat": -10.0,
+    "response_lon": -67.75,
+    "response_elevation": 165.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "7f5a89f8ac243010f061c68bc41601eac6d3602e3d9bcda1ba1dcb2ae521cd3d"
+  },
+  {
+    "file": "power-83780-2020.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-46.65&latitude=-23.6167&start=20200101&end=20201231&format=JSON&time-standard=UTC",
+    "sha256": "36986411d84f81366e0a356c091970a73e0478544666908fd88934d363208c00",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20200101",
+      "end": "20201231"
+    },
+    "messages": [],
+    "response_lat": -23.617,
+    "response_lon": -46.65,
+    "response_elevation": 790.19,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "8662b8bc892dd56b4564a10efcfba348210ec41b48e003a41aba4772ae937f73"
+  },
+  {
+    "file": "era5-83780-2020.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.6167&longitude=-46.65&start_date=2020-01-01&end_date=2020-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "d625856f8166c7d2f9e06b9f5508af9f5746c625ed60a21962a9c9e78dc3ea3f",
+    "timezone": "GMT",
+    "response_lat": -23.5,
+    "response_lon": -46.75,
+    "response_elevation": 790.0,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "142dd2211569867dd128a1a50a42e44eae0c00058c795115a41190bbd12b41c5"
+  },
+  {
+    "file": "power-86580-2006.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-56.0&latitude=-34.8333&start=20060101&end=20061231&format=JSON&time-standard=UTC",
+    "sha256": "e8ec6605b57c4119da3cb1f7980e8310d92a2cd7839219c674a992dcbf6c5cad",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20060101",
+      "end": "20061231"
+    },
+    "messages": [],
+    "response_lat": -34.833,
+    "response_lon": -56.0,
+    "response_elevation": 9.87,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "e0971c22db1c77aa135682c98c08ae0e1976091d6d1008ce994dfc63c237bcd3"
+  },
+  {
+    "file": "era5-86580-2006.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-34.8333&longitude=-56.0&start_date=2006-01-01&end_date=2006-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "cd45d13d44f3db2e25b34be0259aecf323057762c6dfc4f8a5496c6d4a93f13e",
+    "timezone": "GMT",
+    "response_lat": -34.75,
+    "response_lon": -56.0,
+    "response_elevation": 27.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "883cac7039d6e4a2daea25aad6658230276604aa8bbaf8a6b7fed5b395d969ba"
+  },
+  {
+    "file": "power-91759-2012.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=-172.0&latitude=-13.8167&start=20120101&end=20121231&format=JSON&time-standard=UTC",
+    "sha256": "feb2dd702bc1456a6e4bbce0eb92239bc6f02e70b90d922b9fd92a55add93c76",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20120101",
+      "end": "20121231"
+    },
+    "messages": [],
+    "response_lat": -13.817,
+    "response_lon": -172.0,
+    "response_elevation": 62.99,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "1fa45b5643c87a3570130e962a27779f2fa9bba00c6e913e055879c57ab6316c"
+  },
+  {
+    "file": "era5-91759-2012.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-13.8167&longitude=-172.0&start_date=2012-01-01&end_date=2012-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "5b45e0dcf731dc9b2423a0e266178cec52d0f011173ce2cf21e15570f6cf661f",
+    "timezone": "GMT",
+    "response_lat": -13.75,
+    "response_lon": -172.0,
+    "response_elevation": 0.0,
+    "hours": 8784,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "d265ab02c6cf266cc7319f789f385efd09d1c3e54227c03f9905d5ae80cf59d8"
+  },
+  {
+    "file": "power-94610-2006.json",
+    "url": "https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=PRECTOTCORR,ALLSKY_SFC_SW_DWN,PS&community=RE&longitude=116.0&latitude=-31.9&start=20060101&end=20061231&format=JSON&time-standard=UTC",
+    "sha256": "25c437c0375244d1879637a22459b8ad4283c98503f6ea454f22c3c730c97276",
+    "header": {
+      "title": "NASA/POWER Source Native Resolution Hourly Data",
+      "api": {
+        "version": "v2.10.5",
+        "name": "POWER Hourly API"
+      },
+      "sources": [
+        "MERRA2",
+        "SYN1DEG"
+      ],
+      "fill_value": -999.0,
+      "time_standard": "UTC",
+      "start": "20060101",
+      "end": "20061231"
+    },
+    "messages": [],
+    "response_lat": -31.9,
+    "response_lon": 116.0,
+    "response_elevation": 213.52,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "ec7245e62bb19f502a0d7fde6d7be3455f66235a0acb23cf0d47b10abbf6bf10"
+  },
+  {
+    "file": "era5-94610-2006.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.9&longitude=116.0&start_date=2006-01-01&end_date=2006-12-31&hourly=precipitation,shortwave_radiation,surface_pressure&models=era5&timezone=GMT&elevation=nan&cell_selection=nearest",
+    "sha256": "2adaf2b7227e6ac75913bc94bbfedfc2623a88bde85945345afe8139ed8df272",
+    "timezone": "GMT",
+    "response_lat": -32.0,
+    "response_lon": 116.0,
+    "response_elevation": 142.0,
+    "hours": 8760,
+    "missing": [
+      0,
+      0,
+      0
+    ],
+    "normalized_sha256": "7c18c73c102e14d5b67c4aecd1e6d450692ee200745a7b94210aa551ae0b279f"
+  }
+]

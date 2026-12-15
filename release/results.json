@@ -1,0 +1,16 @@
+{
+  "zone_dates": 6381648,
+  "eligible": 6366018,
+  "excluded": 15630,
+  "anomalous": 15148,
+  "skipped": 5,
+  "split": 126,
+  "hourly_mismatch": 260,
+  "quarter_mismatch": 126,
+  "hidden_hourly": 101,
+  "phase_sensitive": 260,
+  "can_hide": 257,
+  "zones": 312,
+  "release": "1.2.0",
+  "tzdb": "2026f"
+}

@@ -1,0 +1,11 @@
+cohort,site,name,region,zone,year,lat,lon
+guard,43466,Colombo,Asia,Asia/Colombo,2006,6.9,79.8667
+guard,60156,Nouasseur,Africa,Africa/Casablanca,2020,33.3667,-7.5833
+guard,61990,Plaisance Mauritius,Africa,Indian/Mauritius,2008,-20.4333,57.6667
+guard,76595,Cancun,North America,America/Cancun,2016,21.0333,-87.4167
+guard,80415,Caracas / Maiquetia Aerop. Intl. Simon Bolivar,South America,America/Caracas,2017,10.6,-66.9833
+guard,82917,Rio Branco,South America,America/Rio_Branco,2010,-10.0,-67.8
+guard,83780,Sao Paulo/Congonhas Aeroporto,South America,America/Sao_Paulo,2020,-23.6167,-46.65
+guard,86580,Carrasco,South America,America/Montevideo,2006,-34.8333,-56.0
+guard,91759,Faleolo Intl / Apia,Oceania,Pacific/Apia,2012,-13.8167,-172.0
+guard,94610,Perth Airport,Oceania,Australia/Perth,2006,-31.9,116.0

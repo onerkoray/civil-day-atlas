@@ -1,0 +1,20 @@
+:root{--teal:#1f8a5c}[data-theme=dark]{--teal:#3fa27a}
+#tabs,#controls5,#numbers{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#tabs{margin:0 0 16px}#tabs button{border-radius:30px;font-size:14px;height:36px}
+#tabs [aria-pressed=true]{background:var(--ink);color:var(--paper)}
+#controls5{background:var(--wash);border-bottom:1px solid var(--line);padding:20px 26px;justify-content:space-between}
+#controls5 h2{font-size:22px}#controls5 label{width:260px}
+#body5{display:grid;grid-template-columns:1.85fr 1fr}
+#numbers{gap:16px;margin:0 0 22px}#numbers div{flex:1;color:var(--muted);font-size:13px}
+#numbers strong{color:var(--ink);display:block;font-size:30px;font-weight:600;letter-spacing:-1px}
+#chart{display:grid;gap:11px}#chart .line{display:grid;grid-template-columns:145px 1fr 75px;gap:10px;align-items:center;font-size:14px}
+#chart i{height:15px;background:var(--wash);border-radius:3px;overflow:hidden}#chart b{height:100%;display:block;background:var(--fill);border-radius:3px}
+#chart .chosen b{background:var(--teal)}#chart .chosen{font-weight:650;color:var(--teal)}#chart code{text-align:right;font:13px var(--mono)}
+#caption,#limit,.legend5{font-size:13px;line-height:1.6;color:var(--muted)}
+#caption{border-top:1px solid var(--line);margin-top:20px;padding-top:14px}
+#callout .pair{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+#callout b{font:600 14px var(--mono)}#limit{margin-top:16px}
+.legend5{padding:16px 24px}
+#filter[hidden]{display:none}#rows td:first-child{font:14px system-ui}#rows td{padding-block:10px}
+@media(max-width:850px){#body5{grid-template-columns:1fr}aside{border-left:0;border-top:1px solid var(--line)}#controls5{padding:16px}}
+@media(max-width:530px){#controls5 label{width:100%}#tabs button{font-size:12px;padding:0 9px}#tabs{gap:6px}#chart .line{grid-template-columns:104px 1fr 52px;gap:6px;font-size:12px}#chart code{font-size:11px}#numbers strong{font-size:22px}#numbers{gap:8px}#numbers div{font-size:11px}#chart i{height:11px}#controls5 h2{font-size:20px}.legend5{padding:14px}}

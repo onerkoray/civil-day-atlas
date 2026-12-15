@@ -1,0 +1,21 @@
+{
+  "releases": 33,
+  "zone_union": 352,
+  "matched": 307,
+  "excluded": 15354,
+  "eligible": 5591080,
+  "comparisons": 178914560,
+  "nonzero_steps": 12,
+  "adjacent_changed": 22843,
+  "adjacent_duration": 232,
+  "affected_zones": 27,
+  "ever_changed": 22841,
+  "ever_duration": 231,
+  "net_changed": 22840,
+  "net_duration": 230,
+  "returned": 1,
+  "hidden_all": 100,
+  "hidden_any": 101,
+  "hidden_lost": 0,
+  "hidden_gained": 1
+}

@@ -1,0 +1,76 @@
+station,name,zone,assignment,step_h,candidates,eligible,excluded,different_sets,same_count_swaps,changed_mean,changed_min,changed_max,signed_c,mae_c,largest_c,first_day,last_day
+08509,Lajes Acores,Atlantic/Azores,exact,1,1089,1054,35,1054,1041,816,105,3,0.000398537,0.063425749,0.329166667,1977-03-27,1993-06-14
+08512,Ponta Delgada / Nordela Acores,Atlantic/Azores,exact,1,1089,0,1089,0,0,0,0,0,,,,,
+08521,Funchal / S. Catarina,Atlantic/Madeira,exact,1,923,0,923,0,0,0,0,0,,,,,
+08524,Porto Santo,Atlantic/Madeira,exact,1,923,0,923,0,0,0,0,0,,,,,
+08536,Lisboa / Portela,Europe/Lisbon,exact,1,8,1,7,1,1,1,0,0,-0.083333333,0.083333333,0.083333333,1980-03-31,1980-03-31
+33946,Simferopol,Europe/Simferopol,exact,1,8,0,8,0,0,0,0,0,,,,,
+40180,Ben-Gurion International Airport,Asia/Jerusalem,exact,1,23,0,23,0,0,0,0,0,,,,,
+40754,Tehran-Mehrabad,Asia/Tehran,exact,1,430,9,421,9,8,7,0,0,0.013285024,0.033011272,0.083333333,1978-03-21,1978-09-12
+48694,Singapore / Paya Lebar,Asia/Singapore,exact,1,2,0,2,0,0,0,0,0,,,,,
+48698,Singapore / Changi Airport,Asia/Singapore,exact,1,2,0,2,0,0,0,0,0,,,,,
+71909,Iqaluit Ua,America/Iqaluit,exact,1,1478,147,1331,147,146,117,9,7,0.002994676,0.078637977,0.458333333,1977-07-02,1979-10-27
+71924,Resolute Bay Airport,America/Resolute,exact,1,1478,138,1340,138,137,112,13,4,0.01247112,0.083543373,0.375,1977-07-02,1979-10-15
+71925,Cambridge Bay Airport,America/Cambridge_Bay,exact,1,1478,142,1336,142,140,120,9,7,0.002360176,0.107407124,0.583333333,1977-07-02,1979-10-15
+71926,Baker Lake Airport,America/Rankin_Inlet,exact,1,1478,128,1350,128,126,105,11,3,0.0048262,0.090225883,0.416666667,1977-07-02,1979-10-13
+71957,"Inuvik, N. W. T.",America/Inuvik,exact,1,1478,188,1290,188,187,168,21,15,0.005329661,0.128113349,0.583333333,1977-07-06,1979-10-16
+76595,Cancun,America/Cancun,exact,1,5415,0,5415,0,0,0,0,0,,,,,
+76644,Merida / lic Manuel Crecencio,America/Merida,exact,1,34,0,34,0,0,0,0,0,,,,,
+76648,Cozumel / Banco Playa,America/Cancun,exact,1,5415,0,5415,0,0,0,0,0,,,,,
+80222,Bogota / Eldorado,America/Bogota,exact,1,59,14,45,14,13,10,0,0,-0.01251294,0.04701087,0.125,1992-05-02,1993-04-01
+81001,Georgetown,America/Guyana,exact,1,457,0,457,0,0,0,0,0,,,,,
+89611,Casey,Antarctica/Casey,named_site,1,251,0,251,0,0,0,0,0,,,,,
+91557,Bauerfield Efate,Pacific/Efate,exact,1,130,0,130,0,0,0,0,0,,,,,
+91822,Alofi / Niue,Pacific/Niue,exact,1,3196,0,3196,0,0,0,0,0,,,,,
+94998,Macquarie Island*,Antarctica/Macquarie,named_site,1,1661,0,1661,0,0,0,0,0,,,,,
+98429,Ninoy Aquino Inter-National Airport,Asia/Manila,exact,1,430,136,294,136,135,97,7,1,0.001807598,0.04096201,0.191666667,1977-04-02,1990-07-27
+08509,Lajes Acores,Atlantic/Azores,exact,3,1089,1080,9,1007,995,784,245,14,0.002841343,0.17662037,0.9875,1977-03-27,1993-06-17
+08512,Ponta Delgada / Nordela Acores,Atlantic/Azores,exact,3,1089,320,769,320,317,245,73,1,0.010875496,0.186656746,0.75,1977-04-23,1981-09-26
+08521,Funchal / S. Catarina,Atlantic/Madeira,exact,3,923,725,198,0,0,0,0,0,0.0,0.0,0.0,1977-03-28,1982-04-03
+08524,Porto Santo,Atlantic/Madeira,exact,3,923,643,280,0,0,0,0,0,0.0,0.0,0.0,1977-03-28,1982-04-04
+08536,Lisboa / Portela,Europe/Lisbon,exact,3,8,6,2,0,0,0,0,0,0.0,0.0,0.0,1980-03-30,1980-04-06
+33946,Simferopol,Europe/Simferopol,exact,3,8,5,3,2,0,2,0,0,0.1175,0.1175,0.302777778,1992-09-26,1995-09-24
+40180,Ben-Gurion International Airport,Asia/Jerusalem,exact,3,23,21,2,21,12,21,3,0,0.00085034,0.241987906,0.730357143,1980-08-02,1985-09-14
+40754,Tehran-Mehrabad,Asia/Tehran,exact,3,430,130,300,0,0,0,0,0,0.0,0.0,0.0,1977-03-25,1979-05-26
+48694,Singapore / Paya Lebar,Asia/Singapore,exact,3,2,0,2,0,0,0,0,0,,,,,
+48698,Singapore / Changi Airport,Asia/Singapore,exact,3,2,0,2,0,0,0,0,0,,,,,
+71909,Iqaluit Ua,America/Iqaluit,exact,3,1478,417,1061,0,0,0,0,0,0.0,0.0,0.0,1977-07-02,1979-10-28
+71924,Resolute Bay Airport,America/Resolute,exact,3,1478,356,1122,0,0,0,0,0,0.0,0.0,0.0,1977-07-02,1979-10-15
+71925,Cambridge Bay Airport,America/Cambridge_Bay,exact,3,1478,346,1132,346,342,294,72,39,0.007586705,0.317557803,1.75,1977-07-02,1979-10-27
+71926,Baker Lake Airport,America/Rankin_Inlet,exact,3,1478,346,1132,0,0,0,0,0,0.0,0.0,0.0,1977-07-02,1979-10-15
+71957,"Inuvik, N. W. T.",America/Inuvik,exact,3,1478,380,1098,142,141,130,29,18,0.006531955,0.161231203,1.75,1977-07-02,1979-10-18
+76595,Cancun,America/Cancun,exact,3,5415,0,5415,0,0,0,0,0,,,,,
+76644,Merida / lic Manuel Crecencio,America/Merida,exact,3,34,4,30,0,0,0,0,0,0.0,0.0,0.0,1982-11-02,1982-11-25
+76648,Cozumel / Banco Playa,America/Cancun,exact,3,5415,1,5414,0,0,0,0,0,0.0,0.0,0.0,1992-05-09,1992-05-09
+80222,Bogota / Eldorado,America/Bogota,exact,3,59,46,13,0,0,0,0,0,0.0,0.0,0.0,1992-05-02,1993-04-03
+81001,Georgetown,America/Guyana,exact,3,457,0,457,0,0,0,0,0,,,,,
+89611,Casey,Antarctica/Casey,named_site,3,251,0,251,0,0,0,0,0,,,,,
+91557,Bauerfield Efate,Pacific/Efate,exact,3,130,0,130,0,0,0,0,0,,,,,
+91822,Alofi / Niue,Pacific/Niue,exact,3,3196,0,3196,0,0,0,0,0,,,,,
+94998,Macquarie Island*,Antarctica/Macquarie,named_site,3,1661,1567,94,0,0,0,0,0,0.0,0.0,0.0,2011-04-03,2019-10-06
+98429,Ninoy Aquino Inter-National Airport,Asia/Manila,exact,3,430,386,44,386,382,269,20,1,0.002080763,0.11464553,0.575,1977-03-30,1990-07-28
+08509,Lajes Acores,Atlantic/Azores,exact,6,1089,1084,5,1007,995,782,344,33,0.005619619,0.352006458,1.975,1977-03-27,1993-06-17
+08512,Ponta Delgada / Nordela Acores,Atlantic/Azores,exact,6,1089,597,492,597,590,449,196,10,-0.009463987,0.360441094,1.5,1977-04-02,1981-09-27
+08521,Funchal / S. Catarina,Atlantic/Madeira,exact,6,923,837,86,0,0,0,0,0,0.0,0.0,0.0,1977-03-28,1982-04-03
+08524,Porto Santo,Atlantic/Madeira,exact,6,923,785,138,0,0,0,0,0,0.0,0.0,0.0,1977-03-27,1982-04-04
+08536,Lisboa / Portela,Europe/Lisbon,exact,6,8,8,0,0,0,0,0,0,0.0,0.0,0.0,1980-03-30,1980-04-06
+33946,Simferopol,Europe/Simferopol,exact,6,8,6,2,0,0,0,0,0,0.0,0.0,0.0,1992-09-26,1995-09-24
+40180,Ben-Gurion International Airport,Asia/Jerusalem,exact,6,23,23,0,0,0,0,0,0,0.0,0.0,0.0,1980-08-02,1985-09-14
+40754,Tehran-Mehrabad,Asia/Tehran,exact,6,430,280,150,0,0,0,0,0,0.0,0.0,0.0,1977-03-23,1979-05-26
+48694,Singapore / Paya Lebar,Asia/Singapore,exact,6,2,0,2,0,0,0,0,0,,,,,
+48698,Singapore / Changi Airport,Asia/Singapore,exact,6,2,1,1,0,0,0,0,0,0.0,0.0,0.0,1982-01-01,1982-01-01
+71909,Iqaluit Ua,America/Iqaluit,exact,6,1478,456,1022,0,0,0,0,0,0.0,0.0,0.0,1977-07-02,1979-10-28
+71924,Resolute Bay Airport,America/Resolute,exact,6,1478,446,1032,0,0,0,0,0,0.0,0.0,0.0,1977-07-02,1979-10-15
+71925,Cambridge Bay Airport,America/Cambridge_Bay,exact,6,1478,439,1039,439,434,371,153,63,0.016628702,0.636446469,3.5,1977-07-02,1979-10-28
+71926,Baker Lake Airport,America/Rankin_Inlet,exact,6,1478,451,1027,0,0,0,0,0,0.0,0.0,0.0,1977-07-02,1979-10-16
+71957,"Inuvik, N. W. T.",America/Inuvik,exact,6,1478,458,1020,163,162,148,43,24,0.00709607,0.31058952,3.5,1977-07-02,1979-10-18
+76595,Cancun,America/Cancun,exact,6,5415,0,5415,0,0,0,0,0,,,,,
+76644,Merida / lic Manuel Crecencio,America/Merida,exact,6,34,25,9,0,0,0,0,0,0.0,0.0,0.0,1981-12-26,1982-11-30
+76648,Cozumel / Banco Playa,America/Cancun,exact,6,5415,5,5410,0,0,0,0,0,0.0,0.0,0.0,1984-05-29,1993-01-24
+80222,Bogota / Eldorado,America/Bogota,exact,6,59,52,7,0,0,0,0,0,0.0,0.0,0.0,1992-05-02,1993-04-03
+81001,Georgetown,America/Guyana,exact,6,457,0,457,0,0,0,0,0,,,,,
+89611,Casey,Antarctica/Casey,named_site,6,251,0,251,0,0,0,0,0,,,,,
+91557,Bauerfield Efate,Pacific/Efate,exact,6,130,0,130,0,0,0,0,0,,,,,
+91822,Alofi / Niue,Pacific/Niue,exact,6,3196,0,3196,0,0,0,0,0,,,,,
+94998,Macquarie Island*,Antarctica/Macquarie,named_site,6,1661,1589,72,0,0,0,0,0,0.0,0.0,0.0,2011-04-03,2019-10-06
+98429,Ninoy Aquino Inter-National Airport,Asia/Manila,exact,6,430,407,23,0,0,0,0,0,0.0,0.0,0.0,1977-03-28,1990-07-28

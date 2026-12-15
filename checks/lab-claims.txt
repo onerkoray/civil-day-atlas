@@ -1,0 +1,33 @@
+blocks | events | ordered_pairs
+331 | 22843 | 88
+
+compressed_trials | grid_classes
+110670 | 194
+
+cadence_s | aligned_distinct | aligned_equal_count | event_origins | identical | different_count | equal_count_distinct
+900 | 22843 | 22611 | 20558700 | 0 | 208800 | 20349900
+3600 | 22843 | 22612 | 82234800 | 5873400 | 820800 | 75540600
+
+cadence_s | signal | pct_mean | pct_max
+900 | constant | 0.0 | 0.0
+900 | daily | 1.028579 | 0.021706
+900 | dip | 8.530284 | 0.0
+900 | pulse | 8.530284 | 7.556614
+900 | weekly | 99.999974 | 85.845174
+3600 | constant | 0.0 | 0.0
+3600 | daily | 0.928439 | 0.021615
+3600 | dip | 8.501312 | 0.0
+3600 | pulse | 8.501312 | 7.544974
+3600 | weekly | 91.764357 | 79.180647
+
+zone | start_date | previous | version | old_n | new_n | shared_n | delta_sum | delta_mean | delta_min | delta_max
+America/Cancun | 1983-01-04 | 2024a | 2024b | 24 | 24 | 23 | -1.0 | -0.041666666666666664 | 0.0 | -1.0
+
+start_s | until_s | old_n | new_n | shared_n | mean_bound_num | mean_bound_den
+0 | 1800 | 24 | 24 | 23 | 1 | 24
+1800 | 3600 | 24 | 24 | 24 | 0 | 24
+
+cadence_s | largest_mean_bound | largest_sum_bound
+900 | 0.125 | 12
+3600 | 0.125 | 3
+

@@ -1,0 +1,1 @@
+PASS 117 sampled units, 16,492 daily aggregates from ERA5 end labels, three exact design estimates and variances, 209,979 resamples, 4,999 validation draws and all CSV/SQLite records

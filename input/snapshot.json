@@ -1,0 +1,45 @@
+{
+  "version": "2026f",
+  "url": "https://data.iana.org/time-zones/releases/tzdata2026f.tar.gz",
+  "sha256": "01b4a91cec5167ed48c11e8ab78f2048cead78ce94b0cafcad0ae8c5a3044d3d",
+  "reference": "https://data.iana.org/time-zones/tzdb-2026f/LICENSE",
+  "status": "Public domain under the upstream notice",
+  "excluded": [
+    "date.c",
+    "newstrftime.3",
+    "strftime.c"
+  ],
+  "original_files": {
+    "africa": "f2851d4be4a4925cbdc9d56e10d780bccadb89d6ffb9aed78c3e35f97c200aed",
+    "antarctica": "e410ad71c9450828c592d21419301d41ac79ce50159fd0ac2d6c5031cb6bdfe6",
+    "asia": "02b69728085f6b0c999da70de2f1f9a2d8952b533a450d53bb41e03eb7d0e92e",
+    "australasia": "846ba455578e3e0f9eb850f05be3cc06d02ff51bbe4b726f755be9dc765f16c9",
+    "europe": "fec11bf6c6bd0619a8777bbdaa2ecd184fde291cb4b97efa87d334c7145ba3c2",
+    "northamerica": "da7366f6e0862ed15cb787dd056dca3a255df2ec50d19ff0a9f54eeb1562083a",
+    "southamerica": "df4f2ae71a6980a76038f51bfc4cdaaca9af5ba8799df0b5bc73283db68c8cd6",
+    "etcetera": "7281f095b42c13c4ae36b8bcba884e81dbb38127221fc1d9805c4dbf852487db",
+    "backward": "b8296b9ef1ece72d813878132c0f17e2c52b26af6004eeb9c37d049b64cd9401",
+    "LICENSE": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+    "version": "9f9a9e6bfd18cd6a0a4d65764931072577edcbb731981a068ef52bba6615b1de",
+    "zone1970.tab": "5f23781702bf51408ff1581daa109ab3b9257fb433b1554e579d92172892c0cf"
+  },
+  "derived_files": {
+    "LICENSE.iana": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+    "offsets.csv": "c024b914f9fa4e7958ef3d33b392a7edc18dd9b6db8ccf3cf9f35c6b3d8d4d91",
+    "rules/africa": "a7c3b6e643e36f49dc665b251066d13ddc7311538ed3150d1acbbe8bdb8f9b70",
+    "rules/antarctica": "0f656756069fe7507bb68c7081bc1a06278500095da4a721df7d20c4c3f508cb",
+    "rules/asia": "4a1f646e024a59bfe3debeb0dd69473a436c59bdb034ea0bf57f1eff522a44a7",
+    "rules/australasia": "1bcb5e3c17879e0866cc4544d9c5632d6cf1d8c0dc20fbf5844822a1d286eb0b",
+    "rules/backward": "254ba63ab6a3fbe4cab9f74820809c46bc6beb2af871543952541a656e706544",
+    "rules/etcetera": "8d8c52756087f2eba53f78310e496eeab7045387b41f6409f6ee147202f22036",
+    "rules/europe": "9ef8319945655533cb53a6fdd0744ce13ec1e3d6bc00de09323b14c1e3366059",
+    "rules/northamerica": "314202df2a94fd5a7ba15bed05656125f4a731c9523f23ab09390f82e2e365cb",
+    "rules/southamerica": "bad8951dc65b8faa397a5bcdcb4b4a818bdc822a06d90b7b7cce030ba890a693",
+    "unspecified.csv": "282b2d0f98f15fcd85189d7e2d328e0842871c74ee1012c47dfeb114f396bd07",
+    "zones.txt": "ec9a80be2ba5f2757260846b0dbf9b5185c1aeb08eb9bc8489f73ea948cb7b80"
+  },
+  "bounds": [
+    -259200,
+    1767484800
+  ]
+}

@@ -1,0 +1,101 @@
+cohort | locations | site_years
+extension | 12 | 12
+linked | 12 | 27
+
+reason | excluded
+empty_window | 1
+year_edge | 28
+
+cohort | product | metric | aligned | n | changed | definite | uncertain | wet_switch | wet_definite | mean_abs
+extension | era5 | precip | 1 | 1971 | 434 | 434 | 0 | 15 | 15 | 0.128919
+extension | power | precip | 1 | 1971 | 1149 | 1149 | 0 | 20 | 20 | 0.157707
+extension | era5 | precip | 0 | 393 | 174 | 0 | 181 | 0 | 0 | 0.168193
+extension | power | precip | 0 | 393 | 317 | 0 | 327 | 1 | 0 | 0.072824
+extension | era5 | pressure | 1 | 1971 | 1928 | 1928 | 0 | NA | NA | 0.084484
+extension | power | pressure | 1 | 1971 | 1920 | 1920 | 0 | NA | NA | 0.085597
+extension | era5 | pressure | 0 | 393 | 376 | 376 | 0 | NA | NA | 0.041059
+extension | power | pressure | 0 | 393 | 376 | 376 | 0 | NA | NA | 0.039308
+extension | era5 | solar | 1 | 1971 | 0 | 0 | 0 | NA | NA | 0.0
+extension | power | solar | 1 | 1971 | 0 | 0 | 0 | NA | NA | 0.0
+extension | era5 | solar | 0 | 393 | 0 | 0 | 0 | NA | NA | 0.0
+extension | power | solar | 0 | 393 | 0 | 0 | 0 | NA | NA | 0.0
+linked | era5 | precip | 1 | 2616 | 287 | 287 | 0 | 13 | 13 | 0.061812
+linked | power | precip | 1 | 2616 | 685 | 685 | 0 | 13 | 13 | 0.063245
+linked | era5 | precip | 0 | 485 | 65 | 0 | 65 | 2 | 0 | 0.093402
+linked | power | precip | 0 | 485 | 319 | 0 | 346 | 3 | 0 | 0.090206
+linked | era5 | pressure | 1 | 2616 | 2565 | 2565 | 0 | NA | NA | 0.074891
+linked | power | pressure | 1 | 2616 | 2562 | 2562 | 0 | NA | NA | 0.075428
+linked | era5 | pressure | 0 | 485 | 471 | 471 | 0 | NA | NA | 0.071461
+linked | power | pressure | 0 | 485 | 471 | 471 | 0 | NA | NA | 0.072301
+linked | era5 | solar | 1 | 2616 | 0 | 0 | 0 | NA | NA | 0.0
+linked | power | solar | 1 | 2616 | 0 | 0 | 0 | NA | NA | 0.0
+linked | era5 | solar | 0 | 485 | 0 | 0 | 0 | NA | NA | 0.0
+linked | power | solar | 0 | 485 | 0 | 0 | 0 | NA | NA | 0.0
+
+cohort | cut_centi | role | n | power_n | era5_n | joint | same_direction | opposite | either_n
+extension | 10 | exploratory | 1971 | 16 | 7 | 0 | 0 | 0 | 23
+extension | 50 | exploratory | 1971 | 19 | 11 | 1 | 1 | 0 | 29
+extension | 100 | primary | 1971 | 20 | 15 | 0 | 0 | 0 | 35
+extension | 200 | exploratory | 1971 | 20 | 15 | 1 | 1 | 0 | 34
+extension | 500 | exploratory | 1971 | 17 | 13 | 1 | 1 | 0 | 29
+extension | 1000 | exploratory | 1971 | 11 | 14 | 0 | 0 | 0 | 25
+extension | 2000 | exploratory | 1971 | 5 | 5 | 1 | 1 | 0 | 9
+linked | 10 | exploratory | 2616 | 10 | 13 | 0 | 0 | 0 | 23
+linked | 50 | exploratory | 2616 | 12 | 19 | 1 | 1 | 0 | 30
+linked | 100 | primary | 2616 | 13 | 13 | 0 | 0 | 0 | 26
+linked | 200 | exploratory | 2616 | 10 | 10 | 1 | 1 | 0 | 19
+linked | 500 | exploratory | 2616 | 11 | 6 | 1 | 1 | 0 | 16
+linked | 1000 | exploratory | 2616 | 7 | 1 | 0 | 0 | 0 | 8
+linked | 2000 | exploratory | 2616 | 4 | 0 | 0 | 0 | 0 | 4
+
+cohort | sites | min_dates | max_dates | min_count_gap | max_count_gap | equal_counts
+extension | 10 | 1608 | 1884 | 1 | 6 | 0
+linked | 10 | 1801 | 2608 | -3 | 4 | 4
+
+zone | day | power_old | power_new | era5_old | era5_new | power_move | era5_move
+Africa/Casablanca | 2010-05-11 | 5.5 | 5.51 | 1.1 | 0.7 | 0 | -1
+Africa/Casablanca | 2010-06-10 | 0.2 | 0.58 | 0.9 | 1.8 | 0 | 1
+Africa/Casablanca | 2010-07-04 | 0.08 | 0.09 | 0.2 | 1.2 | 0 | 1
+Pacific/Apia | 2011-03-10 | 0.48 | 0.48 | 1.0 | 0.8 | 0 | -1
+Africa/Tripoli | 2012-12-27 | 0.95 | 1.32 | 0.0 | 0.0 | 1 | 0
+
+cohort | metric | n | neither | one_changed | both_changed | opposite | same_sign
+extension | precip | 1971 | 790 | 779 | 402 | 143 | 1049
+extension | pressure | 1971 | 6 | 82 | 1883 | 194 | 1695
+extension | solar | 1971 | 1971 | 0 | 0 | 0 | 1971
+linked | precip | 2616 | 1896 | 468 | 252 | 70 | 2078
+linked | pressure | 2616 | 4 | 97 | 2515 | 213 | 2306
+linked | solar | 2616 | 2616 | 0 | 0 | 0 | 2616
+
+cohort | n | power_native | power_rounded | era5_native | raw_disagreements | rounded_disagreements | power_wet | rounded_wet | era5_wet | both_wet
+extension | 1971 | 1149 | 771 | 434 | 779 | 565 | 20 | 22 | 15 | 0
+linked | 2616 | 685 | 408 | 287 | 468 | 301 | 13 | 13 | 13 | 0
+
+cohort | metric | n | decision_flips | direction_flips | wet_flips | mean_gap
+extension | precip | 1971 | 202 | 225 | 23 | 0.09700659563673261
+extension | solar | 1971 | 0 | 0 | NA | 0.0
+linked | precip | 2616 | 89 | 100 | 21 | 0.03746177370030581
+linked | solar | 2616 | 0 | 0 | NA | 0.0
+
+product | metric | aligned | n | temperature_changes | changes | both_changed | definite
+era5 | precip | 0 | 103 | 53 | 11 | 6 | 0
+era5 | precip | 1 | 893 | 786 | 42 | 33 | 42
+era5 | pressure | 0 | 103 | 53 | 99 | 52 | 99
+era5 | pressure | 1 | 893 | 786 | 878 | 773 | 878
+era5 | solar | 0 | 103 | 53 | 0 | 0 | 0
+era5 | solar | 1 | 893 | 786 | 0 | 0 | 0
+power | precip | 0 | 103 | 53 | 88 | 45 | 0
+power | precip | 1 | 893 | 786 | 122 | 93 | 122
+power | pressure | 0 | 103 | 53 | 98 | 50 | 98
+power | pressure | 1 | 893 | 786 | 873 | 769 | 873
+power | solar | 0 | 103 | 53 | 0 | 0 | 0
+power | solar | 1 | 893 | 786 | 0 | 0 | 0
+
+product | dates | positive | changes | nonzero_bound
+era5 | 5465 | 5465 | 0 | 0
+power | 5465 | 5465 | 0 | 0
+
+zone | day | early | old_window | new_window | product | old_value | new_value | delta
+Pacific/Apia | 2011-12-31 | 2009u | 39600:126000 | -50400:36000 | era5 | 7341.0 | 7678.0 | 337.0
+Pacific/Apia | 2011-12-31 | 2009u | 39600:126000 | -50400:36000 | power | 7454.23 | 7705.44 | 251.21
+

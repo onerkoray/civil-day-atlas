@@ -1,0 +1,4 @@
+step_h,eligible,different_sets,changed_mean,changed_min,changed_max,mae_c
+1,1957,1957,1553,175,40,0.075337231
+3,1957,1366,1073,305,46,0.147714655
+6,1957,1230,973,415,69,0.278500255

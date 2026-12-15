@@ -1,0 +1,9 @@
+mode,paired,n,changed_mean,below_zero_switch,prior_switch
+half_away,1,743,622,1,1
+half_even,1,743,623,1,1
+half_upward,1,743,623,1,1
+native,1,743,723,0,1
+half_away,0,6625,5546,36,
+half_even,0,6625,5541,35,
+half_upward,0,6625,5544,35,
+native,0,6625,6165,35,

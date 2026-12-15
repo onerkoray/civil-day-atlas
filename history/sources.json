@@ -1,0 +1,167 @@
+{
+  "2020a": {
+    "sha256": "547161eca24d344e0b5f96aff6a76b454da295dc14ed4ca50c2355043fb899a2",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2020a.tar.gz",
+    "index_date": "2020-04-24"
+  },
+  "2020b": {
+    "sha256": "9b053f951d245ce89d850b96ee4711d82d833559b1fc96ba19f90bc4d745e809",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2020b.tar.gz",
+    "index_date": "2020-10-07"
+  },
+  "2020c": {
+    "sha256": "7890ac105f1aa4a5d15c5be2409580af401ee2f3fffe2a1e4748af589e194bd9",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2020c.tar.gz",
+    "index_date": "2020-10-16"
+  },
+  "2020d": {
+    "sha256": "8d813957de363387696f05af8a8889afa282ab5016a764c701a20758d39cbaf3",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2020d.tar.gz",
+    "index_date": "2020-10-21"
+  },
+  "2020e": {
+    "sha256": "0be1ba329eae29ae1b54057c3547b3e672f73b3ae7643aa87dac85122bec037e",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2020e.tar.gz",
+    "index_date": "2020-12-22"
+  },
+  "2020f": {
+    "sha256": "121131918c3ae6dc5d40f0eb87563a2be920b71a76e2392c09519a5e4a666881",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2020f.tar.gz",
+    "index_date": "2020-12-29"
+  },
+  "2021a": {
+    "sha256": "39e7d2ba08c68cbaefc8de3227aab0dec2521be8042cf56855f7dc3a9fb14e08",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2021a.tar.gz",
+    "index_date": "2021-01-24"
+  },
+  "2021b": {
+    "sha256": "53d9e6dbdb59dffe2b7bff59d140148181386c06e175fa69eaeb4cc83bc3deb7",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2021b.tar.gz",
+    "index_date": "2021-09-25"
+  },
+  "2021c": {
+    "sha256": "b4f1d1c8cb11c3500276dac862d8c7e6f88c69b1e8ee4c5e9d1daad17fbe3542",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2021c.tar.gz",
+    "index_date": "2021-10-01"
+  },
+  "2021d": {
+    "sha256": "d7c188a2b33d4a3c25ee4a9fdc68c1ff462bfdb302cf41343d84ca5942dbddf6",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2021d.tar.gz",
+    "index_date": "2021-10-15"
+  },
+  "2021e": {
+    "sha256": "07ec42b737d0d3c6be9c337f8abb5f00554a0f9cc4fcf01a703d69403b6bb2b1",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2021e.tar.gz",
+    "index_date": "2021-10-22"
+  },
+  "2022a": {
+    "sha256": "ef7fffd9f4f50f4f58328b35022a32a5a056b245c5cb3d6791dddb342f871664",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2022a.tar.gz",
+    "index_date": "2022-03-16"
+  },
+  "2022b": {
+    "sha256": "f590eaf04a395245426c2be4fae71c143aea5cebc11088b7a0a5704461df397d",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2022b.tar.gz",
+    "index_date": "2022-08-11"
+  },
+  "2022c": {
+    "sha256": "6974f4e348bf2323274b56dff9e7500247e3159eaa4b485dfa0cd66e75c14bfe",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2022c.tar.gz",
+    "index_date": "2022-08-16"
+  },
+  "2022d": {
+    "sha256": "6ecdbee27fa43dcfa49f3d4fd8bb1dfef54c90da1abcd82c9abcf2dc4f321de0",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2022d.tar.gz",
+    "index_date": "2022-09-24"
+  },
+  "2022e": {
+    "sha256": "8de4c2686dce3d1aae9030719e6814931c216a2d5e891ec3d332e6f6516aeccd",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2022e.tar.gz",
+    "index_date": "2022-10-11"
+  },
+  "2022f": {
+    "sha256": "9990d71f675d212567b931fe8aae1cab7027f89fefb8a79d808a6933a67af000",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2022f.tar.gz",
+    "index_date": "2022-10-29"
+  },
+  "2022g": {
+    "sha256": "4491db8281ae94a84d939e427bdd83dc389f26764d27d9a5c52d782c16764478",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2022g.tar.gz",
+    "index_date": "2022-11-29"
+  },
+  "2023a": {
+    "sha256": "a2a27edb7af5a384cfcefdae9defad6a7ed23f3f2cfdaf3d5394c1e8299710bc",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2023a.tar.gz",
+    "index_date": "2023-03-22"
+  },
+  "2023b": {
+    "sha256": "9b78fd264f95611fe987a95721456cd5aac9f55e6915be4a9ca2997bc7ce0e6c",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2023b.tar.gz",
+    "index_date": "2023-03-24"
+  },
+  "2023c": {
+    "sha256": "3f510b5d1b4ae9bb38e485aa302a776b317fb3637bdb6404c4adf7b6cadd965c",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2023c.tar.gz",
+    "index_date": "2023-03-28"
+  },
+  "2023d": {
+    "sha256": "dbca21970b0a8b8c0ceceec1d7b91fa903be0f6eca5ae732b5329672232a08f3",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2023d.tar.gz",
+    "index_date": "2023-12-22"
+  },
+  "2024a": {
+    "sha256": "0d0434459acbd2059a7a8da1f3304a84a86591f6ed69c6248fffa502b6edffe3",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2024a.tar.gz",
+    "index_date": "2024-02-01"
+  },
+  "2024b": {
+    "sha256": "70e754db126a8d0db3d16d6b4cb5f7ec1e04d5f261255e4558a67fe92d39e550",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2024b.tar.gz",
+    "index_date": "2024-09-05"
+  },
+  "2025a": {
+    "sha256": "4d5fcbc72c7c450ebfe0b659bd0f1c02fbf52fd7f517a9ea13fe71c21eb5f0d0",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2025a.tar.gz",
+    "index_date": "2025-01-16"
+  },
+  "2025b": {
+    "sha256": "11810413345fc7805017e27ea9fa4885fd74cd61b2911711ad038f5d28d71474",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2025b.tar.gz",
+    "index_date": "2025-03-22"
+  },
+  "2025c": {
+    "sha256": "4aa79e4effee53fc4029ffe5f6ebe97937282ebcdf386d5d2da91ce84142f957",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2025c.tar.gz",
+    "index_date": "2025-12-10"
+  },
+  "2026a": {
+    "sha256": "77b541725937bb53bd92bd484c0b43bec8545e2d3431ee01f04ef8f2203ba2b7",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2026a.tar.gz",
+    "index_date": "2026-03-02"
+  },
+  "2026b": {
+    "sha256": "114543d9f19a6bfeb5bca43686aea173d38755a3db1f2eec112647ae92c6f544",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2026b.tar.gz",
+    "index_date": "2026-04-23"
+  },
+  "2026c": {
+    "sha256": "e4a178a4477f3d0ea77cc31828ff72aa38feff8d61aa13e7e99e142e9d902be4",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2026c.tar.gz",
+    "index_date": "2026-07-08"
+  },
+  "2026d": {
+    "sha256": "0cb2aa8e333c3dc049badc42a0c61f21987b8cd44e107fa900bad764aacc7767",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2026d.tar.gz",
+    "index_date": "2026-09-11"
+  },
+  "2026e": {
+    "sha256": "b26882805f26aac59d5b222978e6580484b834ccdc98be89df2f05a6dc53a652",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2026e.tar.gz",
+    "index_date": "2026-09-30"
+  },
+  "2026f": {
+    "sha256": "01b4a91cec5167ed48c11e8ab78f2048cead78ce94b0cafcad0ae8c5a3044d3d",
+    "url": "https://data.iana.org/time-zones/releases/tzdata2026f.tar.gz",
+    "index_date": "2026-10-28"
+  }
+}
