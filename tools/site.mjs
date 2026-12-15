@@ -22,6 +22,7 @@ for (const name of pages) {
     return 'href="/source/'+path+'"';
   });
   html = html.replace("default-src 'none'; style-src", "default-src 'none'; img-src 'self'; style-src");
+  html = html.replace(/href="\.\.\/(history|lab|physical|tables|weather)\/"/g, 'href="/$1-files.html"');
   const title = html.match(/<title>(.*?)<\/title>/i)[1];
   const meta = [
     '<link rel="canonical" href="'+origin+route+'">',
@@ -43,3 +44,16 @@ writeFileSync(join(output,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: '+ori
 writeFileSync(join(output,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+paths.map(p=>'  <url><loc>'+origin+p+'</loc></url>').join('\n')+'\n</urlset>\n');
 console.log('Published pages:',pages.length);
 
+
+// Vercel does not expose directory listings for the data links in the notes.
+const folders = {history:'Rule revisions', lab:'Sampling laboratory', physical:'Physical measures', tables:'Atlas tables', weather:'Weather observations'};
+for (const [dir,label] of Object.entries(folders)) {
+  const rows = readdirSync(join(base,dir),{withFileTypes:true})
+    .filter(item=>item.isFile()).map(item=>item.name).sort()
+    .map(file=>`<li><a href="/${dir}/${encodeURIComponent(file)}" download>${file}</a></li>`).join('\n');
+  writeFileSync(join(output,dir+'-files.html'),`<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${label} files · Civil Day Atlas</title><meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg"><style>:root{color-scheme:light dark}body{font:1rem/1.7 system-ui;max-width:46rem;margin:5vh auto;padding:1rem}a{color:light-dark(#2858bd,#9eb8ff)}li{padding:.35rem;border-bottom:1px solid #80808055;overflow-wrap:anywhere}</style>
+<main><a href="/">Civil Day Atlas</a> / <a href="/Resources.html">Resources</a><h1>${label}</h1><p>Download individual data files from edition 1.2.0.</p><ul>${rows}</ul></main></html>`);
+}
