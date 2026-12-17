@@ -76,6 +76,8 @@ This is a research release with computational checks. It has not had independent
 
 Öner, Koray (2026). *Civil Day Atlas. Local date duration, sampling coverage and historical revisions*. Version 1.2.0. See [CITATION.cff](CITATION.cff).
 
+Atlas 1.2.0 source code · Software Heritage [`swh:1:rev:64ee4517e5d95a953bd904cb525f9a95c38275d1`](https://archive.softwareheritage.org/swh:1:rev:64ee4517e5d95a953bd904cb525f9a95c38275d1/)
+
 Code and documentation are MIT. The calendar, revision and synthetic data are CC0 1.0. The weather data and empirical results of studies 04–09 are CC BY 4.0 with source credits; direct Canadian observations keep the Open Government Licence – Canada. When you use a study, keep its notice: [04](observations/NOTICE.md) · [05](coverage/NOTICE.md) · [06](depth/NOTICE.md) · [07](physical/NOTICE.md) · [08](inference/NOTICE.md) · [09](benchmarks/NOTICE.md). Boundaries between IANA material, original code and derived tables are in [rights and provenance](docs/RIGHTS.md).
 
 Built by Koray Öner.
