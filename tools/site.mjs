@@ -1,4 +1,4 @@
-import {FAMILY, regions, faviconSvg} from './kit/kit.mjs';
+import {AUTHOR, FAMILY, regions, faviconSvg} from './kit/kit.mjs';
 const project = FAMILY.find(p=>p.id==='civilday');
 const doi = '10.5281/zenodo.25235365';
 const orcid = 'https://orcid.org/0009-0005-8730-3577';
@@ -8,7 +8,7 @@ const {brand,foot} = regions({...project, brand_href:'/', tagline:project.line, 
   title:project.name, description:project.detail,
   note:`<a href="${zenodo}">Cite 1.2.0</a> · <a href="${orcid}">ORCID</a> · <a href="https://research.korayoner.dev/#zenodo-${doi.split('.').at(-1)}">Research record</a> · <a href="https://oss.korayoner.dev/#${project.id}">OSS profile</a> · <a href="/Resources.html#rights">Rights and credits</a>`});
 const barLinks = `<a href="https://oss.korayoner.dev/">All projects</a><a href="${source}">GitHub</a>`;
-const meta = `<meta name="author" content="Koray Öner">`;
+const meta = `<meta name="author" content="Koray Öner"><script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"WebPage",author:AUTHOR})}</script>`;
 const style = `<style>
 .kd-foot {margin:36px auto 0;max-width:1240px;border-top:1px solid var(--kd-line);font-family:Inter,system-ui,sans-serif}
 .kd-foot .kd-grow {flex-basis:300px}
